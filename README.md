@@ -14,6 +14,7 @@ The brief is [docs/CUSTOM_MODELS.md](docs/CUSTOM_MODELS.md). The build order is 
 | Generator for the four buildings | `tools/make_models.py` |
 | Sign material and reference sheet | `tools/sign_handoff.py`, `preview/signs_reference.png` |
 | Parked food pack shapes (V can, Wattie's tin, L&P bottle, Whittaker's block) | `docs/models/v_can*.obj` and the other food OBJs, `tools/drink_models.py` |
+| KeybrosKiwiClothing (KeybroGaming T-shirt reskin) | `KeybrosKiwiClothing/` (`config.cpp`, pack notes); print-layer PNGs in `data/kiwiana-clothing/` |
 
 The map still has the sign textures, sign classes and sign positions. `pack.bat` leaves the signs out until `structures/sign_town/sign_town.p3d` and `structures/sign_post/sign_post.p3d` exist. Baches, huts, farms and shops on the map are vanilla buildings until these models replace them.
 

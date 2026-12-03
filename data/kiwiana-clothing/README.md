@@ -48,6 +48,10 @@ Black/dark jersey merch layers with the KEYBROGAMING wordmark and exact URL `key
 
 Use as print layers over a black tee UV base. No third-party brand marks.
 
+## DayZ addon
+
+Packed addon scaffold: [`KeybrosKiwiClothing/`](../../KeybrosKiwiClothing/). Config class `Tshirt_keybrogaming` expects `KeybrosKiwiClothing\data\tshirt_keybro_co.paa` (produce from the KeybroGaming tee PNGs over the vanilla tee UV — see `KeybrosKiwiClothing/data/README.md`).
+
 ## GIMP → DayZ
 
 1. Convert the vanilla clothing `_co.paa` (or equivalent diffuse) to PNG with TexView2 / ImageToPAA.
@@ -55,7 +59,7 @@ Use as print layers over a black tee UV base. No third-party brand marks.
 3. Scale / position over the UV islands (chest, back, sleeves, thighs); soft-erase outside.
 4. Blend with **Multiply**, **Overlay**, or **Normal** at reduced opacity so fabric weave still reads.
 5. Export merged PNG (1024 or upscale to 2048 if needed).
-6. Convert PNG → `.paa` and point `hiddenSelectionsTextures[]` at the new `_co`.
+6. Convert PNG → `.paa` into `KeybrosKiwiClothing/data/` (e.g. `tshirt_keybro_co.paa`) and point `hiddenSelectionsTextures[]` at `KeybrosKiwiClothing\data\<name>_co.paa`.
 
 Suggested starter combos:
 
