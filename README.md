@@ -2,13 +2,13 @@
 
 Unfinished New Zealand buildings and models for the Aotearoa DayZ map. They are kept here so the main map at [aotearoa-dayz-map](https://github.com/KeybroAU/aotearoa-dayz-map) can be packed and played with vanilla stand-ins. Come back to these once the terrain is working.
 
-The brief is [docs/CUSTOM_MODELS.md](docs/CUSTOM_MODELS.md).
+The brief is [docs/CUSTOM_MODELS.md](docs/CUSTOM_MODELS.md). The build order is [docs/CUSTOM_MODELS_BRIEF.md](docs/CUSTOM_MODELS_BRIEF.md).
 
 ## In this repo
 
 | What | Where |
 |---|---|
-| Modeller brief | `docs/CUSTOM_MODELS.md` |
+| Modeller brief | `docs/CUSTOM_MODELS.md`, steps in `docs/CUSTOM_MODELS_BRIEF.md` |
 | Bach, DOC hut, woolshed, corner dairy blockouts | `docs/models/*.obj`, textures in `data/models/`, classes in `config/structures.hpp`, loot points in `mission/dayzOffline.aotearoa/mapgroupproto.aotearoa.xml` |
 | Place-name board and road-sign post | `docs/models/sign_town.obj`, `docs/models/sign_post.obj`, `docs/models/SIGNS_BRIEF.md`, materials in `data/signs/` |
 | Generator for the four buildings | `tools/make_models.py` |
