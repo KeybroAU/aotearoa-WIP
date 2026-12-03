@@ -1,0 +1,67 @@
+# Kiwiana / KeybroGaming clothing textures
+
+Starter diffuse-style fabric PNGs (1024×1024 RGB) for DayZ clothing reskins in GIMP. Photoreal fabric weave look — albedo / diffuse print layers only (not normal or specular). No official brand logos or trademarks.
+
+## Target garments
+
+1. **T-shirt** — chest/back prints + sleeve tiles
+2. **Hoodie** — torso panel + sleeve/banding tiles
+3. **Pants** — thigh/leg panels + solid/camo base fills
+
+## Style directions
+
+| Direction | Look | Key files |
+|-----------|------|-----------|
+| **A — Black kit / silver fern** | Black jersey vibe; silver fern; no All Blacks / Adidas / NZR marks | `fern-black-print`, `jersey-fern-chest`, `jersey-fern-sleeve`, `hoodie-torso-fern`, `kiwi-bird-print`, `koru-band`, `nz-geo-panel` |
+| **B — NZ hunting / outdoor** | Earth tones, bush camo (generic outdoor apparel; no real brand marks) | `hunting-bush-camo`, `hunting-earth-solid`, `fern-olive-print`, `pants-thigh-camo`, `koru-tile` |
+| **Bonus** | NZ tradie hi-vis | `hivis-tradie` |
+| **C — KeybroGaming merch** | Black tee; KeybroGaming wordmark + **keybrogaming.com**; fern/kiwi accents | `keybrogaming-tee-chest`, `keybrogaming-tee-sleeve`, `keybrogaming-tee-back` |
+
+## File index
+
+| File | For | Tee | Hoodie | Pants |
+|------|-----|-----|--------|-------|
+| `fern-black-print.png` | Silver fern on black jersey | chest/back | torso accent | — |
+| `jersey-fern-chest.png` | Athletic black kit chest fern | **primary chest** | torso | — |
+| `jersey-fern-sleeve.png` | Black jersey fern sleeve tile | sleeves | sleeves | — |
+| `hoodie-torso-fern.png` | Black fleece torso fern | — | **primary torso** | — |
+| `kiwi-bird-print.png` | Kiwi bird chest/back graphic | chest/back | back print | — |
+| `koru-band.png` | Koru/kowhaiwhai banding strip | sleeve band | hem / sleeve | thigh stripe |
+| `koru-tile.png` | Subtle koru tile on charcoal | sleeves / fill | sleeves / fill | pocket fill |
+| `nz-geo-panel.png` | Black / white / red geometric panel | chest panel | chest panel | — |
+| `hunting-bush-camo.png` | Bush camo + fern accents | fill | fill | fill |
+| `hunting-earth-solid.png` | Olive-khaki outdoor solid | base dye | base dye | base dye |
+| `fern-olive-print.png` | Fern print on olive/bush | chest | torso | — |
+| `pants-thigh-camo.png` | Hunting camo thigh panel | — | — | **primary thigh** |
+| `hivis-tradie.png` | Hi-vis orange + black workwear | accent | accent | — |
+| `keybrogaming-tee-chest.png` | KeybroGaming chest + URL | **primary chest** | torso accent | — |
+| `keybrogaming-tee-sleeve.png` | KeybroGaming sleeve + URL | sleeves | sleeves | — |
+| `keybrogaming-tee-back.png` | KeybroGaming back + URL | **back** | back print | — |
+
+## KeybroGaming tee
+
+Black/dark jersey merch layers with the KEYBROGAMING wordmark and exact URL `keybrogaming.com`:
+
+- Chest: `keybrogaming-tee-chest.png`
+- Sleeve: `keybrogaming-tee-sleeve.png`
+- Back: `keybrogaming-tee-back.png`
+
+Use as print layers over a black tee UV base. No third-party brand marks.
+
+## GIMP → DayZ
+
+1. Convert the vanilla clothing `_co.paa` (or equivalent diffuse) to PNG with TexView2 / ImageToPAA.
+2. In GIMP, open the UV base as the bottom layer; open a pack texture as a new layer.
+3. Scale / position over the UV islands (chest, back, sleeves, thighs); soft-erase outside.
+4. Blend with **Multiply**, **Overlay**, or **Normal** at reduced opacity so fabric weave still reads.
+5. Export merged PNG (1024 or upscale to 2048 if needed).
+6. Convert PNG → `.paa` and point `hiddenSelectionsTextures[]` at the new `_co`.
+
+Suggested starter combos:
+
+| Garment | Direction A | Direction B |
+|---------|-------------|-------------|
+| **T-shirt** | `jersey-fern-chest` + `jersey-fern-sleeve` | `fern-olive-print` + `hunting-earth-solid` |
+| **Hoodie** | `hoodie-torso-fern` + `koru-band` | `hunting-bush-camo` + `fern-olive-print` |
+| **Pants** | black fill + `koru-band` thigh stripe | `pants-thigh-camo` over bush/earth |
+| **T-shirt (KeybroGaming)** | `keybrogaming-tee-chest` + sleeve (+ optional back) | — |
