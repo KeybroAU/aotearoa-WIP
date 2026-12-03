@@ -16,6 +16,7 @@ Starter diffuse-style fabric PNGs (1024×1024 RGB) for DayZ clothing reskins in 
 | **B — NZ hunting / outdoor** | Earth tones, bush camo (generic outdoor apparel; no real brand marks) | `hunting-bush-camo`, `hunting-earth-solid`, `fern-olive-print`, `pants-thigh-camo`, `koru-tile` |
 | **Bonus** | NZ tradie hi-vis | `hivis-tradie` |
 | **C — KeybroGaming merch** | Black tee; KeybroGaming wordmark + **keybrogaming.com**; fern/kiwi accents | `keybrogaming-tee-chest`, `keybrogaming-tee-sleeve`, `keybrogaming-tee-back` |
+| **D — Fonterra hi-vis** | Hi-vis tee / hoodie / beanie with Fonterra print layers | `fonterra-hivis-tee-print`, `fonterra-hivis-hoodie-print`, `fonterra-beanie-black-print`, `fonterra-logo-flat` |
 
 ## File index
 
@@ -37,6 +38,43 @@ Starter diffuse-style fabric PNGs (1024×1024 RGB) for DayZ clothing reskins in 
 | `keybrogaming-tee-chest.png` | KeybroGaming chest + URL | **primary chest** | torso accent | — |
 | `keybrogaming-tee-sleeve.png` | KeybroGaming sleeve + URL | sleeves | sleeves | — |
 | `keybrogaming-tee-back.png` | KeybroGaming back + URL | **back** | back print | — |
+| `fonterra-hivis-tee-print.png` | Fonterra hi-vis tee print | **primary chest** | — | — |
+| `fonterra-hivis-hoodie-print.png` | Fonterra hi-vis hoodie print | — | **primary torso** | — |
+| `fonterra-beanie-black-print.png` | Fonterra black beanie print | — | — | beanie |
+| `fonterra-logo-flat.png` | Flat Fonterra logo (print source) | accent | accent | beanie |
+
+## Fonterra hi-vis
+
+Print layers for a Fonterra-branded hi-vis tee, hoodie, and black beanie:
+
+- Tee: `fonterra-hivis-tee-print.png`
+- Hoodie: `fonterra-hivis-hoodie-print.png`
+- Beanie: `fonterra-beanie-black-print.png`
+- Flat logo source: `fonterra-logo-flat.png`
+- UV draft (tee): `uv/tshirt_fonterra_hivis_co_draft.png`
+
+Use the UV draft as the bottom layer in GIMP, then place `fonterra-hivis-tee-print` (or `gimp-layers/fonterra-logo-layer.png`) over the chest islands.
+
+## GIMP brand layers (`gimp-layers/`)
+
+Cleaned transparent PNGs for compositing brand marks onto clothing UVs (one layer per mark). Open the UV base, then **File → Open as Layers** and pick the matching layer:
+
+| Layer file | Use |
+|------------|-----|
+| `fonterra-logo-layer.png` | Fonterra mark on hi-vis tee / hoodie / beanie |
+| `billy-maverick-black-layer.png` | Billy Maverick (black) |
+| `billy-maverick-navy-layer.png` | Billy Maverick (navy) |
+| `east-india-pale-ale-layer.png` | East India Pale Ale |
+| `export-gold-layer.png` | Export Gold |
+| `great-northern-layer.png` | Great Northern |
+| `monster-zero-ultra-layer.png` | Monster Zero Ultra |
+| `speights-gold-medal-layer.png` | Speight's Gold Medal |
+| `steinlager-classic-layer.png` | Steinlager Classic |
+| `tooheys-new-layer.png` | Tooheys New |
+| `william-cody-bourbon-cola-layer.png` | William Cody Bourbon & Cola |
+| `xxxx-gold-layer.png` | XXXX Gold |
+
+Scale / position over UV islands, soft-erase outside, blend, then export merged PNG → `.paa` as usual.
 
 ## KeybroGaming tee
 
