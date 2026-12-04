@@ -74,6 +74,22 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `tooheys-new-layer.png` | Tooheys New |
 | `william-cody-bourbon-cola-layer.png` | William Cody Bourbon & Cola |
 | `xxxx-gold-layer.png` | XXXX Gold |
+| `tip-top-hokey-pokey-layer.png` | Tip Top Hokey Pokey (NZ) |
+| `whittakers-creamy-milk-layer.png` | Whittaker's Creamy Milk (NZ) |
+| `marmite-nz-layer.png` | Sanitarium Marmite (NZ) |
+| `watties-baked-beans-layer.png` | Wattie's Baked Beans (NZ) |
+| `v-original-layer.png` | V Original energy (NZ) |
+| `bluebird-originals-layer.png` | Bluebird Originals Ready Salted (NZ) |
+| `anchor-butter-layer.png` | Anchor Butter (NZ) |
+| `pics-peanut-butter-layer.png` | Pic's Peanut Butter (NZ) |
+| `vegemite-layer.png` | Vegemite (AU) |
+| `tim-tam-original-layer.png` | Arnott's Tim Tam Original (AU) |
+| `milo-layer.png` | Nestlé Milo Classic NZ |
+| `bundaberg-ginger-beer-layer.png` | Bundaberg Ginger Beer (AU) |
+| `weet-bix-layer.png` | Sanitarium Weet-Bix (NZ/AU) |
+| `cherry-ripe-layer.png` | Cadbury Cherry Ripe (AU) |
+
+Food/drink wave 2: dense opaque **1024×1024** flats from real supermarket packaging photos (`refs/<kebab>.png`). Matching `*-print.png` synced. Brand marks kept from photos (no AI logo redraw).
 
 Scale / position over UV islands (Cubic/NoHalo), soft-erase outside, blend, then export merged PNG → `.paa` as usual.
 
