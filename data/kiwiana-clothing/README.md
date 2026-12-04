@@ -57,10 +57,11 @@ Use the UV draft as the bottom layer in GIMP, then place `fonterra-hivis-tee-pri
 
 ## GIMP brand layers (`gimp-layers/`)
 
-Cleaned transparent PNGs for compositing brand marks onto clothing UVs (one layer per mark). Open the UV base, then **File → Open as Layers** and pick the matching layer:
+Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dense RGB — stretch-safe in GIMP. Not 3D can photos (no condensation / cylinder curve). Open the UV base, then **File → Open as Layers**. When scaling, use **Cubic** or **NoHalo**.
 
 | Layer file | Use |
 |------------|-----|
+| `lp-lemon-paeroa-layer.png` | L&P Lemon & Paeroa (wrapper model) |
 | `fonterra-logo-layer.png` | Fonterra mark on hi-vis tee / hoodie / beanie |
 | `billy-maverick-black-layer.png` | Billy Maverick (black) |
 | `billy-maverick-navy-layer.png` | Billy Maverick (navy) |
@@ -74,7 +75,7 @@ Cleaned transparent PNGs for compositing brand marks onto clothing UVs (one laye
 | `william-cody-bourbon-cola-layer.png` | William Cody Bourbon & Cola |
 | `xxxx-gold-layer.png` | XXXX Gold |
 
-Scale / position over UV islands, soft-erase outside, blend, then export merged PNG → `.paa` as usual.
+Scale / position over UV islands (Cubic/NoHalo), soft-erase outside, blend, then export merged PNG → `.paa` as usual.
 
 ## KeybroGaming tee
 
@@ -94,7 +95,7 @@ Packed addon scaffold: [`KeybrosKiwiClothing/`](../../KeybrosKiwiClothing/). Con
 
 1. Convert the vanilla clothing `_co.paa` (or equivalent diffuse) to PNG with TexView2 / ImageToPAA.
 2. In GIMP, open the UV base as the bottom layer; open a pack texture as a new layer.
-3. Scale / position over the UV islands (chest, back, sleeves, thighs); soft-erase outside.
+3. Scale / position over the UV islands (chest, back, sleeves, thighs); for `gimp-layers/` wrappers use **Cubic** or **NoHalo**; soft-erase outside.
 4. Blend with **Multiply**, **Overlay**, or **Normal** at reduced opacity so fabric weave still reads.
 5. Export merged PNG (1024 or upscale to 2048 if needed).
 6. Convert PNG → `.paa` into `KeybrosKiwiClothing/data/` (e.g. `tshirt_keybro_co.paa`) and point `hiddenSelectionsTextures[]` at `KeybrosKiwiClothing\data\<name>_co.paa`.
