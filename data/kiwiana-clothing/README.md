@@ -88,8 +88,9 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `bundaberg-ginger-beer-layer.png` | Bundaberg Ginger Beer (AU) |
 | `weet-bix-layer.png` | Sanitarium Weet-Bix (NZ/AU) |
 | `cherry-ripe-layer.png` | Cadbury Cherry Ripe (AU) |
+| `taranaki-draught-layer.png` | Taranaki Draught (NZ, single can) |
 
-Food/drink wave 2: dense opaque **1024×1024** flats from real supermarket packaging photos (`refs/<kebab>.png`). Matching `*-print.png` synced. Brand marks kept from photos (no AI logo redraw).
+Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Matching `*-print.png` synced. Brand marks kept from photos (no AI logo redraw).
 
 Scale / position over UV islands (Cubic/NoHalo), soft-erase outside, blend, then export merged PNG → `.paa` as usual.
 
