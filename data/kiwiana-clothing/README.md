@@ -89,8 +89,20 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `weet-bix-layer.png` | Sanitarium Weet-Bix (NZ/AU) |
 | `cherry-ripe-layer.png` | Cadbury Cherry Ripe (AU) |
 | `taranaki-draught-layer.png` | Taranaki Draught (NZ, single can) |
+| `smirnoff-ice-double-black-vstyle-wrap.png` | Smirnoff Ice Double Black flat unrolled wrap (V-layout) |
+| `hard-rated-alcoholic-lemon-vstyle-wrap.png` | Hard Rated Alcoholic Lemon flat unrolled wrap |
+| `suntory-196-double-lemon-vstyle-wrap.png` | Suntory -196 Double Lemon flat unrolled wrap |
+| `canadian-club-dry-vstyle-wrap.png` | Canadian Club Dry flat unrolled wrap |
+| `jim-beam-bourbon-cola-vstyle-wrap.png` | Jim Beam Bourbon & Cola flat unrolled wrap |
+| `jameson-dry-lime-vstyle-wrap.png` | Jameson Dry & Lime flat unrolled wrap |
+| `corona-extra-vstyle-wrap.png` | Corona Extra flat unrolled wrap |
+| `carlton-dry-vstyle-wrap.png` | Carlton Dry flat unrolled wrap |
+| `tooheys-extra-dry-vstyle-wrap.png` | Tooheys Extra Dry flat unrolled wrap |
+| `victoria-bitter-vstyle-wrap.png` | Victoria Bitter flat unrolled wrap |
+| `bundaberg-original-cola-vstyle-wrap.png` | Bundaberg Original & Cola flat unrolled wrap |
+| `jack-daniels-cola-vstyle-wrap.png` | Jack Daniel's Cola flat unrolled wrap |
 
-Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Matching `*-print.png` synced. Brand marks kept from photos (no AI logo redraw).
+Food/drink wave 2: dense opaque **1024×1024** flats from packaging photos (`refs/<kebab>.png`). RTD/beer **`*-vstyle-wrap.png`**: flat unrolled print templates (**896×1200**) matching V Energy wrap layout (front panel + optional side mark; no 3D can photos). Brand marks kept; no V-green rebrand. Matching wrappers/refs synced where present.
 
 Scale / position over UV islands (Cubic/NoHalo), soft-erase outside, blend, then export merged PNG → `.paa` as usual.
 
