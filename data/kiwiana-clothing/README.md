@@ -112,12 +112,15 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `tooheys-extra-dry-wrapper.png` | Same panel (wrapper alias) |
 | `canadian-club-dry-layer.png` | Canadian Club Dry (Harri can photo, flat crop) |
 | `canadian-club-dry-wrapper.png` | Same panel (wrapper alias) |
+| `carlton-dry-layer.png` | Carlton Dry Lower Carb (Harri can photo, flat crop) |
+| `carlton-dry-wrapper.png` | Same panel (wrapper alias) |
 
 Food/drink wave 2: dense opaque **1024×1024** flats from packaging photos (`refs/<kebab>.png`). RTD/beer **`*-vstyle-wrap.png`**: flat unrolled print templates (**896×1200**) matching V Energy wrap layout (front panel + optional side mark; no 3D can photos). Brand marks kept; no V-green rebrand. Matching wrappers/refs synced where present.
 Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Matching `*-print.png` synced. Brand marks kept from photos (no AI logo redraw).
 Harri RTD can photo: `refs/suntory-196-double-lemon-can.png` → opaque 1024² wrapper (`gimp-layers/suntory-196-double-lemon-wrapper.png`); photo used as-is (flat crop / clarity only, no redesign).
 Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Tooheys Extra Dry = Harri single-can photo, flat crop only. Matching `*-print.png` / `*-flat.png` synced. Brand marks kept from photos (no AI logo redraw).
 Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Canadian Club Dry = Harri single-can photo, flat crop only onto opaque white 1024². Matching `*-print.png` / `*-flat.png` synced. Brand marks kept from photos (no AI logo redraw).
+Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Carlton Dry = Harri single-can photo, flat crop only. Matching `*-print.png` / `*-flat.png` synced. Brand marks kept from photos (no AI logo redraw).
 
 Scale / position over UV islands (Cubic/NoHalo), soft-erase outside, blend, then export merged PNG → `.paa` as usual.
 
