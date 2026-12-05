@@ -116,6 +116,7 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `carlton-dry-wrapper.png` | Same panel (wrapper alias) |
 | `corona-extra-layer.png` | Corona Extra (Harri bottle/label photo, condensation flattened) |
 | `corona-extra-wrapper.png` | Same panel (wrapper alias) |
+| `jim-beam-bourbon-cola-wrapper.png` (also `*-layer.png`) | Jim Beam Bourbon & Cola (Harri can photo → opaque 1024² white) |
 
 Food/drink wave 2: dense opaque **1024×1024** flats from packaging photos (`refs/<kebab>.png`). RTD/beer **`*-vstyle-wrap.png`**: flat unrolled print templates (**896×1200**) matching V Energy wrap layout (front panel + optional side mark; no 3D can photos). Brand marks kept; no V-green rebrand. Matching wrappers/refs synced where present.
 Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Matching `*-print.png` synced. Brand marks kept from photos (no AI logo redraw).
@@ -124,6 +125,7 @@ Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos 
 Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Canadian Club Dry = Harri single-can photo, flat crop only onto opaque white 1024². Matching `*-print.png` / `*-flat.png` synced. Brand marks kept from photos (no AI logo redraw).
 Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Carlton Dry = Harri single-can photo, flat crop only. Matching `*-print.png` / `*-flat.png` synced. Brand marks kept from photos (no AI logo redraw).
 Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Corona Extra = Harri bottle/label photo, flat crop + condensation flatten. Matching `*-print.png` / `*-flat.png` synced. Brand marks kept from photos (no AI logo redraw).
+Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Jim Beam Bourbon & Cola = Harri can photo flat-cropped onto opaque white (`refs/jim-beam-bourbon-cola-can.png`; also `jim-beam-bourbon-cola-flat.png` / `*-print.png`). Matching `*-print.png` synced. Brand marks kept from photos (no AI logo redraw).
 
 Scale / position over UV islands (Cubic/NoHalo), soft-erase outside, blend, then export merged PNG → `.paa` as usual.
 
