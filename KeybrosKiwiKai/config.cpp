@@ -1,5 +1,6 @@
 // KeybrosKiwiKai. The .paa files live in data\. The .png files beside this config are not packed.
 // Soda cans, chip bags, cracker packs, zagorky and tins use camoGround. Rice, milk powder, honey and cereal use zbytek.
+// Ready Salted, Munchos, and Anchor milk keep a double underscore in the PAA filename (chips__/powdered_milk__…).
 // Full PAA set: every texture in Harri's data folder maps to a Keybro_ class below.
 
 class CfgPatches
@@ -296,6 +297,14 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_jimbeam.paa"};
 	};
+	class Keybro_SodaCan_Sprite: SodaCan_Fronta
+	{
+		scope = 2;
+		displayName = "Sprite";
+		descriptionShort = "Lemon-lime soft drink.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_sprite_co.paa"};
+	};
 	class Keybro_SodaCan_CCDry: SodaCan_Cola
 	{
 		scope = 2;
@@ -313,7 +322,7 @@ class CfgVehicles
 		displayName = "Bluebird Ready Salted Chips";
 		descriptionShort = "Original Kiwi ready salted potato chips.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_salted_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips__bluebird_salted_co.paa"};
 	};
 	class Keybro_Chips_BluebirdSaltVinegar: Chips
 	{
@@ -375,7 +384,7 @@ class CfgVehicles
 		displayName = "Anchor Milk Powder";
 		descriptionShort = "Anchor whole milk powder. Mix it with water.";
 		hiddenSelections[] = {"zbytek"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\powdered_milk_anchor_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\powdered_milk__anchor_co.paa"};
 	};
 	class Keybro_Honey_Manuka: Honey
 	{
