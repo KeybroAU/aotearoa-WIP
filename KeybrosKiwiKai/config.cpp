@@ -407,24 +407,24 @@ class CfgVehicles
 	class Keybro_Zagorky_CM: ZagorkyChocolate
 	{
 		scope = 2;
-		displayName = "Zagorky Chocolate";
-		descriptionShort = "Zagorky chocolate biscuits.";
+		displayName = "Creamy Milk";
+		descriptionShort = "There's a reason we call it creamy. Experience our 33% cocoa Creamy Milk chocolate crafted from Ghana's finest cocoa and refined 5 times for utter smoothness.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_cm.paa"};
 	};
 	class Keybro_Zagorky_DarkW: Zagorky
 	{
 		scope = 2;
-		displayName = "Zagorky Dark";
-		descriptionShort = "Zagorky dark wafer biscuits.";
+		displayName = "Dark Ghana";
+		descriptionShort = "Our dark family secret. The finest Ghanaian cocoa beans, batch-roasted to create a beautifully bitter 72% dark chocolate.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_DarkW.paa"};
 	};
 	class Keybro_Zagorky_PS: ZagorkyPeanuts
 	{
 		scope = 2;
-		displayName = "Zagorky Peanuts";
-		descriptionShort = "Zagorky peanut biscuits.";
+		displayName = "Peanut Slab";
+		descriptionShort = "Take a walk down memory lane with our iconic, original Peanut Slab recipe! Crunchy roasted peanuts surrounded by our smooth 33% cocoa milk chocolate.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_PS.paa"};
 	};
