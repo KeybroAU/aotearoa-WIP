@@ -73,6 +73,7 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `steinlager-classic-layer.png` | Steinlager Classic |
 | `tooheys-new-layer.png` | Tooheys New |
 | `william-cody-bourbon-cola-layer.png` | William Cody Bourbon & Cola |
+| `jack-daniels-cola-wrapper.png` | Jack Daniel's Tennessee Whiskey & Cola (Harri can photo, flat crop) |
 | `xxxx-gold-layer.png` | XXXX Gold |
 | `tip-top-hokey-pokey-layer.png` | Tip Top Hokey Pokey (NZ) |
 | `whittakers-creamy-milk-layer.png` | Whittaker's Creamy Milk (NZ) |
