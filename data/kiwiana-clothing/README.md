@@ -79,6 +79,8 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `marmite-nz-layer.png` | Sanitarium Marmite (NZ) |
 | `watties-baked-beans-layer.png` | Wattie's Baked Beans (NZ) |
 | `v-original-layer.png` | V Original energy (NZ) |
+| `v-energy-guarana-layer.png` | V Energy Guarana / Original (Harri flat wrap art) |
+| `v-energy-guarana-wrapper.png` | Same panel (wrapper alias) |
 | `bluebird-originals-layer.png` | Bluebird Originals Ready Salted (NZ) |
 | `anchor-butter-layer.png` | Anchor Butter (NZ) |
 | `pics-peanut-butter-layer.png` | Pic's Peanut Butter (NZ) |
@@ -90,7 +92,7 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `cherry-ripe-layer.png` | Cadbury Cherry Ripe (AU) |
 | `taranaki-draught-layer.png` | Taranaki Draught (NZ, single can) |
 
-Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Matching `*-print.png` synced. Brand marks kept from photos (no AI logo redraw).
+Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). V Energy Guarana = Harri flat wrap art (front + info), letterboxed opaque 1024. Matching `*-print.png` / `*-flat.png` synced. Brand marks kept from photos (no AI logo redraw).
 
 Scale / position over UV islands (Cubic/NoHalo), soft-erase outside, blend, then export merged PNG → `.paa` as usual.
 
