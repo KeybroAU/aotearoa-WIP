@@ -55,6 +55,7 @@ Print layers for a Fonterra-branded hi-vis tee, hoodie, and black beanie:
 
 Use the UV draft as the bottom layer in GIMP, then place `fonterra-hivis-tee-print` (or `gimp-layers/fonterra-logo-layer.png`) over the chest islands.
 
+Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Smirnoff Ice Double Black = Harri single-can photo, flat crop only. Matching `*-print.png` / `*-flat.png` synced. Brand marks kept from photos (no AI logo redraw).
 ## GIMP brand layers (`gimp-layers/`)
 
 Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dense RGB — stretch-safe in GIMP. Not 3D can photos (no condensation / cylinder curve). Open the UV base, then **File → Open as Layers**. When scaling, use **Cubic** or **NoHalo**.
@@ -103,6 +104,8 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `victoria-bitter-vstyle-wrap.png` | Victoria Bitter flat unrolled wrap |
 | `bundaberg-original-cola-vstyle-wrap.png` | Bundaberg Original & Cola flat unrolled wrap |
 | `jack-daniels-cola-vstyle-wrap.png` | Jack Daniel's Cola flat unrolled wrap |
+| `smirnoff-ice-double-black-layer.png` | Smirnoff Ice Double Black (Harri can photo, flat crop) |
+| `smirnoff-ice-double-black-wrapper.png` | Same panel (wrapper alias) |
 
 Food/drink wave 2: dense opaque **1024×1024** flats from packaging photos (`refs/<kebab>.png`). RTD/beer **`*-vstyle-wrap.png`**: flat unrolled print templates (**896×1200**) matching V Energy wrap layout (front panel + optional side mark; no 3D can photos). Brand marks kept; no V-green rebrand. Matching wrappers/refs synced where present.
 
