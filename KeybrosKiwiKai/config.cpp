@@ -1,6 +1,6 @@
 // KeybrosKiwiKai. The .paa files live in data\. The .png files beside this config are not packed.
 // Soda cans, chip bags, cracker packs, zagorky and tins use camoGround. Rice, milk powder, honey and cereal use zbytek.
-// Ready Salted and Munchos keep a double underscore in the PAA filename (chips__…).
+// Ready Salted, Munchos, and Anchor milk keep a double underscore in the PAA filename (chips__/powdered_milk__…).
 // Full PAA set: every texture in Harri's data folder maps to a Keybro_ class below.
 
 class CfgPatches
@@ -384,7 +384,7 @@ class CfgVehicles
 		displayName = "Anchor Milk Powder";
 		descriptionShort = "Anchor whole milk powder. Mix it with water.";
 		hiddenSelections[] = {"zbytek"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\powdered_milk_anchor_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\powdered_milk__anchor_co.paa"};
 	};
 	class Keybro_Honey_Manuka: Honey
 	{
