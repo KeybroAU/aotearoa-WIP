@@ -203,7 +203,7 @@ class CfgVehicles
 	class Keybro_SodaCan_Taranaki: SodaCan_Cola
 	{
 		scope = 2;
-		displayName = "Taranaki";
+		displayName = "Taranaki Draught";
 		descriptionShort = "Taranaki Hardore.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_tarinaki.paa"};
@@ -235,8 +235,8 @@ class CfgVehicles
 	class Keybro_SodaCan_Bundy: SodaCan_Cola
 	{
 		scope = 2;
-		displayName = "Bundaberg";
-		descriptionShort = "Bundy in a can.";
+		displayName = "Bundy Rum";
+		descriptionShort = "Sugar Cane Champange.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_Bundy.paa"};
 	};
@@ -295,14 +295,6 @@ class CfgVehicles
 		descriptionShort = "Jim Beam bourbon and cola.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_jimbeam.paa"};
-	};
-	class Keybro_SodaCan_Sprite: SodaCan_Fronta
-	{
-		scope = 2;
-		displayName = "Sprite";
-		descriptionShort = "Lemon-lime soft drink.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_sprite_co.paa"};
 	};
 	class Keybro_SodaCan_CCDry: SodaCan_Cola
 	{
