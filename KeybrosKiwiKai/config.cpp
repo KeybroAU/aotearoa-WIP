@@ -40,7 +40,6 @@ class CfgPatches
 			"Keybro_Chips_MunchosTomato",
 			"Keybro_Crackers_Shrewsbury",
 			"Keybro_Crackers_SaltedThins",
-			"Keybro_Crackers_TimTam",
 			"Keybro_Rice_Risotto",
 			"Keybro_PowderedMilk_Anchor",
 			"Keybro_Honey_Manuka",
@@ -48,6 +47,7 @@ class CfgPatches
 			"Keybro_Zagorky_CM",
 			"Keybro_Zagorky_DarkW",
 			"Keybro_Zagorky_PS",
+			"Keybro_Zagorky_TimTam",
 			"Keybro_Can_Whiskers",
 			"Keybro_Can_Whiskers_Opened",
 			"Keybro_Can_HellersBacon",
@@ -366,14 +366,6 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_crackers_thins_co.paa"};
 	};
-	class Keybro_Crackers_TimTam: Crackers
-	{
-		scope = 2;
-		displayName = "Tim Tam";
-		descriptionShort = "A pack of Tim Tams. Don't do the Tim Tam Slam with muddy water.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\timtam.paa"};
-	};
 
 	// --- Staples ---
 
@@ -435,6 +427,14 @@ class CfgVehicles
 		descriptionShort = "Zagorky peanut biscuits.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_PS.paa"};
+	};
+	class Keybro_Zagorky_TimTam: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Tim Tam";
+		descriptionShort = "A pack of Tim Tams. Don't do the Tim Tam Slam with muddy water.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\timtam.paa"};
 	};
 
 	// --- Tins (closed + opened keep the same label) ---

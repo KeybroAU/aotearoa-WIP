@@ -613,7 +613,7 @@
         <usage name="Office" />
         <value name="Tier1" />
     </type>
-    <type name="Keybro_Crackers_TimTam">
+    <type name="Keybro_Zagorky_TimTam">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
