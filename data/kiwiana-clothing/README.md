@@ -86,6 +86,7 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `tim-tam-original-layer.png` | Arnott's Tim Tam Original (AU) |
 | `milo-layer.png` | Nestlé Milo Classic NZ |
 | `bundaberg-ginger-beer-layer.png` | Bundaberg Ginger Beer (AU) |
+| `bundaberg-original-cola-wrapper.png` | Bundaberg Original & Cola rum (AU; also `bundaberg-original-cola-layer.png`) |
 | `weet-bix-layer.png` | Sanitarium Weet-Bix (NZ/AU) |
 | `cherry-ripe-layer.png` | Cadbury Cherry Ripe (AU) |
 | `taranaki-draught-layer.png` | Taranaki Draught (NZ, single can) |
