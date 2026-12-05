@@ -119,6 +119,7 @@ Flat **wrapper** panels (L&P model): **exactly 1024×1024**, fully opaque / dens
 | `jim-beam-bourbon-cola-wrapper.png` (also `*-layer.png`) | Jim Beam Bourbon & Cola (Harri can photo → opaque 1024² white) |
 | `victoria-bitter-layer.png` | Victoria Bitter (Harri can photo, flat crop) |
 | `victoria-bitter-wrapper.png` | Same panel (wrapper alias) |
+| `jameson-dry-lime-wrapper.png` | Jameson Irish Whiskey Dry & Lime (RTD can; also `jameson-dry-lime-layer.png`) |
 
 Food/drink wave 2: dense opaque **1024×1024** flats from packaging photos (`refs/<kebab>.png`). RTD/beer **`*-vstyle-wrap.png`**: flat unrolled print templates (**896×1200**) matching V Energy wrap layout (front panel + optional side mark; no 3D can photos). Brand marks kept; no V-green rebrand. Matching wrappers/refs synced where present.
 Food/drink wave 2: dense opaque **1024×1024** flats from real packaging photos (`refs/<kebab>.png`). Bundaberg = **single bottle** front label (not 4-pack). Matching `*-print.png` synced. Brand marks kept from photos (no AI logo redraw).
