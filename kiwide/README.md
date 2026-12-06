@@ -9,7 +9,7 @@ Separate pack from KeybrosKiwiClothing. Brands four vanilla DayZ items with the 
 | `Tshirt_kiwide` | `data/tshirt_kiwide_co.paa` |
 | `Hoodie_kiwide` | `data/hoodie_kiwide_co.paa` |
 | `TortillaBag_kiwide` | `data/tortilla_kiwide_co.paa` |
-| `PlateCarrierVest_kiwide` | `data/chestplate_kiwide_co.paa` |
+| `PlateCarrierVest_kiwide` | `data/ballisticvest_kiwide_co.paa` |
 
 ## Sources
 
@@ -22,7 +22,7 @@ Brand art and GIMP-ready layers live in the Project store under `media/kiwide/`:
 UV bases:
 
 - Tee: vanilla sleeveless tee ref (`tshirt_vanilla_co_ref`)
-- Plate carrier: Harri-uploaded `chestplate_co.paa`
+- Plate carrier / ballistic vest: Harri-uploaded `ballisticvest_co.paa` (also keep earlier `chestplate_co.paa` composite as `chestplate_kiwide_co.*` in store media)
 - Hoodie / tortilla: photoreal fabric UV bases in `media/kiwide/uv/` (replace with vanilla dumps when available)
 
 ## Pack

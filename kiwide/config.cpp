@@ -75,12 +75,12 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "DayZ Kiwide Plate Carrier";
-		descriptionShort = "Kiwide branded plate carrier.";
+		descriptionShort = "Kiwide branded plate carrier / ballistic vest.";
 		hiddenSelectionsTextures[] =
 		{
-			"kiwide\data\chestplate_kiwide_co.paa",
-			"kiwide\data\chestplate_kiwide_co.paa",
-			"kiwide\data\chestplate_kiwide_co.paa"
+			"kiwide\data\ballisticvest_kiwide_co.paa",
+			"kiwide\data\ballisticvest_kiwide_co.paa",
+			"kiwide\data\ballisticvest_kiwide_co.paa"
 		};
 	};
 };
