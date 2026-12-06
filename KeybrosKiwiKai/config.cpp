@@ -1,6 +1,7 @@
 // KeybrosKiwiKai. The .paa files live in data\. The .png files beside this config are not packed.
 // Soda cans, chip bags, cracker packs, zagorky and tins use camoGround. Rice, milk powder, honey and cereal use zbytek.
 // Ready Salted, Munchos, and Anchor milk keep a double underscore in the PAA filename (chips__/powdered_milk__…).
+// Smirnof class stays Keybro_SodaCan_Smirnof; its PAA file is SodaCan_Smirrnof.paa (triple r, Harri upload name).
 // Full PAA set: every texture in Harri's data folder maps to a Keybro_ class below.
 
 class CfgPatches
@@ -263,7 +264,8 @@ class CfgVehicles
 		displayName = "Smirnoff Ice";
 		descriptionShort = "Smirnoff Ice Double Black.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_Smirnof.paa"};
+		// PAA stem is Smirrnof (triple r) — matches Harri’s upload filename. Class stays Smirnof.
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_Smirrnof.paa"};
 	};
 	class Keybro_SodaCan_196: SodaCan_Cola
 	{
