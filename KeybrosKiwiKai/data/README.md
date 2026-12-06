@@ -10,8 +10,14 @@ Required for the reported white/silver items:
 |---|---|
 | `chips__bluebird_salted_co.paa` | `Keybro_Chips_BluebirdReadySalted` |
 | `powdered_milk__anchor_co.paa` | `Keybro_PowderedMilk_Anchor` |
-| `SodaCan_Smirnof.paa` | `Keybro_SodaCan_Smirnof` |
+| `SodaCan_Smirrnof.paa` | `Keybro_SodaCan_Smirnof` |
 
-`SodaCan_Smirnof.paa` was Harri’s upload `SodaCan_Smirrnof.paa` (triple `r`), renamed to two `r`s so it matches `Keybro_SodaCan_Smirnof` and `config.cpp`.
+## Smirnof spelling
 
-Config paths are `KeybrosKiwiKai\data\<file>`. Pack with `-prefix=KeybrosKiwiKai` (see `KeybrosKiwiClothing/README.md` for the AddonBuilder pattern).
+Harri’s upload is `SodaCan_Smirrnof.paa` (**triple** `r`). `config.cpp` points at that exact name.
+
+`SodaCan_Smirnof.paa` (**double** `r`) is kept as an identical alias for older packs / docs. The live texture path is the triple-`r` file.
+
+Class / CE type stay `Keybro_SodaCan_Smirnof` (two `r`s, one `f`) — do not rename the class.
+
+Config paths are `KeybrosKiwiKai\data\<file>`. See `../README.md` for the AddonBuilder command.
