@@ -13,10 +13,13 @@ NZ hunting/outdoor **Kiwide** branding only. Do **not** use real Hunting & Fishi
 | `reference-kiwide-patch-pocket.png` | Harri close-up reference of patch + pocket (style/placement cue) |
 | `kiwide-wordmark-subtle.png` | Subtle slanted KIWIDE fabric-print wordmark, transparent background (640×166 RGBA) |
 | `preview-tee-flat.png` | Optional flat worn-tee mock (not a DayZ UV) |
+| `hunting-bush-camo.png` | Bush camo print leftover (from former `kiwiana-clothing/`) |
+| `hunting-earth-solid.png` | Earth solid leftover |
+| `pants-thigh-camo.png` | Pants thigh camo leftover |
 | `README.md` | This file |
 
 Related UV draft (composited):  
-`/cursor/stores/bc-c4db33bf-33f8-4084-b78f-d5357c9288eb/media/kiwiana-clothing/uv/tshirt_kiwide_marsh_camo_co_draft.png`  
+`/cursor/stores/bc-c4db33bf-33f8-4084-b78f-d5357c9288eb/media/clothing-layers/uv/tshirt_kiwide_marsh_camo_co_draft.png`  
 Dimensions: 1024×512 RGB — matches `tshirt_vanilla_co_ref.jpg`.
 
 Kiwide logo sources used:  
@@ -24,8 +27,8 @@ Kiwide logo sources used:
 
 ## How to composite onto the DayZ tee UV
 
-Target UV / `_co` layout: `media/kiwiana-clothing/uv/tshirt_vanilla_co_ref.jpg` (1024×512).  
-Optional hi-res guide: `media/kiwide/uv/tshirt_vanilla_co_ref.png` (2048×1024) — scale placements ×2 if working at hi-res.
+Target UV / `_co` layout: `media/clothing-layers/uv/tshirt_vanilla_co_ref.jpg` (1024×512).  
+Optional hi-res guide: `media/clothing-layers/kiwide/uv/tshirt_vanilla_co_ref.png` (2048×1024) — scale placements ×2 if working at hi-res.
 
 ### GIMP stack (bottom → top)
 

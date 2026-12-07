@@ -1,6 +1,6 @@
 # Clothing logo / solid layers
 
-Consolidated GIMP-ready logo layers, solids, prints, and tee templates (not food/drink packaging).
+Consolidated GIMP-ready logo layers, solids, prints, patches, finished `_co` textures, and UV drafts (not food/drink packaging).
 
 ## GIMP stack (recommended)
 
@@ -8,25 +8,26 @@ Bottom → top:
 
 1. **Base fabric** — `solids/` UV-sized RGB fill, or camo from `camo/` / `hunting-camo/`
 2. **Print / allover** — optional `prints/fern-subtle-allover.png` (soft overlay / multiply)
-3. **Chest or sleeve print** — transparent brand marks (Keybro / Kiwide / Hardcore)
+3. **Chest or sleeve print** — transparent brand marks (Keybro / Kiwide / Hardcore / Fonterra)
 4. **Patch** — optional fabric patch (`*-chest-patch.png` or `patches/<brand>/*-patch-*.png`) above zipper
 5. **Zipper** — chest-pocket zipper under the patch
 6. **Wear** — `prints/mud-dirt-wear.png` on top (multiply / soft light) for aging
 
 ## Layout
 
-- `keybrogaming/` — Keybro Gaming logo layers (chest + sleeve prints, transparent marks, patch + zipper)
-- `kiwide/` — Kiwide logo layers + sleeve/chest prints (+ pack brand sources; finished gear textures stay in `media/kiwide/`)
-- `camo/` — photoreal camo colour fabric bases (woodland, arid multi-tone, urban grey, NZ bush, snow, marsh reed alt, olive fleck) — see `camo/README.md`
-- `hunting-camo/` — marsh camo + Kiwide hunting patch/zipper set
-- `hardcoredayz/` — Hardcore DayZ chest-print text layer (`hardcore-dayz-lousy-shirt-text.png`)
-- `solids/` — solid / heather tee UV fabric bases (photoreal weave where noted)
-- `prints/` — allover fabric overlays + wear layers
-- `zenarchist/` — Anarchy Peace logo layers + black/white tee templates (brand source copied; finished `_co` textures stay in `media/Zenarchist/`)
+- `keybrogaming/` — Keybro Gaming logo layers, sleeve/chest prints, tee flats, patch + zipper
+- `kiwide/` — Kiwide logo layers + sleeve/chest prints; `finished/` gear `_co` textures; `uv/` vanilla UV refs
+- `zenarchist/` — Anarchy Peace logo layers + black/white tee templates; `finished/` `_co` textures
+- `hardcoredayz/` — Hardcore DayZ chest-print text layer
+- `fonterra/` — Fonterra hivis/beanie prints, logo layer, refs, UV draft
+- `camo/` — photoreal camo colour fabric bases — see `camo/README.md`
+- `hunting-camo/` — marsh camo + Kiwide hunting patch/zipper set + bush/earth leftovers
+- `solids/` — solid / heather tee UV fabric bases
+- `prints/` — NZ fern/koru/geo prints + allover overlays + wear layers
 - `logos-transparent/` — clean RGBA brand marks for compositing
-- `patches/` — coloured fabric chest patches (7 colours × Keybro / Kiwide / Zenarchist / Hardcore DayZ); see `patches/README.md`
-
-Old paths under `kiwiana-clothing/gimp-layers/`, `Zenarchist/gimp-layers/`, and `kiwide/gimp-layers/` have README stubs with file maps.
+- `patches/{brand}/` — coloured fabric chest patches (Keybro / Kiwide / Zenarchist / Hardcore DayZ)
+- `uv/` — shared tee/chestplate UV drafts and vanilla refs (drink-brand tee drafts live here)
+- `previews/` — workshop / marketing preview flats
 
 ## Camo (`camo/`) — colour fabric bases
 
@@ -53,27 +54,31 @@ See `camo/README.md` for stack notes. No real brand trademarks in filenames or p
 | `solid-coyote.png` | 2048×1024 | RGB | Coyote/tan tactical fabric |
 | `heather-grey.png` | 2048×1024 | RGB | Heather grey tee knit (melange) |
 
-## Keybro Gaming (`keybrogaming/`) — new print layers
+## Keybro Gaming (`keybrogaming/`)
 
 | File | Size | Mode | Use |
 |------|------|------|-----|
-| `keybrogaming-sleeve-mark.png` | 512×512 | RGBA | Small transparent sleeve print (from existing Keybro mark) |
-| `keybrogaming-chest-print.png` | 1024×1024 | RGBA | Larger distressed chest print (transparent; not on a patch) |
+| `keybrogaming-sleeve-mark.png` | 512×512 | RGBA | Small transparent sleeve print |
+| `keybrogaming-chest-print.png` | 1024×1024 | RGBA | Larger distressed chest print |
+| `keybrogaming-tee-chest.png` / `-sleeve.png` / `-back.png` | — | RGB | Flat tee composition refs |
 
 See `keybrogaming/README.md` for patch + zipper stack and earlier logo files.
 
-## Kiwide (`kiwide/`) — new print layers
+## Kiwide (`kiwide/`)
 
 | File | Size | Mode | Use |
 |------|------|------|-----|
 | `kiwide-sleeve-mark.png` | 512×512 | RGBA | Small transparent sleeve Kiwide mark |
 | `kiwide-chest-print.png` | 1024×1024 | RGBA | Larger transparent distressed chest print |
+| `finished/*_co.png` / `.paa` | — | — | Finished gear textures |
+| `uv/*` | — | — | Vanilla UV layout refs for gear |
 
 ## Prints (`prints/`)
 
-| File | Size | Mode | Use |
-|------|------|------|-----|
-| `fern-subtle-allover.png` | 1536×1536 | RGBA | Subtle NZ fern tone-on-tone allover overlay (soft/multiply) |
-| `mud-dirt-wear.png` | 1536×1536 | RGBA | Transparent mud/dirt wear for clothing aging |
+| File | Use |
+|------|-----|
+| `fern-subtle-allover.png` | Subtle NZ fern tone-on-tone allover overlay |
+| `mud-dirt-wear.png` | Transparent mud/dirt wear for clothing aging |
+| `fern-*-print.png`, `koru-*`, `kiwi-bird-print.png`, `nz-geo-panel.png`, `jersey-fern-*`, `hoodie-torso-fern.png` | NZ pattern / jersey print flats |
 
 Style: NZ hunting/outdoor + Keybro Gaming / Kiwide vibe. No real third-party brand marks (no Hunting & Fishing trademarks).

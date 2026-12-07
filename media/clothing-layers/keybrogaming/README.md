@@ -15,6 +15,7 @@ NZ **Keybro Gaming** brand layers for chest-patch + pocket construction (same st
 | `keybrogaming-logo-black-bg.png` | Logo on solid black (RGB) — brand reference / cutout source |
 | `keybrogaming-logo-sleeve.png` | Sleeve-scale logo layer (RGBA) |
 | `keybrogaming-logo-sleeve-black-bg.png` | Sleeve logo on solid black (RGB) |
+| `keybrogaming-tee-chest.png` / `-sleeve.png` / `-back.png` | Flat tee composition refs (from former `kiwiana-clothing/`) |
 | `README.md` | This file |
 
 Style references (hunting-camo construction):  
