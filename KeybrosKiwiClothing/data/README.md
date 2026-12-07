@@ -2,20 +2,31 @@
 
 Packed textures for this addon go here as `.paa` files. AddonBuilder only packs `*.paa` (see `../include.txt`).
 
-## Required for `Tshirt_keybrogaming`
+Drop Harri’s clothing inventory PAAs here with these exact filenames:
 
-| File | Config path |
+| File | Class |
 |---|---|
-| `tshirt_keybro_co.paa` | `KeybrosKiwiClothing\data\tshirt_keybro_co.paa` |
+| `tshirt_keybro_co.paa` | `Tshirt_keybrogaming` |
+| `tshirt_AB_co.paa` | `Tshirt_AB` |
+| `tshirt_black_ZEN.paa` | `Tshirt_black_ZEN` |
+| `tshirt_chch_co.paa` | `Tshirt_chch` |
+| `tshirt_HF.paa` | `Tshirt_HF` |
+| `tshirt_kiwi.paa` | `Tshirt_kiwi` |
+| `tshirt_kiwicamo.paa` | `Tshirt_kiwicamo` |
+| `tshirt_kiwide.paa` | `Tshirt_kiwide_classic` |
+| `tshirt_kiwide_black.paa` | `Tshirt_kiwide_black` |
+| `tshirt_kiwide_blk2.paa` | `Tshirt_kiwide_blk2` |
+| `tshirt_white_co.paa` | `Tshirt_white` |
+| `tshirt_ZenBlack.paa` | `Tshirt_ZenBlack` |
+| `hoodie_fonterra.paa` | `Hoodie_fonterra` |
+| `BeanieHat_fonterra.paa` | `BeanieHat_fonterra` |
+| `ballisticvest_kiwicamo.paa` | `PlateCarrierVest_kiwicamo` |
+| `mich2001_kiwi.paa` | `BallisticHelmet_kiwi` |
+| `tortila_Kiwide.paa` | `TortillaBag_tortila_Kiwide` |
 
-This file is **not** in the repo yet. Build it before packing:
+## Notes
 
-1. Export the vanilla tee UV diffuse (`tshirt_*_co.paa`) to PNG with TexView2 / ImageToPAA.
-2. In GIMP, composite print layers from `../../data/kiwiana-clothing/`:
-   - `keybrogaming-tee-chest.png` (chest)
-   - `keybrogaming-tee-sleeve.png` (sleeves)
-   - `keybrogaming-tee-back.png` (back, optional)
-3. Export a merged power-of-two PNG (1024 or 2048).
-4. Convert to `tshirt_keybro_co.paa` with ImageToPAA / TexView2 and place it in this folder.
-
-Do not rename a single print-layer PNG to `_co.paa` — it must cover the full tee UV.
+- Config paths are `KeybrosKiwiClothing\data\<file>.paa`.
+- If the inventory only has `mich2001_kiwi.png`, convert it to `mich2001_kiwi.paa` before packing.
+- Do not pack the duplicate `tshirt_keybro_co.png` — use the `.paa` only.
+- Print-layer PNGs for GIMP work stay in the Project store under `media/clothing-layers/` (not packed).
