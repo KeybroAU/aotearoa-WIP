@@ -36,6 +36,8 @@ Harri’s clothing PAA inventory skins live here under `data\` with the exact ba
 
 ## Pack
 
+`include.txt` is an AddonBuilder **whitelist**. It must list `*.cpp` and `$PBOPREFIX$` as well as `*.paa` — otherwise the PBO packs textures only and classes never load.
+
 In a Command Prompt, with `<DayZ Tools>` replaced by the Steam folder `steamapps\common\DayZ Tools` and `<folder>` by this `KeybrosKiwiClothing` folder:
 
 ```bat
@@ -44,4 +46,7 @@ In a Command Prompt, with `<DayZ Tools>` replaced by the Steam folder `steamapps
 
 Copy `mod.cpp` to `@KeybrosKiwiClothing\mod.cpp` (beside `addons`, not inside the PBO).
 
-The include list packs `config.cpp`, `$PBOPREFIX$`, and `.paa` files under `data\`. Source PNGs and READMEs stay out.
+Notes:
+- PBO **prefix** must stay `KeybrosKiwiClothing` (matches `hiddenSelectionsTextures` and `$PBOPREFIX$`). The server `@` folder can be named `@KeybroKiwianaClothing` or `@KeybrosKiwiClothing` — that name does not rewrite texture paths.
+- After packing, confirm the PBO contains `config.cpp` and `KeybrosKiwiClothing\data\*.paa` (not only PAAs).
+- Source PNGs and READMEs stay out of the PBO.
