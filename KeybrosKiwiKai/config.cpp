@@ -34,7 +34,6 @@ class CfgPatches
 			"Keybro_SodaCan_JD",
 			"Keybro_SodaCan_V",
 			"Keybro_SodaCan_JimBeam",
-			"Keybro_SodaCan_Sprite",
 			"Keybro_SodaCan_CCDry",
 			"Keybro_Chips_BluebirdReadySalted",
 			"Keybro_Chips_BluebirdSaltVinegar",
@@ -298,14 +297,6 @@ class CfgVehicles
 		descriptionShort = "Jim Beam bourbon and cola.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_jimbeam.paa"};
-	};
-	class Keybro_SodaCan_Sprite: SodaCan_Fronta
-	{
-		scope = 2;
-		displayName = "Sprite";
-		descriptionShort = "Lemon-lime soft drink.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_sprite_co.paa"};
 	};
 	class Keybro_SodaCan_CCDry: SodaCan_Cola
 	{
