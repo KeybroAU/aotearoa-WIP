@@ -1,0 +1,3 @@
+Foodstuffs NZ product image id=5030393
+CDN: https://a.fsimg.co.nz/product/retail/fan/image/master/5030393.png
+Processing: black→alpha, flat crop, mild unsharp clarity only. Real logos retained.
