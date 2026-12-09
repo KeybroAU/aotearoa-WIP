@@ -9,11 +9,11 @@ Packaging layers, wrappers, prints, flats, and source refs for NZ/AU food & drin
 - `drinks/rtd/` — ready-to-drink / spirits mixers (incl. Billy Maverick)
 - `drinks/energy/` — energy drinks
 - `drinks/refs-uploads/` — unlabeled UUID can/photo uploads from Harri
-- `food/chips/` — chip bags (Bluebird, …)
-- `food/chocolate/` — bars / biscuits (Cherry Ripe, Tim Tam, Whittaker’s, …)
+- `food/chips/` — chip bags (Bluebird, Grain Waves, Rashuns, Burger Rings, Shapes, …)
+- `food/chocolate/` — bars / biscuits (Cherry Ripe, Tim Tam, Whittaker’s, Cookie Time, …)
 - `food/spreads/` — spreads & butter (Anchor, Marmite NZ, Pics, Vegemite, …)
 - `food/cereal/` — cereal/cocoa (Milo, Weet-Bix, …)
-- `food/tinned/` — tinned goods (Wattie’s, …)
+- `food/tinned/` — tinned goods (Wattie’s, Pam’s fruit salad, …)
 - `food/ice-cream/` — ice cream (Tip Top, …)
 - `texture-fail-shots/` — in-game diagnosis screenshots for packaging texture fails
 
