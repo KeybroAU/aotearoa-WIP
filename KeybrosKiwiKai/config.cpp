@@ -39,8 +39,13 @@ class CfgPatches
 			"Keybro_Chips_BluebirdSaltVinegar",
 			"Keybro_Chips_BluebirdChicken",
 			"Keybro_Chips_MunchosTomato",
+			"Keybro_Chips_GrainWaves",
+			"Keybro_Chips_Rashuns",
+			"Keybro_Chips_BurgerRings",
 			"Keybro_Crackers_Shrewsbury",
 			"Keybro_Crackers_SaltedThins",
+			"Keybro_Crackers_Shapes",
+			"Keybro_Crackers_CookieTime",
 			"Keybro_Rice_Risotto",
 			"Keybro_PowderedMilk_Anchor",
 			"Keybro_Honey_Manuka",
@@ -63,6 +68,8 @@ class CfgPatches
 			"Keybro_Can_WattiesBeans_Opened",
 			"Keybro_Can_WattiesSpaghetti",
 			"Keybro_Can_WattiesSpaghetti_Opened",
+			"Keybro_Can_PamsFruitSalad",
+			"Keybro_Can_PamsFruitSalad_Opened",
 			"Keybro_Can_PB",
 			"Keybro_Can_PB_Opened"
 		};
@@ -341,6 +348,30 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_munchos__tomato_co.paa"};
 	};
+	class Keybro_Chips_GrainWaves: Chips
+	{
+		scope = 2;
+		displayName = "Grain Waves";
+		descriptionShort = "Wholegrain sour cream and chives snacks.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_grain_waves_co.paa"};
+	};
+	class Keybro_Chips_Rashuns: Chips
+	{
+		scope = 2;
+		displayName = "Rashuns";
+		descriptionShort = "Cheese and bacon flavoured corn snacks.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_rashuns_co.paa"};
+	};
+	class Keybro_Chips_BurgerRings: Chips
+	{
+		scope = 2;
+		displayName = "Burger Rings";
+		descriptionShort = "Burger flavoured ring snacks.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_burger_rings_co.paa"};
+	};
 
 	// --- Crackers / biscuits ---
 
@@ -359,6 +390,22 @@ class CfgVehicles
 		descriptionShort = "A packet of thins biscuts.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_crackers_thins_co.paa"};
+	};
+	class Keybro_Crackers_Shapes: Crackers
+	{
+		scope = 2;
+		displayName = "Shapes BBQ";
+		descriptionShort = "BBQ flavoured savoury crackers.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_shapes_co.paa"};
+	};
+	class Keybro_Crackers_CookieTime: Crackers
+	{
+		scope = 2;
+		displayName = "Cookie Time";
+		descriptionShort = "A pack of giant chocolate chip cookies.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_cookie_time_co.paa"};
 	};
 
 	// --- Staples ---
@@ -512,6 +559,22 @@ class CfgVehicles
 		descriptionShort = "Wattie's peaches in syrup.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_peaches_watties.paa"};
+	};
+	class Keybro_Can_PamsFruitSalad: PeachesCan
+	{
+		scope = 2;
+		displayName = "Pam's Fruit Salad";
+		descriptionShort = "Pam's fruit salad in syrup.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_fruit_salad_pams.paa"};
+	};
+	class Keybro_Can_PamsFruitSalad_Opened: PeachesCan_Opened
+	{
+		scope = 2;
+		displayName = "Pam's Fruit Salad";
+		descriptionShort = "Pam's fruit salad in syrup.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_fruit_salad_pams.paa"};
 	};
 	class Keybro_Can_WattiesBeans: BakedBeansCan
 	{
