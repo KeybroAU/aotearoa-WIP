@@ -1,0 +1,75 @@
+{
+  "_format": "devilz-retexture-project",
+  "_version": 4,
+  "item_name": "PlateCarrierVest_Black",
+  "item_class": "PlateCarrierVest_Black",
+  "item_root": "CfgVehicles",
+  "item_addon": "DZ_Characters_Vests",
+  "item_selections": [
+    "camoGround",
+    "camoMale",
+    "camoFemale"
+  ],
+  "item_textures": [
+    "\\dz\\characters\\vests\\data\\BallisticVest_black_co.paa",
+    "\\dz\\characters\\vests\\data\\BallisticVest_black_co.paa",
+    "\\dz\\characters\\vests\\data\\BallisticVest_black_co.paa"
+  ],
+  "item_texture_index": 0,
+  "model_path": "\\DZ\\characters\\vests\\plate_carrier_g.p3d",
+  "base_texture_path": "",
+  "color": "#c81e1e",
+  "color_strength": 1.0,
+  "use_recolour": true,
+  "overlays": [
+    {
+      "kind": "image",
+      "name": "camo-nz-bush.png",
+      "source_path": "C:\\Users\\harri\\AppData\\Local\\DevilZ DayZ Retexture Tool\\Library\\Pictures\\camo-nz-bush.png",
+      "text": "",
+      "font_path": null,
+      "text_color": "#ffffff",
+      "u": 0.5,
+      "v": 0.5,
+      "scale": 1.03,
+      "rotation": 0.0,
+      "opacity": 1.0,
+      "visible": true
+    },
+    {
+      "kind": "image",
+      "name": "keybrogaming-patch-olive.png",
+      "source_path": "C:\\Users\\harri\\AppData\\Local\\DevilZ DayZ Retexture Tool\\Library\\Pictures\\keybrogaming-patch-olive.png",
+      "text": "",
+      "font_path": null,
+      "text_color": "#ffffff",
+      "u": 0.16221552793280342,
+      "v": 0.6029671100295854,
+      "scale": 0.13,
+      "rotation": 90.0,
+      "opacity": 1.0,
+      "visible": true
+    },
+    {
+      "kind": "image",
+      "name": "keybrogaming-patch-olive.png",
+      "source_path": "C:\\Users\\harri\\AppData\\Local\\DevilZ DayZ Retexture Tool\\Library\\Pictures\\keybrogaming-patch-olive.png",
+      "text": "",
+      "font_path": null,
+      "text_color": "#ffffff",
+      "u": 0.21250767298670217,
+      "v": 0.8557972415873792,
+      "scale": 0.12,
+      "rotation": 90.0,
+      "opacity": 1.0,
+      "visible": true
+    }
+  ],
+  "part_designs": {},
+  "image_library": [],
+  "custom_models": [],
+  "mod_name": "",
+  "export_class": "",
+  "export_display": "",
+  "obfuscate": false
+}

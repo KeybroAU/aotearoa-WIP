@@ -1,0 +1,61 @@
+{
+  "_format": "devilz-retexture-project",
+  "_version": 4,
+  "item_name": "Raincoat_Black",
+  "item_class": "Raincoat_Black",
+  "item_root": "CfgVehicles",
+  "item_addon": "DZ_Characters_Tops",
+  "item_selections": [
+    "camoGround",
+    "camoMale",
+    "camoFemale"
+  ],
+  "item_textures": [
+    "\\dz\\characters\\tops\\data\\raincoat_g_black_co.paa",
+    "\\dz\\characters\\tops\\data\\raincoat_black_co.paa",
+    "\\dz\\characters\\tops\\data\\raincoat_black_co.paa"
+  ],
+  "item_texture_index": 1,
+  "model_path": "\\DZ\\characters\\tops\\raincoat_g.p3d",
+  "base_texture_path": "",
+  "color": "#c81e1e",
+  "color_strength": 1.0,
+  "use_recolour": false,
+  "overlays": [
+    {
+      "kind": "image",
+      "name": "camo-marsh-reed-alt.png",
+      "source_path": "C:\\Users\\harri\\AppData\\Local\\DevilZ DayZ Retexture Tool\\Library\\Pictures\\camo-marsh-reed-alt.png",
+      "text": "",
+      "font_path": null,
+      "text_color": "#ffffff",
+      "u": 0.5006305170239598,
+      "v": 0.5,
+      "scale": 1.02,
+      "rotation": 0.0,
+      "opacity": 1.0,
+      "visible": true
+    },
+    {
+      "kind": "image",
+      "name": "kiwide-patch-coyote.png",
+      "source_path": "C:\\Users\\harri\\AppData\\Local\\DevilZ DayZ Retexture Tool\\Library\\Pictures\\kiwide-patch-coyote.png",
+      "text": "",
+      "font_path": null,
+      "text_color": "#ffffff",
+      "u": 0.5447667087011349,
+      "v": 0.2414880201765448,
+      "scale": 0.08,
+      "rotation": 0.0,
+      "opacity": 1.0,
+      "visible": true
+    }
+  ],
+  "part_designs": {},
+  "image_library": [],
+  "custom_models": [],
+  "mod_name": "KiwideClothing",
+  "export_class": "",
+  "export_display": "KiwiDe Hunting Coat",
+  "obfuscate": false
+}
