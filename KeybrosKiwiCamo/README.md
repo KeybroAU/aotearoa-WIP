@@ -22,6 +22,16 @@ Only classes that already have vanilla cargo got larger `itemsCargoSize[]` (~2×
 
 `KiwiCamo_Pouches` has `inventorySlot[] += { "VestHolster" }` (same idea as `KeybrosPlateCarrierSlots`). Equip `KiwiCamo_Plate_Carrier`, put one pouch set in **Pouches**, a second in **Holster**. Trade-off: Holster slot is pouches *or* pistol holster. No need to load the separate slots addon for this camo carrier.
 
+## Tortilla bag: pouches OR First Aid Kit
+
+Reuses the bag’s existing **Tool** slot `Backpack_1` (vanilla Tortilla already has Chemlight / WalkieTalkie / Backpack_1 / NBCBag — no new `CfgSlots`).
+
+| Host | Slot | Attachables |
+|---|---|---|
+| `KiwiCamo_Tortilla` | `Backpack_1` (already on parent) | `PlateCarrierPouches` (+ colours / `KiwiCamo_Pouches`) **or** `FirstAidKit` **or** a normal tool |
+
+One item at a time in that slot. Side effect: FAK / pouches can also use `Backpack_1` on other backpacks that already expose it.
+
 ## Pack as `@KeybrosKiwiCamo`
 
 Textures are expected under `KeybrosKiwiCamo/data/*.paa` (same basenames as in `config.cpp`).
