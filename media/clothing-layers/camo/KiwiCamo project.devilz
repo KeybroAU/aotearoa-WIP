@@ -1,0 +1,48 @@
+{
+  "_format": "devilz-retexture-project",
+  "_version": 4,
+  "item_name": "TacticalGloves_Black",
+  "item_class": "TacticalGloves_Black",
+  "item_root": "CfgVehicles",
+  "item_addon": "DZ_Characters_Gloves",
+  "item_selections": [
+    "camoGround",
+    "camoMale",
+    "camoFemale",
+    "personality"
+  ],
+  "item_textures": [
+    "DZ\\characters\\gloves\\data\\TacticalGloves_black_co.paa",
+    "DZ\\characters\\gloves\\data\\TacticalGloves_black_co.paa",
+    "DZ\\characters\\gloves\\data\\TacticalGloves_black_co.paa"
+  ],
+  "item_texture_index": 0,
+  "model_path": "\\DZ\\characters\\gloves\\tactical_gloves_g.p3d",
+  "base_texture_path": "",
+  "color": "#c81e1e",
+  "color_strength": 1.0,
+  "use_recolour": false,
+  "overlays": [
+    {
+      "kind": "image",
+      "name": "camo-nz-bush.png",
+      "source_path": "C:\\Users\\harri\\AppData\\Local\\DevilZ DayZ Retexture Tool\\Library\\Pictures\\camo-nz-bush.png",
+      "text": "",
+      "font_path": null,
+      "text_color": "#ffffff",
+      "u": 0.5,
+      "v": 0.5,
+      "scale": 1.0,
+      "rotation": 0.0,
+      "opacity": 1.0,
+      "visible": true
+    }
+  ],
+  "part_designs": {},
+  "image_library": [],
+  "custom_models": [],
+  "mod_name": "KiwiCamo",
+  "export_class": "KiwiCamo_Tactical_Gloves",
+  "export_display": "KiwiCamo Tactical Gloves",
+  "obfuscate": false
+}
