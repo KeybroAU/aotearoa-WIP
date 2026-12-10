@@ -3,10 +3,11 @@
 //
 // Keybro edits on top of Harri's DevilZ export:
 // - itemsCargoSize[] bumped on every class that already has cargo (see comments).
-// - KiwiCamo_Pouches can attach into VestHolster (second pouch set), same pattern
-//   as KeybrosPlateCarrierSlots — so this pack does not need that separate PBO.
-// - Tortilla bag: pouches OR First Aid Kit on vanilla Tool slot "Backpack_1"
-//   (bag already has that proxy — no new CfgSlots).
+// - Double pouches on plate carrier: VestPouch + VestHolster (same idea as
+//   KeybrosPlateCarrierSlots — this pack does not need that separate PBO).
+// - Tortilla: First Aid Kit only on Tool slot Backpack_1. Plate pouches are
+//   NOT attachable to the bag — Backpack_1 / NBCBag proxies orient pouch
+//   meshes ~90° wrong with no good existing proxy without P3D work.
 //
 class CfgPatches
 {
@@ -55,7 +56,7 @@ class CfgVehicles
 	class GP5GasMask;
 	class GhillieAtt_Tan;
 	class TacticalGloves_Black;
-	// PlateCarrierPouches + FirstAidKit redefined with bodies further down (Backpack_1).
+	// PlateCarrierPouches + FirstAidKit redefined with bodies further down.
 
 	// Helmet / mask / gloves / boots / hood / gas mask / ghillie: vanilla has no
 	// itemsCargoSize (attachments only or none) — left alone so we don't invent cargo.
@@ -77,12 +78,11 @@ class CfgVehicles
 		displayName = "Kiwi Camo Tortilla Bag";
 		// Vanilla TortillaBag ~7x8 (56). Bump ~1.6x — Harri: tune freely.
 		itemsCargoSize[] = {9, 10};
-		// Attachments (vanilla Tortilla already has these proxies — do not wipe with =):
+		// Vanilla Tortilla attachments (do not wipe with =):
 		//   Chemlight, WalkieTalkie, Backpack_1 (Tool), NBCBag
-		// Pouches + FirstAidKit reuse "Backpack_1" (see PlateCarrierPouches / FirstAidKit
-		// below). Trade-off: Tool slot holds ONE of tool / pouches / First Aid Kit.
-		// Harri: to use a different existing slot, change Backpack_1 there (e.g. NBCBag).
-		// No attachments[] change needed — Backpack_1 is already on the parent.
+		// FirstAidKit may use Backpack_1 (see below). Plate pouches intentionally
+		// do NOT — Tool / NBC proxies are wrong for vest-pouch meshes (stick out
+		// ~90°). No new CfgSlots / P3D in this pack.
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiCamo\data\KiwiCamo_Tortilla_co.paa",
@@ -132,8 +132,12 @@ class CfgVehicles
 		scope = 2;
 		displayName = "KiwiCamo Plate Carrier";
 		// Vanilla plate carrier has no own cargo (storage is on pouches).
-		// VestPouch + VestHolster already inherited from PlateCarrierVest —
-		// second pouch set works once KiwiCamo_Pouches lists VestHolster below.
+		// Explicit host slots so two pouch sets can attach (never = — would wipe).
+		attachments[] +=
+		{
+			"VestPouch",
+			"VestHolster"
+		};
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiCamo\data\KiwiCamo_Plate_Carrier_co.paa",
@@ -142,23 +146,23 @@ class CfgVehicles
 		};
 	};
 	// -------------------------------------------------------------------------
-	// TORTILLA TOOL SLOT — pouches OR First Aid Kit (reuse Backpack_1 proxy)
-	// Applies to all PlateCarrierPouches colour variants + vanilla FirstAidKit.
-	// Side effect: those items can also sit in Backpack_1 on other bags that
-	// already have that slot. Harri: drop Backpack_1 from either block to undo.
+	// PLATE CARRIER — pouches attach into VestPouch AND VestHolster (two sets)
+	// Tortilla Tool slot is First Aid Kit only (not pouches — proxy orientation).
 	// -------------------------------------------------------------------------
 	class PlateCarrierPouches: Clothing
 	{
+		// Vanilla already has VestPouch. Add VestHolster for a second set on any
+		// plate carrier (same pattern as KeybrosPlateCarrierSlots). No Backpack_1.
 		inventorySlot[] +=
 		{
-			"Backpack_1"		// Tortilla / backpack Tool slot (ghost: tools)
+			"VestHolster"
 		};
 	};
 	class FirstAidKit: Container_Base
 	{
 		inventorySlot[] +=
 		{
-			"Backpack_1"		// same Tool slot — alternate to pouches
+			"Backpack_1"		// Tortilla / backpack Tool slot (ghost: tools)
 		};
 	};
 
@@ -168,13 +172,12 @@ class CfgVehicles
 		displayName = "KiwiCamo Pouches";
 		// Vanilla pouches ~5x3 (15). Bump ~2.3x per pouch set — Harri: tune freely.
 		itemsCargoSize[] = {7, 5};
-		// VestHolster = second set on plate carrier (see KeybrosPlateCarrierSlots).
-		// Backpack_1 also listed here so this camo class stays clear if the parent
-		// override above is removed. Inherited VestPouch stays via +=.
+		// Explicit vest slots: one set in Pouches, one in Holster. Not cargo.
+		// Not Backpack_1 — Tortilla Tool proxy orients these meshes badly.
 		inventorySlot[] +=
 		{
-			"VestHolster",
-			"Backpack_1"
+			"VestPouch",
+			"VestHolster"
 		};
 		hiddenSelectionsTextures[] =
 		{

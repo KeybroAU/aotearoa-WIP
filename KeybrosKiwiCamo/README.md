@@ -20,17 +20,24 @@ Only classes that already have vanilla cargo got larger `itemsCargoSize[]` (~2×
 
 ## Double pouches (in this PBO)
 
-`KiwiCamo_Pouches` has `inventorySlot[] += { "VestHolster" }` (same idea as `KeybrosPlateCarrierSlots`). Equip `KiwiCamo_Plate_Carrier`, put one pouch set in **Pouches**, a second in **Holster**. Trade-off: Holster slot is pouches *or* pistol holster. No need to load the separate slots addon for this camo carrier.
+One plate carrier takes **two** pouch sets at once:
 
-## Tortilla bag: pouches OR First Aid Kit
+| Host | Slot | Attachable |
+|---|---|---|
+| `KiwiCamo_Plate_Carrier` | `VestPouch` | `KiwiCamo_Pouches` / `PlateCarrierPouches` (+ colours) |
+| `KiwiCamo_Plate_Carrier` | `VestHolster` | second pouch set (same classes) |
 
-Reuses the bag’s existing **Tool** slot `Backpack_1` (vanilla Tortilla already has Chemlight / WalkieTalkie / Backpack_1 / NBCBag — no new `CfgSlots`).
+`PlateCarrierPouches` and `KiwiCamo_Pouches` list `VestPouch` + `VestHolster` (Holster via `+=` on the base; camo class lists both explicitly). Trade-off: Holster is pouches *or* pistol holster. No need to load `KeybrosPlateCarrierSlots` for this camo carrier. Pouches are **not** vest cargo — they attach into those slots only.
+
+## Tortilla bag: First Aid Kit only (no pouches)
+
+Vanilla Tortilla already has Chemlight / WalkieTalkie / `Backpack_1` (Tool) / `NBCBag` — no new `CfgSlots`.
 
 | Host | Slot | Attachables |
 |---|---|---|
-| `KiwiCamo_Tortilla` | `Backpack_1` (already on parent) | `PlateCarrierPouches` (+ colours / `KiwiCamo_Pouches`) **or** `FirstAidKit` **or** a normal tool |
+| `KiwiCamo_Tortilla` | `Backpack_1` (already on parent) | `FirstAidKit` **or** a normal tool |
 
-One item at a time in that slot. Side effect: FAK / pouches can also use `Backpack_1` on other backpacks that already expose it.
+**Why pouches are not on the bag:** plate-pouch meshes are built for `VestPouch` / `VestHolster`. Putting them on `Backpack_1` (Tool) makes them stick out ~90°. `NBCBag` / strap proxies are also wrong without a custom P3D proxy. Dropped pouch-on-bag; keep FAK on Tool.
 
 ## Central Economy (`ce/types.xml`)
 
