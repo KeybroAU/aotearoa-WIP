@@ -1,5 +1,11 @@
 // Made with DevilZ DayZ Retexture Tool - The Devils Wish
 // Mod pack: 19 retextured DayZ items
+//
+// Keybro edits on top of Harri's DevilZ export:
+// - itemsCargoSize[] bumped on every class that already has cargo (see comments).
+// - KiwiCamo_Pouches can attach into VestHolster (second pouch set), same pattern
+//   as KeybrosPlateCarrierSlots — so this pack does not need that separate PBO.
+//
 class CfgPatches
 {
 	class KeybrosKiwiCamo
@@ -45,6 +51,10 @@ class CfgVehicles
 	class GP5GasMask;
 	class GhillieAtt_Tan;
 	class TacticalGloves_Black;
+
+	// Helmet / mask / gloves / boots / hood / gas mask / ghillie: vanilla has no
+	// itemsCargoSize (attachments only or none) — left alone so we don't invent cargo.
+
 	class KiwiCamo_Mich2001: Mich2001Helmet
 	{
 		scope = 2;
@@ -60,6 +70,8 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Kiwi Camo Tortilla Bag";
+		// Vanilla TortillaBag ~7x8 (56). Bump ~1.6x — Harri: tune freely.
+		itemsCargoSize[] = {9, 10};
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiCamo\data\KiwiCamo_Tortilla_co.paa",
@@ -82,6 +94,8 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Kiwicamo Cargo Pants";
+		// Vanilla CargoPants ~5x4 (20). Bump ~2x — Harri: tune freely.
+		itemsCargoSize[] = {7, 6};
 		hiddenSelectionsTextures[] =
 		{
 			"DZ\characters\pants\data\CargoPants_g_Black_co.paa",
@@ -93,6 +107,8 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "KiwiCamo Hunting Jacket";
+		// Vanilla HuntingJacket ~6x4 (24). Bump 2x — Harri: tune freely.
+		itemsCargoSize[] = {8, 6};
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiCamo\data\KiwiCamo_Hunting_Jacket_co.paa",
@@ -104,6 +120,9 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "KiwiCamo Plate Carrier";
+		// Vanilla plate carrier has no own cargo (storage is on pouches).
+		// VestPouch + VestHolster already inherited from PlateCarrierVest —
+		// second pouch set works once KiwiCamo_Pouches lists VestHolster below.
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiCamo\data\KiwiCamo_Plate_Carrier_co.paa",
@@ -115,6 +134,15 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "KiwiCamo Pouches";
+		// Vanilla pouches ~5x3 (15). Bump ~2.3x per pouch set — Harri: tune freely.
+		itemsCargoSize[] = {7, 5};
+		// Double pouches: allow this set into VestHolster (holster proxy / slot),
+		// same as KeybrosPlateCarrierSlots on PlateCarrierPouches. Use += so
+		// inherited VestPouch stays. Trade-off: Holster OR second pouches.
+		inventorySlot[] +=
+		{
+			"VestHolster"
+		};
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiCamo\data\KiwiCamo_Pouches_co.paa",
@@ -126,6 +154,8 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "KiwiCamo Tactical Shirt";
+		// Vanilla TacticalShirt ~6x4 (24). Bump 2x — Harri: tune freely.
+		itemsCargoSize[] = {8, 6};
 		hiddenSelectionsTextures[] =
 		{
 			"\dz\characters\tops\data\PCU5Jacket_ground_Olive_co.paa",
@@ -137,6 +167,8 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "KiwiCamo TShirt";
+		// Vanilla TShirt ~3x3 (9). Bump ~2.2x — Harri: tune (KeybroGaming tee uses 8x10).
+		itemsCargoSize[] = {5, 4};
 		hiddenSelectionsTextures[] =
 		{
 			"\DZ\characters\tops\Data\tshirt_ground_black_co.paa",
@@ -148,6 +180,8 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "KiwiCamo Hoodie";
+		// Vanilla Hoodie ~5x3 (15). Bump ~2.3x — Harri: tune freely.
+		itemsCargoSize[] = {7, 5};
 		hiddenSelectionsTextures[] =
 		{
 			"\dz\characters\tops\data\hoodie_m_grd_brown_co.paa",
@@ -159,6 +193,8 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "KiwiCamo NBC Jacket";
+		// Vanilla NBC jacket ~4x3 (12). Bump 2.5x — Harri: tune freely.
+		itemsCargoSize[] = {6, 5};
 		hiddenSelectionsTextures[] =
 		{
 			"\dz\characters\tops\Data\NBC_Jacket_g_white_co.paa",
@@ -170,6 +206,8 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "KiwiCamo NBC Pants";
+		// Vanilla NBC pants ~4x3 (12). Bump 2.5x — Harri: tune freely.
+		itemsCargoSize[] = {6, 5};
 		hiddenSelectionsTextures[] =
 		{
 			"KeybrosKiwiCamo\data\KiwiCamo_NBC_Pants_co.paa",
