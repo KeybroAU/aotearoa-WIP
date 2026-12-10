@@ -1,6 +1,8 @@
 // KeybrosKiwiClothing. Packed .paa files live in data\.
 // Source print-layer PNGs stay in Project store media/clothing-layers/ (not packed).
 // Texture basenames match Harri's clothing PAA inventory; convert mich2001_kiwi.png → .paa before packing.
+// Kiwi terrain camo layers (bush/swamp/alpine/coastal/dusk/volcanic/tussock): convert UV-mapped
+// _co PNGs with ImageToPAA into the data\*.paa names referenced below before packing.
 
 class CfgPatches
 {
@@ -15,12 +17,26 @@ class CfgPatches
 			"Tshirt_HF",
 			"Tshirt_kiwi",
 			"Tshirt_kiwicamo",
+			"Tshirt_kiwi_bush",
+			"Tshirt_kiwi_swamp",
+			"Tshirt_kiwi_alpine",
+			"Tshirt_kiwi_coastal",
+			"Tshirt_kiwi_dusk",
+			"Tshirt_kiwi_volcanic",
+			"Tshirt_kiwi_tussock",
 			"Tshirt_kiwide_classic",
 			"Tshirt_kiwide_black",
 			"Tshirt_kiwide_blk2",
 			"Tshirt_white",
 			"Tshirt_ZenBlack",
 			"Hoodie_fonterra",
+			"Hoodie_kiwi_bush",
+			"Hoodie_kiwi_swamp",
+			"Hoodie_kiwi_alpine",
+			"Hoodie_kiwi_coastal",
+			"Hoodie_kiwi_dusk",
+			"Hoodie_kiwi_volcanic",
+			"Hoodie_kiwi_tussock",
 			"BeanieHat_fonterra",
 			"PlateCarrierVest_kiwicamo",
 			"BallisticHelmet_kiwi",
@@ -144,6 +160,99 @@ class CfgVehicles
 		};
 	};
 
+	// --- Kiwi terrain camo tees (source layers: media/clothing-layers/kiwi-camo/) ---
+
+	class Tshirt_kiwi_bush: Tshirt_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Bush Camo T-Shirt";
+		descriptionShort = "Photoreal NZ bush fern undergrowth camo tee.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\tshirt_kiwi_bush_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_bush_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_bush_co.paa"
+		};
+	};
+
+	class Tshirt_kiwi_swamp: Tshirt_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Swamp Camo T-Shirt";
+		descriptionShort = "Photoreal NZ raupo reed swamp camo tee.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\tshirt_kiwi_swamp_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_swamp_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_swamp_co.paa"
+		};
+	};
+
+	class Tshirt_kiwi_alpine: Tshirt_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Alpine Camo T-Shirt";
+		descriptionShort = "Photoreal NZ alpine schist camo tee.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\tshirt_kiwi_alpine_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_alpine_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_alpine_co.paa"
+		};
+	};
+
+	class Tshirt_kiwi_coastal: Tshirt_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Coastal Camo T-Shirt";
+		descriptionShort = "Photoreal NZ coastal kelp camo tee.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\tshirt_kiwi_coastal_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_coastal_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_coastal_co.paa"
+		};
+	};
+
+	class Tshirt_kiwi_dusk: Tshirt_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Dusk Camo T-Shirt";
+		descriptionShort = "Photoreal NZ twilight dusk camo tee.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\tshirt_kiwi_dusk_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_dusk_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_dusk_co.paa"
+		};
+	};
+
+	class Tshirt_kiwi_volcanic: Tshirt_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Volcanic Camo T-Shirt";
+		descriptionShort = "Photoreal NZ volcanic scoria camo tee.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\tshirt_kiwi_volcanic_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_volcanic_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_volcanic_co.paa"
+		};
+	};
+
+	class Tshirt_kiwi_tussock: Tshirt_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Tussock Camo T-Shirt";
+		descriptionShort = "Photoreal NZ golden tussock camo tee.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\tshirt_kiwi_tussock_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_tussock_co.paa",
+			"KeybrosKiwiClothing\data\tshirt_kiwi_tussock_co.paa"
+		};
+	};
+
 	// Distinct from kiwide pack class Tshirt_kiwide (uses tshirt_kiwide_co.paa).
 	class Tshirt_kiwide_classic: Tshirt_ColorBase
 	{
@@ -222,6 +331,99 @@ class CfgVehicles
 			"KeybrosKiwiClothing\data\hoodie_fonterra.paa",
 			"KeybrosKiwiClothing\data\hoodie_fonterra.paa",
 			"KeybrosKiwiClothing\data\hoodie_fonterra.paa"
+		};
+	};
+
+	// --- Kiwi terrain camo hoodies (same colourways as tee set; pants not patterned yet) ---
+
+	class Hoodie_kiwi_bush: Hoodie_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Bush Camo Hoodie";
+		descriptionShort = "Photoreal NZ bush fern undergrowth camo hoodie.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\hoodie_kiwi_bush_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_bush_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_bush_co.paa"
+		};
+	};
+
+	class Hoodie_kiwi_swamp: Hoodie_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Swamp Camo Hoodie";
+		descriptionShort = "Photoreal NZ raupo reed swamp camo hoodie.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\hoodie_kiwi_swamp_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_swamp_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_swamp_co.paa"
+		};
+	};
+
+	class Hoodie_kiwi_alpine: Hoodie_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Alpine Camo Hoodie";
+		descriptionShort = "Photoreal NZ alpine schist camo hoodie.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\hoodie_kiwi_alpine_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_alpine_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_alpine_co.paa"
+		};
+	};
+
+	class Hoodie_kiwi_coastal: Hoodie_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Coastal Camo Hoodie";
+		descriptionShort = "Photoreal NZ coastal kelp camo hoodie.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\hoodie_kiwi_coastal_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_coastal_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_coastal_co.paa"
+		};
+	};
+
+	class Hoodie_kiwi_dusk: Hoodie_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Dusk Camo Hoodie";
+		descriptionShort = "Photoreal NZ twilight dusk camo hoodie.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\hoodie_kiwi_dusk_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_dusk_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_dusk_co.paa"
+		};
+	};
+
+	class Hoodie_kiwi_volcanic: Hoodie_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Volcanic Camo Hoodie";
+		descriptionShort = "Photoreal NZ volcanic scoria camo hoodie.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\hoodie_kiwi_volcanic_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_volcanic_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_volcanic_co.paa"
+		};
+	};
+
+	class Hoodie_kiwi_tussock: Hoodie_ColorBase
+	{
+		scope = 2;
+		displayName = "Kiwi Tussock Camo Hoodie";
+		descriptionShort = "Photoreal NZ golden tussock camo hoodie.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiClothing\data\hoodie_kiwi_tussock_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_tussock_co.paa",
+			"KeybrosKiwiClothing\data\hoodie_kiwi_tussock_co.paa"
 		};
 	};
 

@@ -467,25 +467,6 @@
         <value name="Tier2" />
         <value name="Tier3" />
     </type>
-    <type name="Keybro_SodaCan_Sprite">
-        <nominal>20</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>16</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="food" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <usage name="Industrial" />
-        <usage name="School" />
-        <usage name="Office" />
-        <value name="Tier1" />
-        <value name="Tier2" />
-        <value name="Tier3" />
-    </type>
     <type name="Keybro_SodaCan_CCDry">
         <nominal>20</nominal>
         <lifetime>14400</lifetime>
@@ -577,6 +558,60 @@
         <usage name="Office" />
         <value name="Tier1" />
     </type>
+    <type name="Keybro_Chips_GrainWaves">
+        <nominal>7</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>5</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="food" />
+        <tag name="shelves" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="Industrial" />
+        <usage name="School" />
+        <usage name="Office" />
+        <value name="Tier1" />
+    </type>
+    <type name="Keybro_Chips_Rashuns">
+        <nominal>7</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>5</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="food" />
+        <tag name="shelves" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="Industrial" />
+        <usage name="School" />
+        <usage name="Office" />
+        <value name="Tier1" />
+    </type>
+    <type name="Keybro_Chips_BurgerRings">
+        <nominal>7</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>5</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="food" />
+        <tag name="shelves" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="Industrial" />
+        <usage name="School" />
+        <usage name="Office" />
+        <value name="Tier1" />
+    </type>
     <type name="Keybro_Crackers_Shrewsbury">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
@@ -596,6 +631,42 @@
         <value name="Tier1" />
     </type>
     <type name="Keybro_Crackers_SaltedThins">
+        <nominal>8</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>6</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="food" />
+        <tag name="shelves" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="Industrial" />
+        <usage name="School" />
+        <usage name="Office" />
+        <value name="Tier1" />
+    </type>
+    <type name="Keybro_Crackers_Shapes">
+        <nominal>8</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>6</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="food" />
+        <tag name="shelves" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="Industrial" />
+        <usage name="School" />
+        <usage name="Office" />
+        <value name="Tier1" />
+    </type>
+    <type name="Keybro_Crackers_CookieTime">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -822,6 +893,23 @@
         <value name="Tier2" />
     </type>
     <type name="Keybro_Can_WattiesPeaches">
+        <nominal>6</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>4</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="food" />
+        <tag name="shelves" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="Farm" />
+        <value name="Tier1" />
+        <value name="Tier2" />
+    </type>
+    <type name="Keybro_Can_PamsFruitSalad">
         <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
