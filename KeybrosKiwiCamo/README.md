@@ -32,6 +32,22 @@ Reuses the bag’s existing **Tool** slot `Backpack_1` (vanilla Tortilla already
 
 One item at a time in that slot. Side effect: FAK / pouches can also use `Backpack_1` on other backpacks that already expose it.
 
+## Central Economy (`ce/types.xml`)
+
+Mission-side only — not packed into the PBO. All **19** classnames are listed with Military-leaning rates based on vanilla parents (NBC set + ghillie wrap enabled at low rates where vanilla was `nominal` 0).
+
+```
+mpmissions\dayzOffline.chernarusplus\keybroskiwicamo_ce\types.xml
+```
+
+In `cfgeconomycore.xml` inside `<economycore>`:
+
+```xml
+<ce folder="keybroskiwicamo_ce">
+    <file name="types.xml" type="types" />
+</ce>
+```
+
 ## Pack as `@KeybrosKiwiCamo`
 
 Textures are expected under `KeybrosKiwiCamo/data/*.paa` (same basenames as in `config.cpp`).
