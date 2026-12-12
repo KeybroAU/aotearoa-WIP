@@ -1,0 +1,8 @@
+Kellogg’s Nutri-Grain cereal box (real brand packaging — Harri upload)
+
+File: nutri-grain-box.png
+- Product: Kellogg’s Nutri-Grain 290g (AU/NZ front; 4 Health Star Rating)
+- Resolution: 529×794 PNG (RGBA)
+- Source: Harri Evans upload, coordinator-copied into Project store
+  Original asset id: 535d5119-b6e7-4584-b509-b9c3ab1e77a9.png
+- Notes: Flat front-of-box crop suitable for DayZ cereal-box UV. Clarity/flat crop only — no AI regenerate.

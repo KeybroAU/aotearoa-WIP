@@ -1,0 +1,21 @@
+Milo cereal packaging refs (real brand product photography — no AI regenerate)
+
+1) milo-cereal-620g-official-au.png
+   - Product: Nestlé MILO Cereal 620g (AU/NZ packaging; Health Star Rating)
+   - Source page: https://www.milo.com.au/cereal-620g
+   - Direct image: https://www.milo.com.au/sites/default/files/2025-05/9300605153578_C1L1_EN_1734409360075.png
+   - Resolution: 3780×3780 PNG
+   - Notes: Official Nestlé MILO Australia pack shot (slight 3/4 studio angle showing front + left side). Best UV-wrap resolution.
+
+2) milo-cereal-620g-foodstuffs-nw-5320050.png
+   - Product: Nestlé Milo Breakfast Cereal 620g (NZ retail)
+   - Source page: https://www.newworld.co.nz/shop/product/5320050_ea_000nw?name=nestle-milo-breakfast-cereal
+   - Direct image (Foodstuffs CDN master): https://a.fsimg.co.nz/product/retail/fan/image/master/5320050.png
+   - Resolution: 800×800 PNG
+   - Notes: Flat front-of-box product master (Foodstuffs NZ / New World id 5320050). Lower res than official AU; useful as flat-front reference.
+
+Existing legacy refs (powder tin, NOT cereal box — kept for history):
+- milo.jpg / milo.png — Nestlé Milo Classic NZ Taste 1kg powder tin (not cereal)
+
+Wikimedia note:
+- File:Milo_Duo_cereal.jpg is cereal pieces close-up / Duo variant photo — not used as primary box front.
