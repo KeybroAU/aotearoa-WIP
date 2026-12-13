@@ -14,7 +14,7 @@ Required for the reported white/silver items:
 
 ## Snack wave (KEY-60) — expected PAAs
 
-Convert Project-store `*-print.png` panels with ImageToPAA into `data\` before pack:
+Legacy Chips classnames kept for CE; Harri’s asset-list salted remounts use Crackers (below).
 
 | File | Class |
 |---|---|
@@ -23,9 +23,45 @@ Convert Project-store `*-print.png` panels with ImageToPAA into `data\` before p
 | `chips_burger_rings_co.paa` | `Keybro_Chips_BurgerRings` |
 | `crackers_shapes_co.paa` | `Keybro_Crackers_Shapes` |
 | `crackers_cookie_time_co.paa` | `Keybro_Crackers_CookieTime` |
-| `canned_fruit_salad_pams.paa` | `Keybro_Can_PamsFruitSalad` (+ `_Opened`) |
+| `canned_Fruitsalad.paa` | `Keybro_Can_PamsFruitSalad` (+ `_Opened`) |
 
-PNG sources: `media/food-drink/food/{chips,chocolate,tinned}/…`
+## Salted crackers + lollies (Harri asset list)
+
+All inherit vanilla `Crackers` (same UV as `salted_crackers_thins_co` / salted packs). Not CandyBox.
+
+| File | Class |
+|---|---|
+| `salted_BurgerRings.paa` | `Keybro_Crackers_BurgerRings` |
+| `salted_GrainWaves.paa` | `Keybro_Crackers_GrainWaves` |
+| `salted_Rashuns.paa` | `Keybro_Crackers_Rashuns` |
+| `salted_ChickenCrimpy.paa` | `Keybro_Crackers_ChickenCrimpy` |
+| `salted_Cheese&Bacon.paa` | `Keybro_Crackers_CheeseBacon` |
+| `salted_pizza.paa` | `Keybro_Crackers_Pizza` |
+| `salted_ToffeePops.paa` | `Keybro_Crackers_ToffeePops` |
+| `Jetplanes.paa` | `Keybro_Crackers_Jetplanes` |
+| `Minties.paa` | `Keybro_Crackers_Minties` |
+| `WineGums.paa` | `Keybro_Crackers_WineGums` |
+| `FruitBurst.paa` | `Keybro_Crackers_FruitBurst` |
+| `LollyScramble.paa` | `Keybro_Crackers_LollyScramble` |
+| `PineappleLumps.paa` | `Keybro_Crackers_PineappleLumps` |
+| `HokeyPokey.paa` | `Keybro_Crackers_HokeyPokey` |
+| `MilkBottles.paa` | `Keybro_Crackers_MilkBottles` |
+| `Milkshakes.paa` | `Keybro_Crackers_Milkshakes` |
+| `TangyFruits.paa` | `Keybro_Crackers_TangyFruits` (Library: `media/…/lollies/tangy-fruits/`) |
+| `zagorky_Spaceman.paa` | `Keybro_Crackers_Spaceman` (Library: `media/…/lollies/spaceman/`) |
+
+## Cereal / extras from asset list
+
+| File | Class |
+|---|---|
+| `cerealbox_HoneyPuff.paa` | `Keybro_Cereal_HoneyPuffs` |
+| `cerealbox_Milo.paa` | `Keybro_Cereal_Milo` |
+| `cerealbox_NUTRIGRAIN.paa` | `Keybro_Cereal_NutriGrain` |
+| `RiceCrispies.paa` | `Keybro_Cereal_RiceCrispies` |
+| `zagorky_CherryRipe.paa` | `Keybro_Zagorky_CherryRipe` |
+| `FoodCan_250g_TUX_CO.paa` | `Keybro_Can_Tux` (+ `_Opened`) |
+
+PNG sources: `media/food-drink/food/{chips,chocolate,tinned,lollies,cereal}/…`
 
 ## Smirnof spelling
 

@@ -3,6 +3,8 @@
 // Ready Salted, Munchos, and Anchor milk keep a double underscore in the PAA filename (chips__/powdered_milk__…).
 // Smirnof class stays Keybro_SodaCan_Smirnof; its PAA file is SodaCan_Smirrnof.paa (triple r, Harri upload name).
 // Full PAA set: every texture in Harri's data folder maps to a Keybro_ class below.
+// Lolly packs + salted_* snack packs use Crackers (salted-cracker UV), not CandyBox.
+// TangyFruits.paa / zagorky_Spaceman.paa: convert from Library media/food-drink/food/lollies/ if missing.
 
 class CfgPatches
 {
@@ -46,6 +48,31 @@ class CfgPatches
 			"Keybro_Crackers_SaltedThins",
 			"Keybro_Crackers_Shapes",
 			"Keybro_Crackers_CookieTime",
+			"Keybro_Crackers_BurgerRings",
+			"Keybro_Crackers_GrainWaves",
+			"Keybro_Crackers_Rashuns",
+			"Keybro_Crackers_ChickenCrimpy",
+			"Keybro_Crackers_CheeseBacon",
+			"Keybro_Crackers_Pizza",
+			"Keybro_Crackers_ToffeePops",
+			"Keybro_Crackers_Jetplanes",
+			"Keybro_Crackers_Minties",
+			"Keybro_Crackers_WineGums",
+			"Keybro_Crackers_FruitBurst",
+			"Keybro_Crackers_LollyScramble",
+			"Keybro_Crackers_PineappleLumps",
+			"Keybro_Crackers_HokeyPokey",
+			"Keybro_Crackers_MilkBottles",
+			"Keybro_Crackers_Milkshakes",
+			"Keybro_Crackers_TangyFruits",
+			"Keybro_Crackers_Spaceman",
+			"Keybro_Cereal_HoneyPuffs",
+			"Keybro_Cereal_Milo",
+			"Keybro_Cereal_NutriGrain",
+			"Keybro_Cereal_RiceCrispies",
+			"Keybro_Zagorky_CherryRipe",
+			"Keybro_Can_Tux",
+			"Keybro_Can_Tux_Opened",
 			"Keybro_Rice_Risotto",
 			"Keybro_PowderedMilk_Anchor",
 			"Keybro_Honey_Manuka",
@@ -127,6 +154,8 @@ class CfgVehicles
 	class BakedBeansCan_Opened;
 	class SpaghettiCan;
 	class SpaghettiCan_Opened;
+	class DogFoodCan;
+	class DogFoodCan_Opened;
 	class UnknownFoodCan;
 	class UnknownFoodCan_Opened;
 
@@ -329,7 +358,7 @@ class CfgVehicles
 		displayName = "Jim Beam & Cola";
 		descriptionShort = "Jim Beam bourbon and cola.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_jimbeam.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_JimBeam.paa"};
 	};
 	class Keybro_SodaCan_CCDry: SodaCan_Cola
 	{
@@ -433,6 +462,153 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_cookie_time_co.paa"};
 	};
+	class Keybro_Crackers_BurgerRings: Crackers
+	{
+		scope = 2;
+		displayName = "Burger Rings";
+		descriptionShort = "Burger flavoured ring snacks.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_BurgerRings.paa"};
+	};
+	class Keybro_Crackers_GrainWaves: Crackers
+	{
+		scope = 2;
+		displayName = "Grain Waves";
+		descriptionShort = "Wholegrain sour cream and chives snacks.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_GrainWaves.paa"};
+	};
+	class Keybro_Crackers_Rashuns: Crackers
+	{
+		scope = 2;
+		displayName = "Rashuns";
+		descriptionShort = "Cheese and bacon flavoured corn snacks.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Rashuns.paa"};
+	};
+	class Keybro_Crackers_ChickenCrimpy: Crackers
+	{
+		scope = 2;
+		displayName = "Shapes Chicken Crimpy";
+		descriptionShort = "Chicken Crimpy flavoured savoury crackers.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_ChickenCrimpy.paa"};
+	};
+	class Keybro_Crackers_CheeseBacon: Crackers
+	{
+		scope = 2;
+		displayName = "Shapes Cheese & Bacon";
+		descriptionShort = "Cheese and bacon flavoured savoury crackers.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Cheese&Bacon.paa"};
+	};
+	class Keybro_Crackers_Pizza: Crackers
+	{
+		scope = 2;
+		displayName = "Shapes Pizza";
+		descriptionShort = "Pizza flavoured savoury crackers.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_pizza.paa"};
+	};
+	class Keybro_Crackers_ToffeePops: Crackers
+	{
+		scope = 2;
+		displayName = "Toffee Pops";
+		descriptionShort = "A pack of Toffee Pops biscuits.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_ToffeePops.paa"};
+	};
+
+	// --- Lollies (Crackers / salted-cracker UV — not CandyBox) ---
+
+	class Keybro_Crackers_Jetplanes: Crackers
+	{
+		scope = 2;
+		displayName = "Pascall Jet Planes";
+		descriptionShort = "A pack of Pascall Jet Planes.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Jetplanes.paa"};
+	};
+	class Keybro_Crackers_Minties: Crackers
+	{
+		scope = 2;
+		displayName = "Pascall Minties";
+		descriptionShort = "A pack of Pascall Minties.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Minties.paa"};
+	};
+	class Keybro_Crackers_WineGums: Crackers
+	{
+		scope = 2;
+		displayName = "Pascall Wine Gums";
+		descriptionShort = "A pack of Pascall Wine Gums.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\WineGums.paa"};
+	};
+	class Keybro_Crackers_FruitBurst: Crackers
+	{
+		scope = 2;
+		displayName = "Pascall Fruit Burst";
+		descriptionShort = "A pack of Pascall Fruit Burst.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FruitBurst.paa"};
+	};
+	class Keybro_Crackers_LollyScramble: Crackers
+	{
+		scope = 2;
+		displayName = "Pascall Lolly Scramble";
+		descriptionShort = "A pack of Pascall Lolly Scramble.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\LollyScramble.paa"};
+	};
+	class Keybro_Crackers_PineappleLumps: Crackers
+	{
+		scope = 2;
+		displayName = "Pascall Pineapple Lumps";
+		descriptionShort = "A pack of Pascall Pineapple Lumps.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\PineappleLumps.paa"};
+	};
+	class Keybro_Crackers_HokeyPokey: Crackers
+	{
+		scope = 2;
+		displayName = "Hokey Pokey";
+		descriptionShort = "A pack of Hokey Pokey sweets.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\HokeyPokey.paa"};
+	};
+	class Keybro_Crackers_MilkBottles: Crackers
+	{
+		scope = 2;
+		displayName = "Rainbow Milk Bottles";
+		descriptionShort = "A pack of Rainbow Milk Bottles.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\MilkBottles.paa"};
+	};
+	class Keybro_Crackers_Milkshakes: Crackers
+	{
+		scope = 2;
+		displayName = "Pascall Milk Shakes";
+		descriptionShort = "A pack of Pascall Milk Shakes.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Milkshakes.paa"};
+	};
+	class Keybro_Crackers_TangyFruits: Crackers
+	{
+		scope = 2;
+		displayName = "Pascall Tangy Fruits";
+		descriptionShort = "A pack of Pascall Tangy Fruits. Library source: media/food-drink/food/lollies/tangy-fruits/.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\TangyFruits.paa"};
+	};
+	class Keybro_Crackers_Spaceman: Crackers
+	{
+		scope = 2;
+		displayName = "Spaceman Candy Sticks";
+		descriptionShort = "A pack of Spaceman candy sticks. Library source: media/food-drink/food/lollies/spaceman/.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Spaceman.paa"};
+	};
 
 	// --- Staples ---
 
@@ -468,6 +644,38 @@ class CfgVehicles
 		hiddenSelections[] = {"zbytek"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\weetbix.paa"};
 	};
+	class Keybro_Cereal_HoneyPuffs: BoxCerealCrunchin
+	{
+		scope = 2;
+		displayName = "Honey Puffs";
+		descriptionShort = "A box of Honey Puffs cereal.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_HoneyPuff.paa"};
+	};
+	class Keybro_Cereal_Milo: BoxCerealCrunchin
+	{
+		scope = 2;
+		displayName = "Milo Cereal";
+		descriptionShort = "A box of Milo cereal.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_Milo.paa"};
+	};
+	class Keybro_Cereal_NutriGrain: BoxCerealCrunchin
+	{
+		scope = 2;
+		displayName = "Nutri-Grain";
+		descriptionShort = "A box of Nutri-Grain cereal.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_NUTRIGRAIN.paa"};
+	};
+	class Keybro_Cereal_RiceCrispies: BoxCerealCrunchin
+	{
+		scope = 2;
+		displayName = "Rice Bubbles";
+		descriptionShort = "A box of Rice Bubbles cereal.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\RiceCrispies.paa"};
+	};
 
 	// --- Zagorky ---
 
@@ -502,6 +710,14 @@ class CfgVehicles
 		descriptionShort = "A pack of Tim Tams. Don't do the Tim Tam Slam with muddy water.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\timtam.paa"};
+	};
+	class Keybro_Zagorky_CherryRipe: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Cherry Ripe";
+		descriptionShort = "Cherry Ripe. Coconut, cherry and dark chocolate.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_CherryRipe.paa"};
 	};
 
 	// --- Tins (closed + opened keep the same label) ---
@@ -592,7 +808,7 @@ class CfgVehicles
 		displayName = "Pam's Fruit Salad";
 		descriptionShort = "Pam's fruit salad in syrup.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_fruit_salad_pams.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_Fruitsalad.paa"};
 	};
 	class Keybro_Can_PamsFruitSalad_Opened: PeachesCan_Opened
 	{
@@ -600,7 +816,7 @@ class CfgVehicles
 		displayName = "Pam's Fruit Salad";
 		descriptionShort = "Pam's fruit salad in syrup.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_fruit_salad_pams.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_Fruitsalad.paa"};
 	};
 	class Keybro_Can_WattiesBeans: BakedBeansCan
 	{
@@ -649,5 +865,21 @@ class CfgVehicles
 		descriptionShort = "A tin of peanut butter. Spread it on something.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_PB.paa"};
+	};
+	class Keybro_Can_Tux: DogFoodCan
+	{
+		scope = 2;
+		displayName = "Tux Dog Food";
+		descriptionShort = "Tux dog food. 250 g.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FoodCan_250g_TUX_CO.paa"};
+	};
+	class Keybro_Can_Tux_Opened: DogFoodCan_Opened
+	{
+		scope = 2;
+		displayName = "Tux Dog Food";
+		descriptionShort = "Tux dog food. 250 g.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FoodCan_250g_TUX_CO.paa"};
 	};
 };
