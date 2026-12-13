@@ -1,0 +1,10 @@
+Cardboard grain UV sides for DayZ cerealbox_01 (512²).
+
+- nutri-grain-sides-uv-overlay.png — RGBA 512 overlay; only top-strip islands filled
+- nutri-grain-sides-top-strip.png — 512×128 paste at (0,0)
+- nutri-grain-side-a.png / side-b.png / top.png / bottom.png — upright panels for GIMP
+
+Grain from media/food-drink/food/cereal/uv/sides-cardboard-ref.png (Harri).
+Recolored to brand primary ~RGB(110, 52, 22) from pack front (hue/value shift; corrugated grain kept).
+No nutrition/ingredients collage.
+UV rects: see media/food-drink/food/cereal/uv/SOURCE.txt
