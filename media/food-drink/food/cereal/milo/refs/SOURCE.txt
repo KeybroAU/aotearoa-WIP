@@ -1,21 +1,61 @@
 Milo cereal packaging refs (real brand product photography — no AI regenerate)
 
+=== NEW primary print recommendation (2026-12-13) ===
+
+3) milo-cereal-620g-official-au-C1N1-flat-front.png  ★ RECOMMENDED PRIMARY FRONT PRINT
+   - Product: Nestlé MILO Cereal 620g (AU/NZ; Health Star Rating 4)
+   - Source page: https://www.milo.com.au/cereal-620g
+   - Direct image: https://www.milo.com.au/sites/default/files/2025-05/9300605153578_C1N1_EN_1734409360075.png
+   - Resolution: 3780×3780 PNG (saved non-interlaced for tooling)
+   - Notes: Official Nestlé MILO Australia **flat, square-on front** pack master (DAM code C1N1). Same gallery SKU as the older C1L1 3/4 shot, but orthographic front — far better for DayZ cerealbox UV than the angled C1L1 or the 800px Foodstuffs flat.
+
+4) milo-cereal-620g-aldi-flat-front-1500.jpg
+   - Product: Nestlé Milo Cereal 620g (AU retail listing)
+   - Source page: https://www.aldi.com.au/product/nestle-milo-cereal-620g-000000000000541809
+   - Direct image: https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/1500/6309c89f-7f83-4fa5-b6eb-cb72f55b5eeb?qlt=100
+   - Resolution: 1500×1500 JPEG
+   - Notes: Flat front pack crop from ALDI AU Scene7. Clean square-on; lower res than official C1N1. Useful cross-check / fallback.
+
+5) milo-cereal-620g-official-au-C7N1-back-panel.png
+   - Source page: https://www.milo.com.au/cereal-620g
+   - Direct image: https://www.milo.com.au/sites/default/files/2025-05/9300605153578_C7N1_EN_1734409360075.png
+   - Resolution: 3780×3780 PNG
+   - Notes: Official flat **back** panel (“MILO CEREAL GOODNESS” / claims). Companion UV wrap ref, not front print.
+
+6) milo-cereal-620g-official-au-C2N1-side-ingredients.png
+   - Source page: https://www.milo.com.au/cereal-620g
+   - Direct image: https://www.milo.com.au/sites/default/files/2025-05/9300605153578_C2N1_EN_1734409360075.png
+   - Resolution: 3780×3780 PNG
+   - Notes: Official flat **side** ingredients / nutrition / AU+NZ contact panel. Replaces phone side snaps for print clarity.
+
+=== Prior refs (still kept) ===
+
 1) milo-cereal-620g-official-au.png
    - Product: Nestlé MILO Cereal 620g (AU/NZ packaging; Health Star Rating)
    - Source page: https://www.milo.com.au/cereal-620g
    - Direct image: https://www.milo.com.au/sites/default/files/2025-05/9300605153578_C1L1_EN_1734409360075.png
    - Resolution: 3780×3780 PNG
-   - Notes: Official Nestlé MILO Australia pack shot (slight 3/4 studio angle showing front + left side). Best UV-wrap resolution.
+   - Notes: Official Nestlé MILO Australia pack shot (slight 3/4 studio angle showing front + left side). High res but angled — demoted vs C1N1 for primary front UV.
 
 2) milo-cereal-620g-foodstuffs-nw-5320050.png
    - Product: Nestlé Milo Breakfast Cereal 620g (NZ retail)
    - Source page: https://www.newworld.co.nz/shop/product/5320050_ea_000nw?name=nestle-milo-breakfast-cereal
    - Direct image (Foodstuffs CDN master): https://a.fsimg.co.nz/product/retail/fan/image/master/5320050.png
    - Resolution: 800×800 PNG
-   - Notes: Flat front-of-box product master (Foodstuffs NZ / New World id 5320050). Lower res than official AU; useful as flat-front reference.
+   - Notes: Flat front-of-box product master (Foodstuffs NZ / New World id 5320050). Lower res than official C1N1; superseded for primary print.
 
 Existing legacy refs (powder tin, NOT cereal box — kept for history):
 - milo.jpg / milo.png — Nestlé Milo Classic NZ Taste 1kg powder tin (not cereal)
 
+Phone side snaps (superseded by official C2N1 for print):
+- milo-cereal-side-ingredients.jpg / milo-cereal-side-nutrition.jpg
+
 Wikimedia note:
 - File:Milo_Duo_cereal.jpg is cereal pieces close-up / Duo variant photo — not used as primary box front.
+
+=== Print/layer promotion (2026-12-13) ===
+- Primary front print/layer now from C1N1 flat:
+  milo-cereal-print.png == layers/milo-cereal-layer.png (1024×1024 RGB, byte-identical)
+  Source crop: milo-cereal-620g-official-au-C1N1-flat-front.png (alpha bbox → LANCZOS fit, Milo-green letterbox, light unsharp)
+- Prior print/layer backed up under refs/backup/
+- Powder tin milo-print.png / layers/milo-layer.png unchanged
