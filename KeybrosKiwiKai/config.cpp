@@ -500,7 +500,7 @@ class CfgVehicles
 		displayName = "Shapes Cheese & Bacon";
 		descriptionShort = "Arnott's Shapes Cheese & Bacon - savoury crackers that taste like a fry-up in a box.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Cheese&Bacon.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_CheeseBacon.paa"};
 	};
 	class Keybro_Crackers_Pizza: Crackers
 	{
