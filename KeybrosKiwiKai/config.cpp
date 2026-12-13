@@ -5,6 +5,7 @@
 // Full PAA set: every texture in Harri's data folder maps to a Keybro_ class below.
 // Lolly packs + salted_* snack packs use Crackers (salted-cracker UV), not CandyBox.
 // TangyFruits.paa / zagorky_Spaceman.paa: convert from Library media/food-drink/food/lollies/ if missing.
+// KEY-89: P0+P1 shortlist classes added; PAAs often Desktop-dropped (see data/README.md). No & in new PAA names.
 
 class CfgPatches
 {
@@ -98,7 +99,70 @@ class CfgPatches
 			"Keybro_Can_PamsFruitSalad",
 			"Keybro_Can_PamsFruitSalad_Opened",
 			"Keybro_Can_PB",
-			"Keybro_Can_PB_Opened"
+			"Keybro_Can_PB_Opened",
+			"Keybro_Marmalade_Vegemite",
+			"Keybro_Marmalade_MarmiteNZ",
+			"Keybro_SodaCan_BundabergGingerBeer",
+			"Keybro_SodaCan_VB",
+			"Keybro_SodaCan_JamesonDryLime",
+			"Keybro_SodaCan_VGuarana",
+			"Keybro_SodaCan_CoronaExtra",
+			"Keybro_SodaCan_TooheysNew",
+			"Keybro_Honey_ChelseaGoldenSyrup",
+			"Keybro_Marmalade_Promite",
+			"Keybro_Marmalade_Bonox",
+			"Keybro_Chips_Cheezels",
+			"Keybro_Chips_TwistiesCheese",
+			"Keybro_Chips_ThinsLightTangy",
+			"Keybro_Chips_DoritosCheeseSupreme",
+			"Keybro_Chips_CCsDutchCheese",
+			"Keybro_Crackers_Gingernuts",
+			"Keybro_Crackers_SuperWine",
+			"Keybro_Crackers_ScotchFinger",
+			"Keybro_Crackers_IcedVoVo",
+			"Keybro_Crackers_CabinBread",
+			"Keybro_Crackers_VitaWeat",
+			"Keybro_Zagorky_Crunchie",
+			"Keybro_Zagorky_Flake",
+			"Keybro_Zagorky_Picnic",
+			"Keybro_Zagorky_VioletCrumble",
+			"Keybro_Zagorky_AeroMint",
+			"Keybro_Zagorky_CaramelloKoala",
+			"Keybro_Zagorky_Hazella",
+			"Keybro_Cereal_CocoPops",
+			"Keybro_Cereal_CornFlakes",
+			"Keybro_Cereal_SkippyCornflakes",
+			"Keybro_Cereal_SultanaBran",
+			"Keybro_SodaCan_Mother",
+			"Keybro_SodaCan_Solo",
+			"Keybro_SodaCan_Passiona",
+			"Keybro_SodaCan_SchweppesLemonade",
+			"Keybro_SodaCan_PoweradeMountainBlast",
+			"Keybro_SodaCan_LionRed",
+			"Keybro_SodaCan_MonteithsOriginal",
+			"Keybro_SodaCan_Woodstock",
+			"Keybro_SodaCan_UDLVodkaRush",
+			"Keybro_SodaCan_HahnSuperDry",
+			"Keybro_Can_WattiesCreamedCorn",
+			"Keybro_Can_WattiesCreamedCorn_Opened",
+			"Keybro_Can_WattiesTomatoes",
+			"Keybro_Can_WattiesTomatoes_Opened",
+			"Keybro_Can_WattiesCreamedRice",
+			"Keybro_Can_WattiesCreamedRice_Opened",
+			"Keybro_Can_JohnWestTuna",
+			"Keybro_Can_JohnWestTuna_Opened",
+			"Keybro_Can_PalmCornedBeef",
+			"Keybro_Can_PalmCornedBeef_Opened",
+			"Keybro_Can_Spam",
+			"Keybro_Can_Spam_Opened",
+			"Keybro_PowderedMilk_Carnation",
+			"Keybro_Rice_SunRice",
+			"Keybro_Crackers_Jaffas",
+			"Keybro_Crackers_AllensPartyMix",
+			"Keybro_Crackers_Chicos",
+			"Keybro_Crackers_SpearmintLeaves",
+			"Keybro_Crackers_Fantales",
+			"Keybro_Crackers_Clinkers"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -136,6 +200,7 @@ class CfgVehicles
 	class Rice;
 	class PowderedMilk;
 	class Honey;
+	class Marmalade;
 	class BoxCerealCrunchin;
 	class Zagorky;
 	class ZagorkyChocolate;
@@ -882,4 +947,529 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FoodCan_250g_TUX_CO.paa"};
 	};
+
+	// --- KEY-89 P0+P1 shortlist (real pack art / agreed PAA names) ---
+
+	// --- P0 spreads (Marmalade) ---
+	class Keybro_Marmalade_Vegemite: Marmalade
+	{
+		scope = 2;
+		displayName = "Vegemite";
+		descriptionShort = "Vegemite - Australian yeast extract. Toast's best mate, or worst enemy. No middle ground.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\marmalade_vegemite_co.paa"};
+	};
+	class Keybro_Marmalade_MarmiteNZ: Marmalade
+	{
+		scope = 2;
+		displayName = "Sanitarium Marmite";
+		descriptionShort = "Sanitarium Marmite - NZ's darker, saltier cousin of the Aussie jar. Spread thin. Or thick. Commit.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\marmalade_marmite_nz_co.paa"};
+	};
+
+	// --- P0 cans / RTD / energy ---
+	class Keybro_SodaCan_BundabergGingerBeer: SodaCan_Kvass
+	{
+		scope = 2;
+		displayName = "Bundaberg Ginger Beer";
+		descriptionShort = "Bundaberg Ginger Beer - Australian family-owned brew with a ginger kick. Invert bottle optional; quench mandatory.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_BundabergGingerBeer.paa"};
+	};
+	class Keybro_SodaCan_VB: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Victoria Bitter";
+		descriptionShort = "Victoria Bitter - a hard-earned thirst needs a big cold VB. Still true after the apocalypse.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_VB.paa"};
+	};
+	class Keybro_SodaCan_JamesonDryLime: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Jameson Irish Whiskey Dry & Lime";
+		descriptionShort = "Jameson Irish Whiskey Dry & Lime RTD. Smooth whiskey, dry ginger, lime. Premium strength for ordinary days.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_JamesonDryLime.paa"};
+	};
+	class Keybro_SodaCan_VGuarana: Keybro_SodaCan_VEnergyBase
+	{
+		scope = 2;
+		displayName = "V Guarana";
+		descriptionShort = "V Guarana - the other V. Guarana punch with the same mid-arvo stamina kick. Hydrate or die trying.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_VGuarana.paa"};
+	};
+	class Keybro_SodaCan_CoronaExtra: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Corona Extra";
+		descriptionShort = "Corona Extra - Mexican lager that somehow tastes better with a lime wedge you definitely don't have.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_CoronaExtra.paa"};
+	};
+	class Keybro_SodaCan_TooheysNew: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Tooheys New";
+		descriptionShort = "Tooheys New - legendary refreshment since 1869. Distinct from Extra Dry. Stag approved.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_TooheysNew.paa"};
+	};
+
+	// --- P1 spreads / syrup ---
+	class Keybro_Honey_ChelseaGoldenSyrup: Honey
+	{
+		scope = 2;
+		displayName = "Chelsea Golden Syrup";
+		descriptionShort = "Chelsea Golden Syrup - NZ pantry gold in a tin. Pour it on pancakes, porridge, or dignity.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\honey_chelsea_golden_syrup_co.paa"};
+	};
+	class Keybro_Marmalade_Promite: Marmalade
+	{
+		scope = 2;
+		displayName = "Promite";
+		descriptionShort = "Promite - the third yeast-spread fighter. Less famous, still punches toast.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\marmalade_promite_co.paa"};
+	};
+	class Keybro_Marmalade_Bonox: Marmalade
+	{
+		scope = 2;
+		displayName = "Bonox";
+		descriptionShort = "Bonox - Aussie beef-extract jar nostalgia. Hot drink, toast topping, or emergency morale.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\marmalade_bonox_co.paa"};
+	};
+
+	// --- P1 chips ---
+	class Keybro_Chips_Cheezels: Chips
+	{
+		scope = 2;
+		displayName = "Cheezels";
+		descriptionShort = "Cheezels - cheese rings with a finger-sized hole. Finger-licious fun until the dust hits your keyboard.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_cheezels_co.paa"};
+	};
+	class Keybro_Chips_TwistiesCheese: Chips
+	{
+		scope = 2;
+		displayName = "Twisties Cheese";
+		descriptionShort = "Twisties Cheese - life's pretty straight without them. Expect the unexpected crunch.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_twisties_cheese_co.paa"};
+	};
+	class Keybro_Chips_ThinsLightTangy: Chips
+	{
+		scope = 2;
+		displayName = "Thins Light & Tangy";
+		descriptionShort = "Thins Light & Tangy - thin-cut chips with a citrusy zing. Not Griffin's Thins. Different aisle, same danger.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_thins_light_tangy_co.paa"};
+	};
+	class Keybro_Chips_DoritosCheeseSupreme: Chips
+	{
+		scope = 2;
+		displayName = "Doritos Cheese Supreme";
+		descriptionShort = "Doritos Cheese Supreme - bold cheese triangles. The only love triangle you wanted.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_doritos_cheese_supreme_co.paa"};
+	};
+	class Keybro_Chips_CCsDutchCheese: Chips
+	{
+		scope = 2;
+		displayName = "CC's Dutch Cheese";
+		descriptionShort = "CC's Dutch Cheese - NZ party-bag staple. Corn chips that mean business.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_ccs_dutch_cheese_co.paa"};
+	};
+
+	// --- P1 crackers / biscuits / lollies ---
+	class Keybro_Crackers_Gingernuts: Crackers
+	{
+		scope = 2;
+		displayName = "Griffin's Gingernuts";
+		descriptionShort = "Griffin's Gingernuts - hard enough to dunk forever. Nana's biscuit tin MVP.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Gingernuts.paa"};
+	};
+	class Keybro_Crackers_SuperWine: Crackers
+	{
+		scope = 2;
+		displayName = "Griffin's Super Wine";
+		descriptionShort = "Griffin's Super Wine - soft plain biscuits. Everyday NZ. Pair with tea or chaos.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_SuperWine.paa"};
+	};
+	class Keybro_Crackers_ScotchFinger: Crackers
+	{
+		scope = 2;
+		displayName = "Arnott's Scotch Finger";
+		descriptionShort = "Arnott's Scotch Finger - buttery shortbread fingers. Snap one. Regret sharing.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_ScotchFinger.paa"};
+	};
+	class Keybro_Crackers_IcedVoVo: Crackers
+	{
+		scope = 2;
+		displayName = "Arnott's Iced VoVo";
+		descriptionShort = "Arnott's Iced VoVo - marshmallow, jam, coconut. Peak Aussie biscuit energy.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_IcedVoVo.paa"};
+	};
+	class Keybro_Crackers_CabinBread: Crackers
+	{
+		scope = 2;
+		displayName = "Cabin Crackers";
+		descriptionShort = "Cabin Crackers - NZ savoury staple. Cheese, butter, or just vibes.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_CabinBread.paa"};
+	};
+	class Keybro_Crackers_VitaWeat: Crackers
+	{
+		scope = 2;
+		displayName = "Vita-Weat";
+		descriptionShort = "Vita-Weat - crispbread that pretends it's healthy. Still disappears in one sitting.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_VitaWeat.paa"};
+	};
+	class Keybro_Crackers_Jaffas: Crackers
+	{
+		scope = 2;
+		displayName = "Jaffas";
+		descriptionShort = "Jaffas - NZ cinema classic. Orange shell, chocolate centre, rolling-down-aisles energy.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Jaffas.paa"};
+	};
+	class Keybro_Crackers_AllensPartyMix: Crackers
+	{
+		scope = 2;
+		displayName = "Allen's Party Mix";
+		descriptionShort = "Allen's Party Mix - Aussie lolly bag chaos. Snakes, milk bottles, diplomacy failures.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\AllensPartyMix.paa"};
+	};
+	class Keybro_Crackers_Chicos: Crackers
+	{
+		scope = 2;
+		displayName = "Chicos";
+		descriptionShort = "Chicos - Aussie chocolate-coated chews. Small, sticky, dangerously moreish.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Chicos.paa"};
+	};
+	class Keybro_Crackers_SpearmintLeaves: Crackers
+	{
+		scope = 2;
+		displayName = "Spearmint Leaves";
+		descriptionShort = "Spearmint Leaves - Aussie leaf sweets. Green, minty, suspiciously soft.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SpearmintLeaves.paa"};
+	};
+	class Keybro_Crackers_Fantales: Crackers
+	{
+		scope = 2;
+		displayName = "Fantales";
+		descriptionShort = "Fantales - caramel chocolate with a movie star wrapper. Read the bio. Eat the evidence.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Fantales.paa"};
+	};
+	class Keybro_Crackers_Clinkers: Crackers
+	{
+		scope = 2;
+		displayName = "Clinkers";
+		descriptionShort = "Clinkers - colourful candy rocks in chocolate. Dental bill pending.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Clinkers.paa"};
+	};
+
+	// --- P1 chocolate ---
+	class Keybro_Zagorky_Crunchie: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Cadbury Crunchie";
+		descriptionShort = "Cadbury Crunchie - honeycomb submerged in chocolate. Crumbles in the best way.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Crunchie.paa"};
+	};
+	class Keybro_Zagorky_Flake: Zagorky
+	{
+		scope = 2;
+		displayName = "Cadbury Flake";
+		descriptionShort = "Cadbury Flake - crumbly milk chocolate stick. Ice-cream's favourite hat.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Flake.paa"};
+	};
+	class Keybro_Zagorky_Picnic: ZagorkyPeanuts
+	{
+		scope = 2;
+		displayName = "Cadbury Picnic";
+		descriptionShort = "Cadbury Picnic - nuts, caramel, biscuit chaos in one bar. Get among it.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Picnic.paa"};
+	};
+	class Keybro_Zagorky_VioletCrumble: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Violet Crumble";
+		descriptionShort = "Violet Crumble - Aussie honeycomb rival to Crunchie. Purple wrapper, golden crunch.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_VioletCrumble.paa"};
+	};
+	class Keybro_Zagorky_AeroMint: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Nestlé Aero Mint";
+		descriptionShort = "Nestlé Aero Mint - bubbly mint chocolate. Melts faster than your survival plan.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_AeroMint.paa"};
+	};
+	class Keybro_Zagorky_CaramelloKoala: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Caramello Koala";
+		descriptionShort = "Caramello Koala - chocolate koala filled with caramel. Too cute to eat. You will eat it.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_CaramelloKoala.paa"};
+	};
+	class Keybro_Zagorky_Hazella: ZagorkyPeanuts
+	{
+		scope = 2;
+		displayName = "Whittaker's Hazella";
+		descriptionShort = "Whittaker's Hazella - hazelnut chocolate without repeating CM/Dark/PS. Refined five times, ruined once.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Hazella.paa"};
+	};
+
+	// --- P1 cereal ---
+	class Keybro_Cereal_CocoPops: BoxCerealCrunchin
+	{
+		scope = 2;
+		displayName = "Kellogg's Coco Pops";
+		descriptionShort = "Kellogg's Coco Pops - chocolate rice that turns milk into dessert. Breakfast loophole.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_CocoPops.paa"};
+	};
+	class Keybro_Cereal_CornFlakes: BoxCerealCrunchin
+	{
+		scope = 2;
+		displayName = "Kellogg's Corn Flakes";
+		descriptionShort = "Kellogg's Corn Flakes - the baseline cereal. Classic, crispy, quietly judgmental of Coco Pops.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_CornFlakes.paa"};
+	};
+	class Keybro_Cereal_SkippyCornflakes: BoxCerealCrunchin
+	{
+		scope = 2;
+		displayName = "Sanitarium Skippy Cornflakes";
+		descriptionShort = "Sanitarium Skippy Cornflakes - NZ brand beat on the cornflake shelf. Kangaroo optional.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_SkippyCornflakes.paa"};
+	};
+	class Keybro_Cereal_SultanaBran: BoxCerealCrunchin
+	{
+		scope = 2;
+		displayName = "Kellogg's Sultana Bran";
+		descriptionShort = "Kellogg's Sultana Bran - bran flakes with sultanas. Fibrous virtue signalling you can chew.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_SultanaBran.paa"};
+	};
+
+	// --- P1 soft drinks / energy / beer / RTD ---
+	class Keybro_SodaCan_Mother: SodaCan_Kvass
+	{
+		scope = 2;
+		displayName = "Mother Energy";
+		descriptionShort = "Mother Original - Aussie energy can. Distinct from V and Monster. Mum's not proud, but you're awake.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_Mother.paa"};
+	};
+	class Keybro_SodaCan_Solo: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Solo";
+		descriptionShort = "Solo - Aussie lemon soft drink. For when you need citrus and attitude.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_Solo.paa"};
+	};
+	class Keybro_SodaCan_Passiona: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Passiona";
+		descriptionShort = "Passiona - passionfruit soda. Very Aussie. Tastes like summer that ignored the apocalypse.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_Passiona.paa"};
+	};
+	class Keybro_SodaCan_SchweppesLemonade: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Schweppes Lemonade";
+		descriptionShort = "Schweppes Lemonade - ubiquitous, clean, reliable. Mixer for spirits you don't have.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_SchweppesLemonade.paa"};
+	};
+	class Keybro_SodaCan_PoweradeMountainBlast: SodaCan_Kvass
+	{
+		scope = 2;
+		displayName = "Powerade Mountain Blast";
+		descriptionShort = "Powerade Mountain Blast - blue sports drink for gym-aisle loot runs. Electrolytes, allegedly.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_PoweradeMountainBlast.paa"};
+	};
+	class Keybro_SodaCan_LionRed: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Lion Red";
+		descriptionShort = "Lion Red - NZ pub classic. Red can, red carpet energy, no dress code.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_LionRed.paa"};
+	};
+	class Keybro_SodaCan_MonteithsOriginal: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Monteith's Original";
+		descriptionShort = "Monteith's Original - NZ craft-leaning lager that still hangs in the supermarket fridge.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_MonteithsOriginal.paa"};
+	};
+	class Keybro_SodaCan_Woodstock: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Woodstock Bourbon & Cola";
+		descriptionShort = "Woodstock Bourbon & Cola - NZ RTD staple. Gap closed. Party opened.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_Woodstock.paa"};
+	};
+	class Keybro_SodaCan_UDLVodkaRush: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "UDL Vodka Rush";
+		descriptionShort = "UDL Vodka Rush - Aussie RTD can. Rush is in the name. Regret is free.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_UDLVodkaRush.paa"};
+	};
+	class Keybro_SodaCan_HahnSuperDry: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Hahn Super Dry";
+		descriptionShort = "Hahn Super Dry - Aussie mid-strength that still shows up. Crisp enough for a barbecue apocalypse.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_HahnSuperDry.paa"};
+	};
+
+	// --- P1 tins / staples ---
+	class Keybro_Can_WattiesCreamedCorn: PeachesCan
+	{
+		scope = 2;
+		displayName = "Wattie's Creamed Corn";
+		descriptionShort = "Wattie's Creamed Corn - sweet corn comfort. Same art language as the beans. Different dinner.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_WattiesCreamedCorn.paa"};
+	};
+	class Keybro_Can_WattiesCreamedCorn_Opened: PeachesCan_Opened
+	{
+		scope = 2;
+		displayName = "Wattie's Creamed Corn";
+		descriptionShort = "Wattie's Creamed Corn - sweet corn comfort. Same art language as the beans. Different dinner.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_WattiesCreamedCorn.paa"};
+	};
+	class Keybro_Can_WattiesTomatoes: PeachesCan
+	{
+		scope = 2;
+		displayName = "Wattie's Tomatoes";
+		descriptionShort = "Wattie's crushed tomatoes - pantry pasta base. Zombies don't wait for passata.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_WattiesTomatoes.paa"};
+	};
+	class Keybro_Can_WattiesTomatoes_Opened: PeachesCan_Opened
+	{
+		scope = 2;
+		displayName = "Wattie's Tomatoes";
+		descriptionShort = "Wattie's crushed tomatoes - pantry pasta base. Zombies don't wait for passata.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_WattiesTomatoes.paa"};
+	};
+	class Keybro_Can_WattiesCreamedRice: PeachesCan
+	{
+		scope = 2;
+		displayName = "Wattie's Creamed Rice";
+		descriptionShort = "Wattie's Creamed Rice - dessert tin nostalgia. Eat cold. Judgement waived.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_WattiesCreamedRice.paa"};
+	};
+	class Keybro_Can_WattiesCreamedRice_Opened: PeachesCan_Opened
+	{
+		scope = 2;
+		displayName = "Wattie's Creamed Rice";
+		descriptionShort = "Wattie's Creamed Rice - dessert tin nostalgia. Eat cold. Judgement waived.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_WattiesCreamedRice.paa"};
+	};
+	class Keybro_Can_JohnWestTuna: TunaCan
+	{
+		scope = 2;
+		displayName = "John West Tuna";
+		descriptionShort = "John West tuna - second tuna brand beside Sealord. Still fish. Still lunch.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\tuna_johnwest_co.paa"};
+	};
+	class Keybro_Can_JohnWestTuna_Opened: TunaCan_Opened
+	{
+		scope = 2;
+		displayName = "John West Tuna";
+		descriptionShort = "John West tuna - second tuna brand beside Sealord. Still fish. Still lunch.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\tuna_johnwest_co.paa"};
+	};
+	class Keybro_Can_PalmCornedBeef: UnknownFoodCan
+	{
+		scope = 2;
+		displayName = "Palm Corned Beef";
+		descriptionShort = "Palm Corned Beef - survival-pantry vibe in a can. Hash it, fry it, respect it.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_PalmCornedBeef.paa"};
+	};
+	class Keybro_Can_PalmCornedBeef_Opened: UnknownFoodCan_Opened
+	{
+		scope = 2;
+		displayName = "Palm Corned Beef";
+		descriptionShort = "Palm Corned Beef - survival-pantry vibe in a can. Hash it, fry it, respect it.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_PalmCornedBeef.paa"};
+	};
+	class Keybro_Can_Spam: UnknownFoodCan
+	{
+		scope = 2;
+		displayName = "Spam Classic";
+		descriptionShort = "Spam Classic - sold AU/NZ, instantly readable. Cubed immortality.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_Spam.paa"};
+	};
+	class Keybro_Can_Spam_Opened: UnknownFoodCan_Opened
+	{
+		scope = 2;
+		displayName = "Spam Classic";
+		descriptionShort = "Spam Classic - sold AU/NZ, instantly readable. Cubed immortality.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_Spam.paa"};
+	};
+	class Keybro_PowderedMilk_Carnation: PowderedMilk
+	{
+		scope = 2;
+		displayName = "Carnation Evaporated Milk";
+		descriptionShort = "Carnation Evaporated Milk - tin silhouette close enough. Coffee's secret weapon.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\powdered_milk_carnation_evap_co.paa"};
+	};
+	class Keybro_Rice_SunRice: Rice
+	{
+		scope = 2;
+		displayName = "SunRice Long Grain";
+		descriptionShort = "SunRice white long grain - beside the risotto bag. Everyday rice, extraordinary hunger.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\rice_sunrice_co.paa"};
+	};
+
 };

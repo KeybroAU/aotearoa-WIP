@@ -72,3 +72,68 @@ Harri’s upload is `SodaCan_Smirrnof.paa` (**triple** `r`). `config.cpp` points
 Class / CE type stay `Keybro_SodaCan_Smirnof` (two `r`s, one `f`) — do not rename the class.
 
 Config paths are `KeybrosKiwiKai\data\<file>`. See `../README.md` for the AddonBuilder command.
+
+## KEY-89 shortlist (P0 + P1) — expected PAAs
+
+Repo historically ships few `.paa` files; Harri drops converted PAAs into Desktop `data\` then copy here before pack.
+New PAA filenames avoid `&` (Cheese&Bacon-style lesson).
+
+| File | Class | Priority | Media / notes |
+|---|---|---|---|
+| `marmalade_vegemite_co.paa` | `Keybro_Marmalade_Vegemite` | P0 / ready | Library: media/food-drink/food/spreads/vegemite/ → convert to data/marmalade_vegemite_co.paa |
+| `marmalade_marmite_nz_co.paa` | `Keybro_Marmalade_MarmiteNZ` | P0 / ready | Library: media/food-drink/food/spreads/marmite-nz/ → convert to data/marmalade_marmite_nz_co.paa |
+| `SodaCan_BundabergGingerBeer.paa` | `Keybro_SodaCan_BundabergGingerBeer` | P0 / ready | Library: media/food-drink/drinks/soda/bundaberg-ginger-beer/ → convert to data/SodaCan_BundabergGingerBeer.paa |
+| `SodaCan_VB.paa` | `Keybro_SodaCan_VB` | P0 / ready | Library: media/food-drink/drinks/beer/victoria-bitter/ → convert to data/SodaCan_VB.paa |
+| `SodaCan_JamesonDryLime.paa` | `Keybro_SodaCan_JamesonDryLime` | P0 / ready | Library: media/food-drink/drinks/rtd/jameson-dry-lime/ → convert to data/SodaCan_JamesonDryLime.paa |
+| `SodaCan_VGuarana.paa` | `Keybro_SodaCan_VGuarana` | P0 / ready | Library: media/food-drink/drinks/energy/v-energy-guarana/ → convert to data/SodaCan_VGuarana.paa |
+| `SodaCan_CoronaExtra.paa` | `Keybro_SodaCan_CoronaExtra` | P0 / improved | Improved from Wikimedia bottle; Library layers → data/SodaCan_CoronaExtra.paa |
+| `SodaCan_TooheysNew.paa` | `Keybro_SodaCan_TooheysNew` | P0 / ready | Library: media/food-drink/drinks/beer/tooheys-new/ → convert to data/SodaCan_TooheysNew.paa |
+| `honey_chelsea_golden_syrup_co.paa` | `Keybro_Honey_ChelseaGoldenSyrup` | P1 / ready | Library: media/food-drink/food/spreads/chelsea-golden-syrup/ → data/honey_chelsea_golden_syrup_co.paa |
+| `marmalade_promite_co.paa` | `Keybro_Marmalade_Promite` | P1 / ready | Library: media/food-drink/food/spreads/promite/ → data/marmalade_promite_co.paa |
+| `marmalade_bonox_co.paa` | `Keybro_Marmalade_Bonox` | P1 / ready | Library: media/food-drink/food/spreads/bonox/ → data/marmalade_bonox_co.paa |
+| `chips_cheezels_co.paa` | `Keybro_Chips_Cheezels` | P1 / ready | Library: media/food-drink/food/chips/cheezels/ → data/chips_cheezels_co.paa |
+| `chips_twisties_cheese_co.paa` | `Keybro_Chips_TwistiesCheese` | P1 / ready | Library: media/food-drink/food/chips/twisties-cheese/ → data/chips_twisties_cheese_co.paa |
+| `chips_thins_light_tangy_co.paa` | `Keybro_Chips_ThinsLightTangy` | P1 / stub | Agreed PAA name when photo arrives: data/chips_thins_light_tangy_co.paa |
+| `chips_doritos_cheese_supreme_co.paa` | `Keybro_Chips_DoritosCheeseSupreme` | P1 / ready | Library: media/food-drink/food/chips/doritos-cheese-supreme/ → data/chips_doritos_cheese_supreme_co.paa |
+| `chips_ccs_dutch_cheese_co.paa` | `Keybro_Chips_CCsDutchCheese` | P1 / stub | Agreed PAA name when photo arrives: data/chips_ccs_dutch_cheese_co.paa |
+| `salted_Gingernuts.paa` | `Keybro_Crackers_Gingernuts` | P1 / ready | Library: media/food-drink/food/biscuits/griffins-gingernuts/ → data/salted_Gingernuts.paa |
+| `salted_SuperWine.paa` | `Keybro_Crackers_SuperWine` | P1 / stub | Agreed PAA name when photo arrives: data/salted_SuperWine.paa |
+| `salted_ScotchFinger.paa` | `Keybro_Crackers_ScotchFinger` | P1 / ready | Library: media/food-drink/food/biscuits/arnotts-scotch-finger/ → data/salted_ScotchFinger.paa |
+| `salted_IcedVoVo.paa` | `Keybro_Crackers_IcedVoVo` | P1 / ready | Library: media/food-drink/food/biscuits/arnotts-iced-vovo/ → data/salted_IcedVoVo.paa |
+| `salted_CabinBread.paa` | `Keybro_Crackers_CabinBread` | P1 / stub | Agreed PAA name when photo arrives: data/salted_CabinBread.paa |
+| `salted_VitaWeat.paa` | `Keybro_Crackers_VitaWeat` | P1 / stub | Agreed PAA name when photo arrives: data/salted_VitaWeat.paa |
+| `zagorky_Crunchie.paa` | `Keybro_Zagorky_Crunchie` | P1 / ready | Library: media/food-drink/food/chocolate/cadbury-crunchie/ → data/zagorky_Crunchie.paa |
+| `zagorky_Flake.paa` | `Keybro_Zagorky_Flake` | P1 / stub | Have reference photo; need clean flat pack/wrapper face for Cadbury Flake |
+| `zagorky_Picnic.paa` | `Keybro_Zagorky_Picnic` | P1 / ready | Library: media/food-drink/food/chocolate/cadbury-picnic/ → data/zagorky_Picnic.paa |
+| `zagorky_VioletCrumble.paa` | `Keybro_Zagorky_VioletCrumble` | P1 / stub | Have reference photo; need clean flat pack/wrapper face for Violet Crumble |
+| `zagorky_AeroMint.paa` | `Keybro_Zagorky_AeroMint` | P1 / stub | Have reference photo; need clean flat pack/wrapper face for Nestlé Aero Mint |
+| `zagorky_CaramelloKoala.paa` | `Keybro_Zagorky_CaramelloKoala` | P1 / ready | Library: media/food-drink/food/chocolate/caramello-koala/ → data/zagorky_CaramelloKoala.paa |
+| `zagorky_Hazella.paa` | `Keybro_Zagorky_Hazella` | P1 / stub | Agreed PAA name when photo arrives: data/zagorky_Hazella.paa |
+| `cerealbox_CocoPops.paa` | `Keybro_Cereal_CocoPops` | P1 / stub | Agreed PAA name when photo arrives: data/cerealbox_CocoPops.paa |
+| `cerealbox_CornFlakes.paa` | `Keybro_Cereal_CornFlakes` | P1 / stub | Agreed PAA name when photo arrives: data/cerealbox_CornFlakes.paa |
+| `cerealbox_SkippyCornflakes.paa` | `Keybro_Cereal_SkippyCornflakes` | P1 / stub | Agreed PAA name when photo arrives: data/cerealbox_SkippyCornflakes.paa |
+| `cerealbox_SultanaBran.paa` | `Keybro_Cereal_SultanaBran` | P1 / stub | Agreed PAA name when photo arrives: data/cerealbox_SultanaBran.paa |
+| `SodaCan_Mother.paa` | `Keybro_SodaCan_Mother` | P1 / stub | Agreed PAA name when photo arrives: data/SodaCan_Mother.paa |
+| `SodaCan_Solo.paa` | `Keybro_SodaCan_Solo` | P1 / ready | Library: media/food-drink/drinks/soda/solo/ → data/SodaCan_Solo.paa |
+| `SodaCan_Passiona.paa` | `Keybro_SodaCan_Passiona` | P1 / stub | Agreed PAA name when photo arrives: data/SodaCan_Passiona.paa |
+| `SodaCan_SchweppesLemonade.paa` | `Keybro_SodaCan_SchweppesLemonade` | P1 / stub | Agreed PAA name when photo arrives: data/SodaCan_SchweppesLemonade.paa |
+| `SodaCan_PoweradeMountainBlast.paa` | `Keybro_SodaCan_PoweradeMountainBlast` | P1 / stub | Agreed PAA name when photo arrives: data/SodaCan_PoweradeMountainBlast.paa |
+| `SodaCan_LionRed.paa` | `Keybro_SodaCan_LionRed` | P1 / stub | Agreed PAA name when photo arrives: data/SodaCan_LionRed.paa |
+| `SodaCan_MonteithsOriginal.paa` | `Keybro_SodaCan_MonteithsOriginal` | P1 / stub | Agreed PAA name when photo arrives: data/SodaCan_MonteithsOriginal.paa |
+| `SodaCan_Woodstock.paa` | `Keybro_SodaCan_Woodstock` | P1 / stub | Agreed PAA name when photo arrives: data/SodaCan_Woodstock.paa |
+| `SodaCan_UDLVodkaRush.paa` | `Keybro_SodaCan_UDLVodkaRush` | P1 / stub | Agreed PAA name when photo arrives: data/SodaCan_UDLVodkaRush.paa |
+| `SodaCan_HahnSuperDry.paa` | `Keybro_SodaCan_HahnSuperDry` | P1 / ready | Library: media/food-drink/drinks/beer/hahn-super-dry/ → data/SodaCan_HahnSuperDry.paa |
+| `canned_WattiesCreamedCorn.paa` | `Keybro_Can_WattiesCreamedCorn` | P1 / stub | Agreed PAA name when photo arrives: data/canned_WattiesCreamedCorn.paa |
+| `canned_WattiesTomatoes.paa` | `Keybro_Can_WattiesTomatoes` | P1 / stub | Agreed PAA name when photo arrives: data/canned_WattiesTomatoes.paa |
+| `canned_WattiesCreamedRice.paa` | `Keybro_Can_WattiesCreamedRice` | P1 / stub | Agreed PAA name when photo arrives: data/canned_WattiesCreamedRice.paa |
+| `tuna_johnwest_co.paa` | `Keybro_Can_JohnWestTuna` | P1 / ready | Library: media/food-drink/food/tinned/john-west-tuna/ → data/tuna_johnwest_co.paa |
+| `canned_PalmCornedBeef.paa` | `Keybro_Can_PalmCornedBeef` | P1 / stub | Agreed PAA name when photo arrives: data/canned_PalmCornedBeef.paa |
+| `canned_Spam.paa` | `Keybro_Can_Spam` | P1 / ready | Library: media/food-drink/food/tinned/spam-classic/ → data/canned_Spam.paa |
+| `powdered_milk_carnation_evap_co.paa` | `Keybro_PowderedMilk_Carnation` | P1 / stub | Agreed PAA name when photo arrives: data/powdered_milk_carnation_evap_co.paa |
+| `rice_sunrice_co.paa` | `Keybro_Rice_SunRice` | P1 / stub | Agreed PAA name when photo arrives: data/rice_sunrice_co.paa |
+| `Jaffas.paa` | `Keybro_Crackers_Jaffas` | P1 / ready | Library: media/food-drink/food/lollies/jaffas/ → data/Jaffas.paa |
+| `AllensPartyMix.paa` | `Keybro_Crackers_AllensPartyMix` | P1 / stub | Have reference photo; need clean flat pack/wrapper face for Allen's Party Mix |
+| `Chicos.paa` | `Keybro_Crackers_Chicos` | P1 / stub | Agreed PAA name when photo arrives: data/Chicos.paa |
+| `SpearmintLeaves.paa` | `Keybro_Crackers_SpearmintLeaves` | P1 / stub | Agreed PAA name when photo arrives: data/SpearmintLeaves.paa |
+| `Fantales.paa` | `Keybro_Crackers_Fantales` | P1 / stub | Agreed PAA name when photo arrives: data/Fantales.paa |
+| `Clinkers.paa` | `Keybro_Crackers_Clinkers` | P1 / stub | Agreed PAA name when photo arrives: data/Clinkers.paa |
