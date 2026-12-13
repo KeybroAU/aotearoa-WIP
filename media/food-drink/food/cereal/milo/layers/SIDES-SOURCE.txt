@@ -1,10 +1,9 @@
-Cardboard grain UV sides for DayZ cerealbox_01 (512²).
+Solid primary-colour UV sides for DayZ cerealbox_01 (512²).
 
 - milo-sides-uv-overlay.png — RGBA 512 overlay; only top-strip islands filled
 - milo-sides-top-strip.png — 512×128 paste at (0,0)
-- milo-side-a.png / side-b.png / top.png / bottom.png — upright panels for GIMP
+- milo-side-a.png / side-b.png / top.png / bottom.png — upright solid panels
 
-Grain from media/food-drink/food/cereal/uv/sides-cardboard-ref.png (Harri).
-Recolored to brand primary ~RGB(90, 138, 58) from pack front (hue/value shift; corrugated grain kept).
-No nutrition/ingredients collage.
+Solid fill ~RGB(90, 138, 58) sampled from pack front primary. NO cardboard grain / ribbing.
+(Nutri-Grain keeps corrugated cardboard grain separately.)
 UV rects: see media/food-drink/food/cereal/uv/SOURCE.txt
