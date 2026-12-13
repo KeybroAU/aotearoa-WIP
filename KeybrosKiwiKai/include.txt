@@ -1,4 +1,6 @@
 *.cpp
+*.c
 $PBOPREFIX$
 *.paa
 data\*.paa
+scripts\*\*
