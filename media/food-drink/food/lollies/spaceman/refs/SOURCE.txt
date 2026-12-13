@@ -1,0 +1,27 @@
+Carousel Spaceman Candy Sticks 16g — real NZ packaging pack face
+Foodstuffs/New World a.fsimg.co.nz master: Cloudflare-blocked; no numeric id recovered.
+Supermarket listing (Foodstuffs FreshChoice): 
+  https://pyespa.store.freshchoice.co.nz/lines/carousel-confectionery-spaceman-candy-sticks-16g
+  candidate-freshchoice-pyespa-512.png — FreshChoice CMS flat 512²
+
+Chosen for layer/print: Captains Candy flat front 1249×1280 of the same Carousel 16g pack
+  (highest-res flat supermarket-style product shot; white studio → alpha). Matches FreshChoice face.
+  candidate-captainscandy-1249x1280.jpg — raw chosen master
+
+Processing: border-connected near-white studio → alpha; low-alpha fringe clean;
+mild UnsharpMask(radius=1.2, percent=80, threshold=1); full front pack flat crop into
+transparent RGBA 1024². Real logos retained; no AI regen. layer == print.
+Saved: 2026-12-13
+
+Embed-ready:
+  layers/spaceman-layer.png  — 1024² RGBA transparent, full pack face
+  spaceman-print.png         — same as layer
+  refs/spaceman.png          — tight RGBA flat crop
+  refs/spaceman.jpg          — 800² JPEG on black
+
+Candidates kept under refs/:
+  candidate-freshchoice-pyespa-512.png — FreshChoice supermarket CMS flat
+  candidate-captainscandy-1249x1280.jpg — raw flat master used for layer
+  candidate-naseby-765.png — alternate flat RGBA
+  candidate-wikimedia-commons.jpg — angled open-box photo (CC BY-SA 4.0, Orangesclub)
+  candidate-carousel-official.png — Carousel manufacturer banner (Sapceman1.png)
