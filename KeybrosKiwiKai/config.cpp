@@ -79,6 +79,26 @@ class CfgPatches
 	};
 };
 
+class CfgMods
+{
+	class KeybrosKiwiKai
+	{
+		dir = "KeybrosKiwiKai";
+		name = "Keybros Kiwi Kai";
+		author = "KeybroAU";
+		type = "mod";
+		dependencies[] = {"Game", "World", "Mission"};
+		class defs
+		{
+			class worldScriptModule
+			{
+				value = "";
+				files[] = {"KeybrosKiwiKai/scripts/4_World"};
+			};
+		};
+	};
+};
+
 class CfgVehicles
 {
 	class SodaCan_Cola;
@@ -289,11 +309,17 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_JD.paa"};
 	};
-	class Keybro_SodaCan_V: SodaCan_Kvass
+	// Scope-0 script/config parent: any future V skin (Guarana, sugarfree, …) should
+	// inherit this so OnConsume applies the 5-minute stamina boost.
+	class Keybro_SodaCan_VEnergyBase: SodaCan_Kvass
+	{
+		scope = 0;
+	};
+	class Keybro_SodaCan_V: Keybro_SodaCan_VEnergyBase
 	{
 		scope = 2;
 		displayName = "V";
-		descriptionShort = "V energy drink. Guarana hit.";
+		descriptionShort = "V energy drink. Guarana hit. Grants a short stamina boost.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_v.paa"};
 	};

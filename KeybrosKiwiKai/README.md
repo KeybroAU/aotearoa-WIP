@@ -2,6 +2,17 @@
 
 New Zealand food and drink reskins for DayZ. Layout matches KeybrosKiwiClothing: `$PBOPREFIX$`, `config.cpp`, `mod.cpp`, textures in `data\`.
 
+## V energy stamina boost
+
+| | |
+|---|---|
+| Classes | `Keybro_SodaCan_V` (and any future child of `Keybro_SodaCan_VEnergyBase`) |
+| Effect | Fill stamina + zero stamina drain for **5 minutes** (vanilla epi-style depletion multiplier) |
+| Duration | `KeybrosVStaminaMdfr.LIFETIME` in `scripts/4_World/Classes/PlayerModifiers/KeybrosVStaminaMdfr.c` (seconds) |
+| Strength | Uses `EStaminaMultiplierTypes.EPINEPHRINE` (vanilla multiplier `0`). Change activate/deactivate there only if you register a custom stamina multiplier. |
+
+Nutrition `energy`/`water` alone cannot grant stamina — this is Enforce Script (`OnConsume` → custom modifier).
+
 ## Smirnof can (blank/silver fix)
 
 | | Name |
