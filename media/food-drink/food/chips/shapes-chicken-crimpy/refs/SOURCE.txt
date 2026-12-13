@@ -1,0 +1,16 @@
+Foodstuffs NZ product image id=5011024
+CDN: https://a.fsimg.co.nz/product/retail/fan/image/master/5011024.png
+Product: Arnott's Shapes Originals Chicken Crimpy Crackers 175g
+New World: https://www.newworld.co.nz/shop/product/5011024_ea_000nw?name=arnott%27s-shapes-originals-chicken-crimpy-crackers
+Note: NZ/AU Shapes are Arnott's (not Bluebird); Foodstuffs supermarket master matches existing chips/shapes BBQ peer.
+
+Processing: black→alpha fringe clean, mild UnsharpMask(radius=1.2, percent=80, threshold=1), full front face flat crop into transparent RGBA 1024² (no black letterbox). Real logos retained; no AI regen. layer == print.
+
+Embed-ready:
+  layers/shapes-chicken-crimpy-layer.png  — 1024² RGBA transparent, full pack face
+  shapes-chicken-crimpy-print.png         — same as layer
+  refs/shapes-chicken-crimpy.png          — tight RGBA flat crop
+  refs/shapes-chicken-crimpy.jpg          — 800² JPEG on black
+
+Candidates kept under refs/:
+  candidate-foodstuffs-5011024-master.png — raw CDN master (chosen)
