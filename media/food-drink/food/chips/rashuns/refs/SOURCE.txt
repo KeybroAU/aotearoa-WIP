@@ -1,3 +1,7 @@
 Foodstuffs NZ product image id=5318693
 CDN: https://a.fsimg.co.nz/product/retail/fan/image/master/5318693.png
-Processing: black→alpha, flat crop, mild unsharp clarity only. Real logos retained.
+Product: Bluebird Rashuns Party Bag Cheesy Bacon Attack 190g
+Primary layer source: Foodstuffs supermarket master (full front bag).
+Processing: full-bag fit into 1024×1024; border-connected black→alpha fringe clean for GIMP RGBA layer; mild unsharp clarity only. Real logos retained. layer == print (RGBA cutout).
+Also in refs: rashuns-harri-pack.jpg / rashuns-harri-flat.jpg (Harri supermarket/pack shots — alternate classic pack designs; not used for layer).
+Rebuilt: 2026-12-13 — full front pack + transparent letterbox (GIMP-ready).

@@ -1,3 +1,20 @@
 Foodstuffs NZ product image id=5030393
 CDN: https://a.fsimg.co.nz/product/retail/fan/image/master/5030393.png
-Processing: black→alpha, flat crop, mild unsharp clarity only. Real logos retained.
+Product: Bluebird Burger Rings 120g (New World / Foodstuffs NZ)
+Processing: full-bag fit into 1024²; border-connected black→alpha fringe clean for GIMP RGBA layer; mild UnsharpMask on source; real logos retained; no AI regen. layer == print (RGBA cutout).
+Embed-ready:
+  layers/burger-rings-layer.png  — 1024² RGBA, bag only (transparent letterbox)
+  burger-rings-print.png         — same as layer
+  refs/burger-rings-flat-crop.png — tight RGBA flat crop (462×800)
+  refs/burger-rings.png          — 800² RGBA master (transparent studio bg)
+  refs/burger-rings.jpg          — 800² JPEG on black
+
+Candidates kept under refs/:
+  candidate-foodstuffs-5030393-master.png — raw CDN master (chosen)
+  candidate-sanza-bluebird-120g.jpg — Sanza UK retail pack shot (262×437, lower res)
+  candidate-off-bluebird-9400566007818.jpg — Open Food Facts phone photo (full logo, soft focus)
+  candidate-off-smiths-9310015248757-front.jpg — AU Smith’s 90g phone photo (different front art; no top brand oval)
+  burger-rings-layer-OLD-cropped.png — previous broken GIMP layer (logo cropped, jagged right edge)
+  gimp-crop-issue-ref.png — problem screenshot
+
+Rejected for embed: phone photos (glare/soft), Sanza (too small), AU Smith’s 90g (different pack art / logo missing at top).
