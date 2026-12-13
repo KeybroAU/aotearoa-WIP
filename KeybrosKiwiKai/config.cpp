@@ -165,7 +165,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Lift Plus";
-		descriptionShort = "Sharp citrus energy drink.";
+		descriptionShort = "Citrus energy drink for when flat whites stop working. Sharp enough to wake the dead - or you.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\sodacan_liftplus_co.paa"};
 	};
@@ -173,7 +173,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "L&P";
-		descriptionShort = "Lemon & Paeroa.";
+		descriptionShort = "World Famous in New Zealand lemon soft drink. Great with fish and chips. Yeah, that slogan still works.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_LNP_co.paa"};
 	};
@@ -181,7 +181,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Fresh Up Apple";
-		descriptionShort = "Sparkling apple juice drink.";
+		descriptionShort = "Crisp apple juice drink with no-nonsense thirst quenching. Basically an orchard in a can.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_freshup_apple_co.paa"};
 	};
@@ -189,31 +189,31 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Foxton Fizz Creaming Soda";
-		descriptionShort = "Creaming soda from Foxton.";
+		descriptionShort = "Foxton Fizz creaming soda - locally bottled since 1918. Vanilla-sweet, small-town famous.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_rasputin_kvass_foxtoncs_co.paa"};
 	};
 	class Keybro_SodaCan_4x: SodaCan_Kvass
 	{
 		scope = 2;
-		displayName = "XXXX (4x)";
-		descriptionShort = "Cats Piss in a Can";
+		displayName = "XXXX";
+		descriptionShort = "XXXX lager from Queensland. Affectionately known as cats piss in a can - still goes down.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_4x.paa"};
 	};
 	class Keybro_SodaCan_BillyMavBlack: SodaCan_Cola
 	{
 		scope = 2;
-		displayName = "Billy Maverick black";
-		descriptionShort = "Billy Maverick black can.";
+		displayName = "Billy Maverick Black";
+		descriptionShort = "Billy Maverick 7% bourbon and cola. No-nonsense Kentucky bourbon blended just right for the fridge.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_billymavblack.paa"};
 	};
 	class Keybro_SodaCan_BillyMavBlue: SodaCan_Cola
 	{
 		scope = 2;
-		displayName = "Billy Maverick blue";
-		descriptionShort = "Billy Maverick blue can.";
+		displayName = "Billy Maverick Blue";
+		descriptionShort = "Billy Maverick bourbon and cola in the blue can. Same no-nonsense hit, different paint job.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_billymavblue.paa"};
 	};
@@ -221,7 +221,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Cody's";
-		descriptionShort = "Court case in a can";
+		descriptionShort = "Cody's 7% bourbon and cola. Court case in a can - plea bargain optional.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_codys.paa"};
 	};
@@ -229,7 +229,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Export Gold";
-		descriptionShort = "Export Gold lager.";
+		descriptionShort = "DB Export Gold - crisp, sessionable NZ lager. Barbecue fuel since the 80s.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_exportgold.paa"};
 	};
@@ -237,7 +237,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Great Northern";
-		descriptionShort = "Great Northern lager.";
+		descriptionShort = "Great Northern Super Crisp lager. Mid-strength, midweek, mid-conversation.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_greatnorthern.paa"};
 	};
@@ -245,7 +245,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Speight's";
-		descriptionShort = "Pride of the South.";
+		descriptionShort = "Speight's Gold Medal Ale - Pride of the South. One in five beers sold, zero chill about Dunedin.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_speights.paa"};
 	};
@@ -253,7 +253,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Steinlager";
-		descriptionShort = "Steinlager beer.";
+		descriptionShort = "Steinlager Classic - NZ's export lager and All Blacks sponsor juice. Ice cold or don't bother.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_steinlager.paa"};
 	};
@@ -261,15 +261,15 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Taranaki Draught";
-		descriptionShort = "Taranaki Hardore.";
+		descriptionShort = "Taranaki Draught for hardcore locals. Mountain views optional; can required.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_tarinaki.paa"};
 	};
 	class Keybro_SodaCan_Tooheys: SodaCan_Cola
 	{
 		scope = 2;
-		displayName = "Tooheys";
-		descriptionShort = "Tooheys beer.";
+		displayName = "Tooheys Extra Dry";
+		descriptionShort = "Tooheys Extra Dry - crisp Aussie lager. Dry enough to pretend you're sophisticated.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_tooheys.paa"};
 	};
@@ -277,23 +277,23 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Tui";
-		descriptionShort = "Yeah Right";
+		descriptionShort = "Tui East India Pale Ale (it's a lager - Yeah Right.). Pub classic from Mangatainoka.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_tui.paa"};
 	};
 	class Keybro_SodaCan_WhiteMonster: SodaCan_Kvass
 	{
 		scope = 2;
-		displayName = "White Monster";
-		descriptionShort = "White Monster energy drink.";
+		displayName = "Monster Energy Ultra White";
+		descriptionShort = "Monster Energy Ultra White - zero sugar, maximum buzz. Your teeth will thank you later. Maybe.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_wmonster.paa"};
 	};
 	class Keybro_SodaCan_Bundy: SodaCan_Cola
 	{
 		scope = 2;
-		displayName = "Bundy Rum";
-		descriptionShort = "Sugar Cane Champange.";
+		displayName = "Bundaberg Rum & Cola";
+		descriptionShort = "Bundaberg Rum & Cola. Sugar cane champagne for when the night's already a write-off.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_Bundy.paa"};
 	};
@@ -301,7 +301,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Carlton Dry";
-		descriptionShort = "Carlton Dry lager.";
+		descriptionShort = "Carlton Dry - crisp Aussie lager. Dry by name, dryer by the third one.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_CarltonDry.paa"};
 	};
@@ -309,7 +309,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Hard Rated";
-		descriptionShort = "Hard Rated alcoholic lemon.";
+		descriptionShort = "Hard Rated alcoholic lemon. 6% citrus RTD that tastes like summer and poor decisions.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_HR.paa"};
 	};
@@ -317,7 +317,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Smirnoff Ice";
-		descriptionShort = "Smirnoff Ice Double Black.";
+		descriptionShort = "Smirnoff Ice Double Black - vodka soda RTD at 7%. Double black, zero subtlety.";
 		hiddenSelections[] = {"camoGround"};
 		// PAA stem is Smirrnof (triple r) — matches Harri’s upload filename. Class stays Smirnof.
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_Smirrnof.paa"};
@@ -326,7 +326,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "196 Double Lemon";
-		descriptionShort = "Suntory -196 double lemon.";
+		descriptionShort = "Suntory -196 Double Lemon. Vodka, shochu and soda with a frozen lemon punch.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_196.paa"};
 	};
@@ -334,7 +334,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Jack Daniel's & Cola";
-		descriptionShort = "JD and cola in a can.";
+		descriptionShort = "Jack Daniel's & Cola in a can. Tennessee whiskey, cola, and fewer glasses to wash.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_JD.paa"};
 	};
@@ -348,7 +348,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "V";
-		descriptionShort = "V energy drink. Guarana hit. Grants a short stamina boost.";
+		descriptionShort = "NZ's favourite guarana energy drink - mid-afternoon wake-up call. Grants a short stamina boost. Hydrate or die trying.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_v.paa"};
 	};
@@ -356,7 +356,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Jim Beam & Cola";
-		descriptionShort = "Jim Beam bourbon and cola.";
+		descriptionShort = "Jim Beam Bourbon & Cola. Kentucky bourbon meets cola - barbecue in liquid form.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_JimBeam.paa"};
 	};
@@ -364,7 +364,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Canadian Club & Dry";
-		descriptionShort = "CC and dry ginger ale.";
+		descriptionShort = "Canadian Club & Dry ginger ale. Smooth whisky RTD for when bourbon feels too loud.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_CCDRY.paa"};
 	};
@@ -375,7 +375,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Bluebird Ready Salted Chips";
-		descriptionShort = "Original Kiwi ready salted potato chips.";
+		descriptionShort = "Bluebird Originals Ready Salted - 100% NZ potatoes, big crispy crunch. Free the Bird.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips__bluebird_salted_co.paa"};
 	};
@@ -383,7 +383,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Bluebird Salt & Vinegar Chips";
-		descriptionShort = "Tangy salt and vinegar potato chips.";
+		descriptionShort = "Bluebird Salt & Vinegar - tangy enough to make your face do that thing. Worth it.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_vinegar_co.paa"};
 	};
@@ -391,7 +391,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Bluebird Chicken Chips";
-		descriptionShort = "Roast chicken flavoured potato chips.";
+		descriptionShort = "Bluebird Chicken - roast-chicken flavoured chips. Tastes like Sunday lunch without the dishes.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_chicken_co.paa"};
 	};
@@ -399,7 +399,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Munchos Tomato";
-		descriptionShort = "Munchos tomato flavoured potato crisps.";
+		descriptionShort = "Munchos Tomato - light crisps with a tomato punch. Bag empties suspiciously fast.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_munchos__tomato_co.paa"};
 	};
@@ -407,7 +407,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Grain Waves";
-		descriptionShort = "Wholegrain sour cream and chives snacks.";
+		descriptionShort = "Grain Waves Sour Cream & Chives - wholegrain waves for when you want chips but also dignity.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_grain_waves_co.paa"};
 	};
@@ -415,7 +415,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Rashuns";
-		descriptionShort = "Cheese and bacon flavoured corn snacks.";
+		descriptionShort = "Rashuns - cheese and bacon corn snacks. Finger-dust gold; dignity optional.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_rashuns_co.paa"};
 	};
@@ -423,7 +423,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Burger Rings";
-		descriptionShort = "Burger flavoured ring snacks.";
+		descriptionShort = "Burger Rings - crunchy corn rings with full-on burger flavour. No bun, no problem.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_burger_rings_co.paa"};
 	};
@@ -433,16 +433,16 @@ class CfgVehicles
 	class Keybro_Crackers_Shrewsbury: Crackers
 	{
 		scope = 2;
-		displayName = "Shrewsbury cookies";
-		descriptionShort = "A packet of Shrewsbury biscuits.";
+		displayName = "Griffin's Shrewsbury";
+		descriptionShort = "Griffin's Shrewsbury biscuits - classic shortbread-style treat. Nana would approve.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_shrewsbury_co.paa"};
 	};
 	class Keybro_Crackers_SaltedThins: Crackers
 	{
 		scope = 2;
-		displayName = "Chocolate Thins";
-		descriptionShort = "A packet of thins biscuts.";
+		displayName = "Griffin's Chocolate Thins";
+		descriptionShort = "Griffin's Chocolate Thins - thin chocolate biscuits. Crisp, sweet, dangerously moreish.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_crackers_thins_co.paa"};
 	};
@@ -450,7 +450,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Shapes BBQ";
-		descriptionShort = "BBQ flavoured savoury crackers.";
+		descriptionShort = "Arnott's Shapes BBQ - thicker-than-chips savoury crackers. BBQ flavour, zero grill required.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_shapes_co.paa"};
 	};
@@ -458,7 +458,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Cookie Time";
-		descriptionShort = "A pack of giant chocolate chip cookies.";
+		descriptionShort = "Cookie Time giant chocolate chunk cookies. NZ's favourite cookie - basically a meal.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_cookie_time_co.paa"};
 	};
@@ -466,7 +466,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Burger Rings";
-		descriptionShort = "Burger flavoured ring snacks.";
+		descriptionShort = "Burger Rings - crunchy corn rings with full-on burger flavour. No bun, no problem.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_BurgerRings.paa"};
 	};
@@ -474,7 +474,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Grain Waves";
-		descriptionShort = "Wholegrain sour cream and chives snacks.";
+		descriptionShort = "Grain Waves Sour Cream & Chives - wholegrain waves for when you want chips but also dignity.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_GrainWaves.paa"};
 	};
@@ -482,7 +482,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Rashuns";
-		descriptionShort = "Cheese and bacon flavoured corn snacks.";
+		descriptionShort = "Rashuns - cheese and bacon corn snacks. Finger-dust gold; dignity optional.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Rashuns.paa"};
 	};
@@ -490,7 +490,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Shapes Chicken Crimpy";
-		descriptionShort = "Chicken Crimpy flavoured savoury crackers.";
+		descriptionShort = "Arnott's Shapes Chicken Crimpy - savoury crackers with chicken seasoning. Lunchbox legend.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_ChickenCrimpy.paa"};
 	};
@@ -498,7 +498,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Shapes Cheese & Bacon";
-		descriptionShort = "Cheese and bacon flavoured savoury crackers.";
+		descriptionShort = "Arnott's Shapes Cheese & Bacon - savoury crackers that taste like a fry-up in a box.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Cheese&Bacon.paa"};
 	};
@@ -506,7 +506,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Shapes Pizza";
-		descriptionShort = "Pizza flavoured savoury crackers.";
+		descriptionShort = "Arnott's Shapes Pizza - pizza-flavoured savoury crackers. Delivery fees: zero.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_pizza.paa"};
 	};
@@ -514,7 +514,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Toffee Pops";
-		descriptionShort = "A pack of Toffee Pops biscuits.";
+		descriptionShort = "Griffin's Toffee Pops - biscuit base, toffee, chocolate. One is never enough. Proven science.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_ToffeePops.paa"};
 	};
@@ -525,7 +525,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pascall Jet Planes";
-		descriptionShort = "A pack of Pascall Jet Planes.";
+		descriptionShort = "Pascall Jet Planes - firm fruit gummies shaped like fighter jets. Takeoff optional.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Jetplanes.paa"};
 	};
@@ -533,7 +533,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pascall Minties";
-		descriptionShort = "A pack of Pascall Minties.";
+		descriptionShort = "Pascall Minties - stretchy mint chews that freshen breath and ruin dental work. Worth it.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Minties.paa"};
 	};
@@ -541,7 +541,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pascall Wine Gums";
-		descriptionShort = "A pack of Pascall Wine Gums.";
+		descriptionShort = "Pascall Wine Gums with real fruit juice. Zero wine, maximum chew. Adults-only vibes for kids.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\WineGums.paa"};
 	};
@@ -549,7 +549,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pascall Fruit Burst";
-		descriptionShort = "A pack of Pascall Fruit Burst.";
+		descriptionShort = "Pascall Fruit Burst - soft fruit jellies that explode with juice. Sticky fingers guaranteed.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FruitBurst.paa"};
 	};
@@ -557,7 +557,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pascall Lolly Scramble";
-		descriptionShort = "A pack of Pascall Lolly Scramble.";
+		descriptionShort = "Pascall Lolly Scramble - mixed bag chaos. Birthday party fuel for survivors of all ages.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\LollyScramble.paa"};
 	};
@@ -565,7 +565,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pascall Pineapple Lumps";
-		descriptionShort = "A pack of Pascall Pineapple Lumps.";
+		descriptionShort = "Pascall Pineapple Lumps - chewy pineapple centres in chocolate. Kiwi icon. Controversially delicious.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\PineappleLumps.paa"};
 	};
@@ -573,7 +573,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Hokey Pokey";
-		descriptionShort = "A pack of Hokey Pokey sweets.";
+		descriptionShort = "Hokey Pokey sweets - honeycomb crunch in chocolate. Like the ice cream, but pocketable.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\HokeyPokey.paa"};
 	};
@@ -581,7 +581,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Rainbow Milk Bottles";
-		descriptionShort = "A pack of Rainbow Milk Bottles.";
+		descriptionShort = "Rainbow Milk Bottles - soft milk-flavoured bottles. Creamy dairy nostalgia, zero fridge needed.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\MilkBottles.paa"};
 	};
@@ -589,7 +589,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pascall Milk Shakes";
-		descriptionShort = "A pack of Pascall Milk Shakes.";
+		descriptionShort = "Pascall Milk Shakes - vanilla milk toffees with real milk. Shake optional; chew mandatory.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Milkshakes.paa"};
 	};
@@ -597,7 +597,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pascall Tangy Fruits";
-		descriptionShort = "A pack of Pascall Tangy Fruits. Library source: media/food-drink/food/lollies/tangy-fruits/.";
+		descriptionShort = "Pascall Tangy Fruits - bright fruit-flavoured rounds with a sharp kick. Dairy classic, still cheeky.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\TangyFruits.paa"};
 	};
@@ -605,7 +605,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Spaceman Candy Sticks";
-		descriptionShort = "A pack of Spaceman candy sticks. Library source: media/food-drink/food/lollies/spaceman/.";
+		descriptionShort = "Spaceman candy sticks - original-flavour sticks in a novelty box. Funky little dude still on watch.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Spaceman.paa"};
 	};
@@ -616,7 +616,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Rice Risotto";
-		descriptionShort = "Arborio rice for a creamy risotto. Cook it in a pot with water.";
+		descriptionShort = "Arborio rice for creamy risotto. Cook it in a pot with water - fancy camping, unlocked.";
 		hiddenSelections[] = {"zbytek"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\rice_risotto_co.paa"};
 	};
@@ -624,15 +624,15 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Anchor Milk Powder";
-		descriptionShort = "Anchor whole milk powder. Mix it with water.";
+		descriptionShort = "Anchor whole milk powder. Mix with water for instant dairy. Cows not included.";
 		hiddenSelections[] = {"zbytek"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\powdered_milk__anchor_co.paa"};
 	};
 	class Keybro_Honey_Manuka: Honey
 	{
 		scope = 2;
-		displayName = "Mānuka Honey";
-		descriptionShort = "A jar of mānuka honey.";
+		displayName = "Manuka Honey";
+		descriptionShort = "Manuka honey - NZ bush gold in a jar. Expensive enough that zombies respect it.";
 		hiddenSelections[] = {"zbytek"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\honey_manuka_ca.paa"};
 	};
@@ -640,7 +640,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Weet-Bix";
-		descriptionShort = "A box of Weet-Bix. Breakfast of champions, or whatever's left.";
+		descriptionShort = "Weet-Bix - breakfast of champions, or whatever's left. Add milk. Or don't. Survive either way.";
 		hiddenSelections[] = {"zbytek"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\weetbix.paa"};
 	};
@@ -648,7 +648,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Honey Puffs";
-		descriptionShort = "A box of Honey Puffs cereal.";
+		descriptionShort = "Honey Puffs - puffed wheat coated in honey. Sweet enough to bribe a hungover morning.";
 		hiddenSelections[] = {"zbytek"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_HoneyPuff.paa"};
 	};
@@ -656,7 +656,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Milo Cereal";
-		descriptionShort = "A box of Milo cereal.";
+		descriptionShort = "Milo cereal - malted chocolate crunch. Breakfast that tastes like after-school.";
 		hiddenSelections[] = {"zbytek"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_Milo.paa"};
 	};
@@ -664,7 +664,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Nutri-Grain";
-		descriptionShort = "A box of Nutri-Grain cereal.";
+		descriptionShort = "Nutri-Grain - iron man cereal. Feels athletic until you eat the whole box.";
 		hiddenSelections[] = {"zbytek"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_NUTRIGRAIN.paa"};
 	};
@@ -672,7 +672,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Rice Bubbles";
-		descriptionShort = "A box of Rice Bubbles cereal.";
+		descriptionShort = "Rice Bubbles - puffed rice that snaps, crackles and pops. Soundtrack sold separately.";
 		hiddenSelections[] = {"zbytek"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\RiceCrispies.paa"};
 	};
@@ -682,24 +682,24 @@ class CfgVehicles
 	class Keybro_Zagorky_CM: ZagorkyChocolate
 	{
 		scope = 2;
-		displayName = "Creamy Milk";
-		descriptionShort = "There's a reason we call it creamy. Experience our 33% cocoa Creamy Milk chocolate crafted from Ghana's finest cocoa and refined 5 times for utter smoothness.";
+		displayName = "Whittaker's Creamy Milk";
+		descriptionShort = "Whittaker's Creamy Milk - 33% cocoa, refined five times. There's a reason they call it creamy.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_cm.paa"};
 	};
 	class Keybro_Zagorky_DarkW: Zagorky
 	{
 		scope = 2;
-		displayName = "Dark Ghana";
-		descriptionShort = "Our dark family secret. The finest Ghanaian cocoa beans, batch-roasted to create a beautifully bitter 72% dark chocolate.";
+		displayName = "Whittaker's Dark Ghana";
+		descriptionShort = "Whittaker's Dark Ghana - 72% cocoa, beautifully bitter. For when milk chocolate feels too soft.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_DarkW.paa"};
 	};
 	class Keybro_Zagorky_PS: ZagorkyPeanuts
 	{
 		scope = 2;
-		displayName = "Peanut Slab";
-		descriptionShort = "Take a walk down memory lane with our iconic, original Peanut Slab recipe! Crunchy roasted peanuts surrounded by our smooth 33% cocoa milk chocolate.";
+		displayName = "Whittaker's Peanut Slab";
+		descriptionShort = "Whittaker's Peanut Slab - crunchy roasted peanuts in creamy milk chocolate. Memory lane, edible.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_PS.paa"};
 	};
@@ -707,7 +707,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Tim Tam";
-		descriptionShort = "A pack of Tim Tams. Don't do the Tim Tam Slam with muddy water.";
+		descriptionShort = "Arnott's Tim Tams - chocolate biscuit, cream filling. Don't Tim Tam Slam with muddy water.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\timtam.paa"};
 	};
@@ -715,7 +715,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Cherry Ripe";
-		descriptionShort = "Cherry Ripe. Coconut, cherry and dark chocolate.";
+		descriptionShort = "Cherry Ripe - cherry and coconut wrapped in dark chocolate. Divisive. Delicious. Defend it.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_CherryRipe.paa"};
 	};
@@ -726,7 +726,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Whiskers";
-		descriptionShort = "Whiskers cat food. 250 g.";
+		descriptionShort = "Whiskers cat food, 250 g. The cat will judge you if you eat it. The cat is right.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FoodCan_250g_whiskers_cat_CO.paa"};
 	};
@@ -734,7 +734,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Whiskers";
-		descriptionShort = "Whiskers cat food. 250 g.";
+		descriptionShort = "Whiskers cat food, 250 g. The cat will judge you if you eat it. The cat is right.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FoodCan_250g_whiskers_cat_CO.paa"};
 	};
@@ -742,7 +742,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Hellers Bacon";
-		descriptionShort = "Hellers streaky bacon in a tin.";
+		descriptionShort = "Hellers streaky bacon in a tin. Breakfast of champions who don't own a fridge.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\tactical_bacon_hellers_co.paa"};
 	};
@@ -750,7 +750,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Hellers Bacon";
-		descriptionShort = "Hellers streaky bacon in a tin.";
+		descriptionShort = "Hellers streaky bacon in a tin. Breakfast of champions who don't own a fridge.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\tactical_bacon_hellers_co.paa"};
 	};
@@ -758,7 +758,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Sealord Tuna";
-		descriptionShort = "Sealord tuna chunks in spring water.";
+		descriptionShort = "Sealord tuna chunks in spring water. NZ caught, pantry ready, sandwich destiny.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\tuna_sealord_co.paa"};
 	};
@@ -766,7 +766,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Sealord Tuna";
-		descriptionShort = "Sealord tuna chunks in spring water.";
+		descriptionShort = "Sealord tuna chunks in spring water. NZ caught, pantry ready, sandwich destiny.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\tuna_sealord_co.paa"};
 	};
@@ -774,7 +774,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pams Sardines";
-		descriptionShort = "Pams sardines in soybean oil.";
+		descriptionShort = "Pam's sardines in soybean oil. Budget coastal protein. Breath mints sold separately.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\sardines_pams_co.paa"};
 	};
@@ -782,7 +782,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pams Sardines";
-		descriptionShort = "Pams sardines in soybean oil.";
+		descriptionShort = "Pam's sardines in soybean oil. Budget coastal protein. Breath mints sold separately.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\sardines_pams_co.paa"};
 	};
@@ -790,7 +790,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Wattie's Peaches";
-		descriptionShort = "Wattie's peaches in syrup.";
+		descriptionShort = "Wattie's peaches in syrup - sweet Hawke's Bay fruit. Dessert without the baking.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_peaches_watties.paa"};
 	};
@@ -798,7 +798,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Wattie's Peaches";
-		descriptionShort = "Wattie's peaches in syrup.";
+		descriptionShort = "Wattie's peaches in syrup - sweet Hawke's Bay fruit. Dessert without the baking.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_peaches_watties.paa"};
 	};
@@ -806,7 +806,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pam's Fruit Salad";
-		descriptionShort = "Pam's fruit salad in syrup.";
+		descriptionShort = "Pam's fruit salad in syrup - peaches, pears and mates in a tin. Ice cream optional.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_Fruitsalad.paa"};
 	};
@@ -814,7 +814,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pam's Fruit Salad";
-		descriptionShort = "Pam's fruit salad in syrup.";
+		descriptionShort = "Pam's fruit salad in syrup - peaches, pears and mates in a tin. Ice cream optional.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_Fruitsalad.paa"};
 	};
@@ -822,7 +822,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Wattie's Baked Beans";
-		descriptionShort = "Wattie's baked beans in tomato sauce.";
+		descriptionShort = "Wattie's baked beans in tomato sauce. Cheese toastie fuel. National treasure status pending.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\watties_beans.paa"};
 	};
@@ -830,7 +830,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Wattie's Baked Beans";
-		descriptionShort = "Wattie's baked beans in tomato sauce.";
+		descriptionShort = "Wattie's baked beans in tomato sauce. Cheese toastie fuel. National treasure status pending.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\watties_beans.paa"};
 	};
@@ -838,7 +838,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Wattie's Spaghetti";
-		descriptionShort = "Wattie's spaghetti in tomato sauce.";
+		descriptionShort = "Wattie's spaghetti in tomato sauce. Kids' meal, adults' comfort, survivors' gold.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_wattiesspag.paa"};
 	};
@@ -846,7 +846,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Wattie's Spaghetti";
-		descriptionShort = "Wattie's spaghetti in tomato sauce.";
+		descriptionShort = "Wattie's spaghetti in tomato sauce. Kids' meal, adults' comfort, survivors' gold.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_wattiesspag.paa"};
 	};
@@ -854,7 +854,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Peanut Butter";
-		descriptionShort = "A tin of peanut butter. Spread it on something.";
+		descriptionShort = "Peanut butter in a tin. Spread it on something. Or just a spoon. We get it.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_PB.paa"};
 	};
@@ -862,7 +862,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Peanut Butter";
-		descriptionShort = "A tin of peanut butter. Spread it on something.";
+		descriptionShort = "Peanut butter in a tin. Spread it on something. Or just a spoon. We get it.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_PB.paa"};
 	};
@@ -870,7 +870,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Tux Dog Food";
-		descriptionShort = "Tux dog food. 250 g.";
+		descriptionShort = "Tux dog food, 250 g. Good boy rations. You are not the good boy. Probably.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FoodCan_250g_TUX_CO.paa"};
 	};
@@ -878,7 +878,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Tux Dog Food";
-		descriptionShort = "Tux dog food. 250 g.";
+		descriptionShort = "Tux dog food, 250 g. Good boy rations. You are not the good boy. Probably.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FoodCan_250g_TUX_CO.paa"};
 	};
