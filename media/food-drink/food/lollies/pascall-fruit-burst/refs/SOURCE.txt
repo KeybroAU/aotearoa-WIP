@@ -1,0 +1,16 @@
+Foodstuffs NZ product image id=5247855
+CDN: https://a.fsimg.co.nz/product/retail/fan/image/master/5247855.png
+Product: Pascall Fruit Burst 170g
+New World: https://www.newworld.co.nz/shop/product/5247855_ea_000nw?name=pascall-fruit-burst
+
+Processing: border-connected near-black letterbox → alpha; low-alpha fringe clean; mild UnsharpMask(radius=1.2, percent=80, threshold=1); full front pack flat crop into transparent RGBA 1024² (no black letterbox). Real logos retained; no AI regen. layer == print.
+Saved: 2026-12-13
+
+Embed-ready:
+  layers/pascall-fruit-burst-layer.png  — 1024² RGBA transparent, full pack face
+  pascall-fruit-burst-print.png         — same as layer
+  refs/pascall-fruit-burst.png          — tight RGBA flat crop
+  refs/pascall-fruit-burst.jpg          — 800² JPEG on black
+
+Candidates kept under refs/:
+  candidate-foodstuffs-5247855-master.png — raw CDN master (chosen)

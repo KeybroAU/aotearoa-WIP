@@ -1,0 +1,16 @@
+Foodstuffs NZ product image id=5333903
+CDN: https://a.fsimg.co.nz/product/retail/fan/image/master/5333903.png
+Product: Rainbow Milk Bottles Confectionery 180g
+New World: https://www.newworld.co.nz/shop/product/5333903_ea_000nw?name=rainbow-milk-bottles-confectionery
+
+Processing: border-connected near-black letterbox → alpha; low-alpha fringe clean; mild UnsharpMask(radius=1.2, percent=80, threshold=1); full front pack flat crop into transparent RGBA 1024² (no black letterbox). Real logos retained; no AI regen. layer == print.
+Saved: 2026-12-13
+
+Embed-ready:
+  layers/rainbow-milk-bottles-layer.png  — 1024² RGBA transparent, full pack face
+  rainbow-milk-bottles-print.png         — same as layer
+  refs/rainbow-milk-bottles.png          — tight RGBA flat crop
+  refs/rainbow-milk-bottles.jpg          — 800² JPEG on black
+
+Candidates kept under refs/:
+  candidate-foodstuffs-5333903-master.png — raw CDN master (chosen)
