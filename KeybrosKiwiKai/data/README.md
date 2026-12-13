@@ -35,7 +35,7 @@ All inherit vanilla `Crackers` (same UV as `salted_crackers_thins_co` / salted p
 | `salted_GrainWaves.paa` | `Keybro_Crackers_GrainWaves` |
 | `salted_Rashuns.paa` | `Keybro_Crackers_Rashuns` |
 | `salted_ChickenCrimpy.paa` | `Keybro_Crackers_ChickenCrimpy` |
-| `salted_Cheese&Bacon.paa` | `Keybro_Crackers_CheeseBacon` |
+| `salted_CheeseBacon.paa` | `Keybro_Crackers_CheeseBacon` (rename local `salted_Cheese&Bacon.paa` — no `&`) |
 | `salted_pizza.paa` | `Keybro_Crackers_Pizza` |
 | `salted_ToffeePops.paa` | `Keybro_Crackers_ToffeePops` |
 | `Jetplanes.paa` | `Keybro_Crackers_Jetplanes` |
@@ -47,8 +47,10 @@ All inherit vanilla `Crackers` (same UV as `salted_crackers_thins_co` / salted p
 | `HokeyPokey.paa` | `Keybro_Crackers_HokeyPokey` |
 | `MilkBottles.paa` | `Keybro_Crackers_MilkBottles` |
 | `Milkshakes.paa` | `Keybro_Crackers_Milkshakes` |
-| `TangyFruits.paa` | `Keybro_Crackers_TangyFruits` (Library: `media/…/lollies/tangy-fruits/`) |
+| `TangyFruits.paa` | `Keybro_Crackers_TangyFruits` — **often missing from Harri’s 71-PAA dump**; convert Library `media/…/lollies/tangy-fruits/tangy-fruits-print.png` |
 | `zagorky_Spaceman.paa` | `Keybro_Crackers_Spaceman` (Library: `media/…/lollies/spaceman/`) |
+
+`crackers_shapes_co.paa` / `crackers_cookie_time_co.paa` (KEY-60 table above) are **not** the same files as `salted_*` flavour packs — Shapes BBQ and Cookie Time need those stems or they load white.
 
 ## Cereal / extras from asset list
 
