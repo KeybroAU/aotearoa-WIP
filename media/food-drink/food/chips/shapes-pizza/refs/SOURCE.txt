@@ -1,0 +1,16 @@
+Foodstuffs NZ product image id=5205186
+CDN: https://a.fsimg.co.nz/product/retail/fan/image/master/5205186.png
+Product: Arnott's Shapes Originals Pizza Crackers 190g
+New World: https://www.newworld.co.nz/shop/product/5205186_ea_000nw?name=arnott%27s-shapes-originals-pizza-crackers
+Note: NZ/AU Shapes are Arnott's (not Bluebird); Foodstuffs supermarket master matches existing chips/shapes BBQ peer.
+
+Processing: black→alpha fringe clean, mild UnsharpMask(radius=1.2, percent=80, threshold=1), full front face flat crop into transparent RGBA 1024² (no black letterbox). Real logos retained; no AI regen. layer == print.
+
+Embed-ready:
+  layers/shapes-pizza-layer.png  — 1024² RGBA transparent, full pack face
+  shapes-pizza-print.png         — same as layer
+  refs/shapes-pizza.png          — tight RGBA flat crop
+  refs/shapes-pizza.jpg          — 800² JPEG on black
+
+Candidates kept under refs/:
+  candidate-foodstuffs-5205186-master.png — raw CDN master (chosen)
