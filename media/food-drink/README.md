@@ -10,6 +10,7 @@ Packaging layers, wrappers, prints, flats, and source refs for NZ/AU food & drin
 - `drinks/energy/` — energy drinks
 - `drinks/refs-uploads/` — unlabeled UUID can/photo uploads from Harri
 - `food/chips/` — chip bags (Bluebird, Grain Waves, Rashuns, Burger Rings, Shapes, …)
+- `food/lollies/` — sweet bags (Pascall Pineapple Lumps / Minties / Fruit Burst / Jet Planes / Milk Shakes / Wine Gums / Lolly Scramble, Rainbow Milk Bottles, …)
 - `food/chocolate/` — bars / biscuits (Cherry Ripe, Tim Tam, Whittaker’s, Cookie Time, …)
 - `food/spreads/` — spreads & butter (Anchor, Marmite NZ, Pics, Vegemite, …)
 - `food/cereal/` — cereal/cocoa (Milo, Weet-Bix, …)
