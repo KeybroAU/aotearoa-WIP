@@ -1,0 +1,9 @@
+Solid primary-colour UV sides for DayZ cerealbox_01 (512²).
+
+- rice-bubbles-sides-uv-overlay.png — RGBA 512 overlay; only top-strip islands filled
+- rice-bubbles-sides-top-strip.png — 512×128 paste at (0,0)
+- rice-bubbles-side-a.png / side-b.png / top.png / bottom.png — upright solid panels
+
+Solid fill ~RGB(3, 127, 197) sampled from pack front primary. NO cardboard grain / ribbing.
+(Nutri-Grain keeps corrugated cardboard grain separately.)
+UV rects: see media/food-drink/food/cereal/uv/SOURCE.txt

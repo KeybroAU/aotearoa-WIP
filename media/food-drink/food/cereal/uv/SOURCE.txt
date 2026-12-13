@@ -1,0 +1,18 @@
+DayZ BoxCereal / cerealbox_01 UV reference (512×512).
+
+- cerealbox_01_co-vanilla.png — vanilla Crunchin' Crisps _co
+- cerealbox_01-uv-regions.png — panel labels for GIMP placement
+- sides-cardboard-ref.png — Harri reddish-brown slanted corrugated grain
+- sides-cardboard-tile.png / sides-cardboard-tile-preview-512x128.png — working tile + preview
+
+UV panel rects (x0,y0,x1,y1) on 512²:
+  top     8,4   – 152,60
+  bottom  8,68  – 152,124
+  side_a  152,4 – 508,60
+  side_b  152,68– 508,124
+  back    0,128 – 256,512
+  front   256,128–512,512
+
+Side fill policy:
+- Nutri-Grain — corrugated cardboard grain (from sides-cardboard-ref.png), brown
+- Milo / Rice Bubbles / Honey Puffs — solid pack-front primary colour only (no grain)
