@@ -54,8 +54,10 @@ Wikimedia note:
 - File:Milo_Duo_cereal.jpg is cereal pieces close-up / Duo variant photo — not used as primary box front.
 
 === Print/layer promotion (2026-12-13) ===
-- Primary front print/layer now from C1N1 flat:
-  milo-cereal-print.png == layers/milo-cereal-layer.png (1024×1024 RGB, byte-identical)
-  Source crop: milo-cereal-620g-official-au-C1N1-flat-front.png (alpha bbox → LANCZOS fit, Milo-green letterbox, light unsharp)
-- Prior print/layer backed up under refs/backup/
+- Primary front print/layer from C1N1 flat, tight crop (Harri framing):
+  milo-cereal-print.png == layers/milo-cereal-layer.png (1398×2048 RGB, byte-identical)
+  Source: milo-cereal-620g-official-au-C1N1-flat-front.png
+  Crop box (px): L=662 T=111 R=3087 B=3663 (soft-rim trim past alpha bbox; no letterbox/margins)
+  Match ref: refs/milo-cereal-crop-target-ref.png; light UnsharpMask; LANCZOS to 1398×2048
+- Prior letterboxed 1024² backed up under refs/backup/ (*-before-tight-crop-20261213T024301Z.png)
 - Powder tin milo-print.png / layers/milo-layer.png unchanged
