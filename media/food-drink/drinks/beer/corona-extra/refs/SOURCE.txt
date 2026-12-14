@@ -1,0 +1,6 @@
+KEY-91 packaging UV layer (Harri correction: real packaging layers, not product photos)
+Source: Existing flat Corona Extra vstyle wrap (not bottle photo)
+Source file: USE_VSTYLE
+Processing: full-pack fit into 1024×1024; studio/field→alpha (border-connected); mild UnsharpMask clarity only; no AI regen/redesign. layer == print (RGBA cutout).
+UV parent selection: camoGround for cans/chips/crackers/zagorky/tins; zbytek for honey; marmalade jar UV for Vegemite/Marmite/Promite/Bonox.
+Built: 20261214T000307Z

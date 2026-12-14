@@ -27,3 +27,16 @@ Candidates kept under refs/:
   candidate-reddit-hoyts-195x259.jpg — cinema pottle + loose lollies (low res)
   candidate-thecoast-upscaled-blurry.jpg — same Hoyts photo upscaled
   candidate-alchetron-stuff-618x360.jpg — Stuff.co.nz hand-held with Snifters
+
+
+KEY-91 / Harri pack art wrapable Crackers UV layer (20261214T000920Z)
+Source: refs/harri-pack-art.png (Harri-provided real Pascall Tangy Fruits packaging)
+Processing: light-green studio→alpha (border-connected); crop to yellow/red label wrap face (not tub-in-space); LANCZOS upscale into 1024² transparent RGBA; mild UnsharpMask clarity only; no AI regen/redesign. layer == print. paa-ready/TangyFruits.png for Keybro_Crackers_TangyFruits.
+UV: Crackers / camoGround (TangyFruits.paa).
+
+KEY-91 Harri pack art → wrapable Crackers UV layer (flat crop/clarity; studio→alpha; white rim trim).
+layers/tangy-fruits-layer.png + paa-ready/TangyFruits.png for Keybro_Crackers_TangyFruits.
+
+KEY-91 gap-fill (20261214T003641Z): filled transparent/jagged gaps with sampled real pack yellow + edge band colors from Harri art; light orange-ray tint from sampled pack orange; cloned existing candy patches into empty corners only; original pack art composited on top. No AI redesign.
+
+Gap-fill redo: yellow field + band colors + light rays from sampled pack art; candy clones in empty corners; original opaque pack pixels fully preserved (logo whites intact). No AI redesign.

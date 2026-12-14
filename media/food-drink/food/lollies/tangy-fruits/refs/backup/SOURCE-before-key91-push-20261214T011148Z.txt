@@ -1,0 +1,29 @@
+Pascall Tangy Fruits 160g — real NZ cinema pottle packaging (discontinued 2008)
+KEY-83: square wrapper / pack-face only (no tub, lid, or 3D pot)
+
+Chosen source: Reddit r/AustralianNostalgia real photo of two pottles
+  (left pottle). Pascall logo + Tangy Fruits + FRUIT FLAVOURED CANDY legible.
+  Flat-crop/clarity only; real logos retained; no AI regen.
+  Full: i.redd.it/jlom79gii21i1.jpeg → candidate-reddit-ausnostalgia-two-pottles.jpg
+  Crop: candidate-reddit-ausnostalgia-left-pottle.jpg
+
+KEY-83 processing (2026-12-13):
+  Backup of prior full-pottle layer/print under refs/backup/
+    tangy-fruits-*-before-square-wrap-20261213T042324Z.png
+  Crop to yellow/red label wrap band only (exclude white lid + pot body/rim);
+  near-white plastic → alpha; mild UnsharpMask(radius=1.2, percent=80, threshold=1);
+  pack-face into transparent RGBA 1024². layer == print.
+
+Embed-ready:
+  layers/tangy-fruits-layer.png  — 1024² RGBA transparent, square pack-face (label wrap only)
+  tangy-fruits-print.png         — same as layer
+  refs/tangy-fruits.png          — tight RGBA pack-face crop
+  refs/tangy-fruits.jpg          — 800² JPEG on black
+
+Candidates kept under refs/:
+  candidate-reddit-ausnostalgia-left-pottle.jpg — chosen raw crop
+  candidate-reddit-ausnostalgia-two-pottles.jpg — full source photo
+  candidate-nzherald-newstalkzb-yellow-studio.jpg — clearest label colours (yellow-on-yellow)
+  candidate-reddit-hoyts-195x259.jpg — cinema pottle + loose lollies (low res)
+  candidate-thecoast-upscaled-blurry.jpg — same Hoyts photo upscaled
+  candidate-alchetron-stuff-618x360.jpg — Stuff.co.nz hand-held with Snifters

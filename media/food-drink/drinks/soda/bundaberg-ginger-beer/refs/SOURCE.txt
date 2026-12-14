@@ -1,0 +1,6 @@
+KEY-91 packaging UV layer (Harri correction: real packaging layers, not product photos)
+Source: Foodstuffs NZ id=5005222 Bundaberg Ginger Beer bottle master (real label art)
+Source file: bundaberg-ginger-beer-5005222.png
+Processing: full-pack fit into 1024×1024; studio/field→alpha (border-connected); mild UnsharpMask clarity only; no AI regen/redesign. layer == print (RGBA cutout).
+UV parent selection: camoGround for cans/chips/crackers/zagorky/tins; zbytek for honey; marmalade jar UV for Vegemite/Marmite/Promite/Bonox.
+Built: 20261214T000307Z
