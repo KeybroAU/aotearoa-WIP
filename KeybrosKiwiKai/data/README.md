@@ -2,6 +2,12 @@
 
 Put Harri’s `.paa` files in this folder before AddonBuilder pack. Source `.png` files stay out of the PBO (`include.txt` only packs `*.paa`).
 
+## KEY-91 ImageToPAA sources (`data/png/`)
+
+Flattened packaging PNGs named to match `config.cpp` texture stems (no `.paa` yet). Convert with ImageToPAA into sibling `data/<stem>.paa`, then Desktop / AddonBuilder pack.
+
+Gallery / Library layers: `media/food-drink/.../layers/` and per-brand `paa-ready/`.
+
 Ready Salted, Munchos, and Anchor milk keep a **double underscore** in the filename (`chips__bluebird_salted_co.paa`, `chips_munchos__tomato_co.paa`, `powdered_milk__anchor_co.paa`).
 
 Required for the reported white/silver items:

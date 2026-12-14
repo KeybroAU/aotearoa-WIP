@@ -1,0 +1,6 @@
+KEY-91 packaging UV layer (Harri correction: real packaging layers, not product photos)
+Source: Wikimedia Commons Jar of Bonox.jpg (low-res real pack; Foodstuffs master unavailable)
+Source file: bonox-commons.jpg
+Processing: full-pack fit into 1024×1024; studio/field→alpha (border-connected); mild UnsharpMask clarity only; no AI regen/redesign. layer == print (RGBA cutout).
+UV parent selection: camoGround for cans/chips/crackers/zagorky/tins; zbytek for honey; marmalade jar UV for Vegemite/Marmite/Promite/Bonox.
+Built: 20261214T000307Z

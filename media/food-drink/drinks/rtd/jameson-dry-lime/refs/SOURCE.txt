@@ -1,0 +1,8 @@
+KEY-91 packaging UV layer (Harri correction: real packaging layers, not product photos)
+Source: Existing flat Jameson Dry & Lime vstyle wrap
+Source file: USE_VSTYLE
+Processing: full-pack fit into 1024×1024; studio/field→alpha (border-connected); mild UnsharpMask clarity only; no AI regen/redesign. layer == print (RGBA cutout).
+UV parent selection: camoGround for cans/chips/crackers/zagorky/tins; zbytek for honey; marmalade jar UV for Vegemite/Marmite/Promite/Bonox.
+Built: 20261214T000307Z
+
+KEY-91 urgent: removed Jack Daniel's bleed from left panel of vstyle wrap; duplicated Jameson Dry & Lime right panel onto left so both sides are Jameson only. Backups under refs/backup/*-before-jd-bleed-fix-20261214T000447Z*. Fixed: 20261214T000447Z

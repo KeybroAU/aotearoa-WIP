@@ -12,6 +12,7 @@ Packaging layers, wrappers, prints, flats, and source refs for NZ/AU food & drin
 - `food/chips/` — chip bags (Bluebird, Grain Waves, Rashuns, Burger Rings, Shapes, …)
 - `food/lollies/` — sweet bags (Pascall Pineapple Lumps / Minties / Fruit Burst / Jet Planes / Milk Shakes / Wine Gums / Lolly Scramble, Rainbow Milk Bottles, …)
 - `food/chocolate/` — bars / biscuits (Cherry Ripe, Tim Tam, Whittaker’s, Cookie Time, …)
+- `food/biscuits/` — biscuit packs (Griffin’s Gingernuts, Arnott’s Scotch Finger / Iced VoVo, …)
 - `food/spreads/` — spreads & butter (Anchor, Marmite NZ, Pics, Vegemite, …)
 - `food/cereal/` — cereal/cocoa (Milo, Weet-Bix, …)
 - `food/tinned/` — tinned goods (Wattie’s, Pam’s fruit salad, …)
