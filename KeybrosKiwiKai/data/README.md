@@ -20,15 +20,12 @@ Required for the reported white/silver items:
 
 ## Snack wave (KEY-60) — expected PAAs
 
-Legacy Chips classnames kept for CE; Harri’s asset-list salted remounts use Crackers (below).
+Grain Waves / Rashuns / Burger Rings: **one class each** via salted Crackers remounts (below). Legacy `Keybro_Chips_*` twins for those three are retired (no double-ups).
 
 | File | Class |
 |---|---|
-| `chips_grain_waves_co.paa` | `Keybro_Chips_GrainWaves` |
-| `chips_rashuns_co.paa` | `Keybro_Chips_Rashuns` |
-| `chips_burger_rings_co.paa` | `Keybro_Chips_BurgerRings` |
-| `crackers_shapes_co.paa` | `Keybro_Crackers_Shapes` |
-| `crackers_cookie_time_co.paa` | `Keybro_Crackers_CookieTime` |
+| `crackers_shapes_co.paa` | `Keybro_Crackers_Shapes` — ImageToPAA from `data/png/crackers_shapes_co.png` if missing from dump |
+| `crackers_cookie_time_co.paa` | `Keybro_Crackers_CookieTime` — ImageToPAA from `data/png/crackers_cookie_time_co.png` if missing |
 | `canned_Fruitsalad.paa` | `Keybro_Can_PamsFruitSalad` (+ `_Opened`) |
 
 ## Salted crackers + lollies (Harri asset list)
@@ -37,9 +34,12 @@ All inherit vanilla `Crackers` (same UV as `salted_crackers_thins_co` / salted p
 
 | File | Class |
 |---|---|
-| `salted_BurgerRings.paa` | `Keybro_Crackers_BurgerRings` |
-| `salted_GrainWaves.paa` | `Keybro_Crackers_GrainWaves` |
-| `salted_Rashuns.paa` | `Keybro_Crackers_Rashuns` |
+| `salted_BurgerRings.paa` | `Keybro_Crackers_BurgerRings` (sole Burger Rings class) |
+| `salted_GrainWaves.paa` | `Keybro_Crackers_GrainWaves` (sole Grain Waves class) |
+| `salted_Rashuns.paa` | `Keybro_Crackers_Rashuns` (sole Rashuns class) |
+| `salted_Cheezels.paa` | `Keybro_Chips_Cheezels` |
+| `salted_Twisties_co.paa` | `Keybro_Chips_TwistiesCheese` |
+| `salted_DoritosCheeseSupreme.paa` | `Keybro_Chips_DoritosCheeseSupreme` |
 | `salted_ChickenCrimpy.paa` | `Keybro_Crackers_ChickenCrimpy` |
 | `salted_CheeseBacon.paa` | `Keybro_Crackers_CheeseBacon` (rename local `salted_Cheese&Bacon.paa` — no `&`) |
 | `salted_pizza.paa` | `Keybro_Crackers_Pizza` |
@@ -99,10 +99,10 @@ New PAA filenames avoid `&` (Cheese&Bacon-style lesson).
 | `honey_chelsea_golden_syrup_co.paa` | `Keybro_Honey_ChelseaGoldenSyrup` | P1 / ready | Library: media/food-drink/food/spreads/chelsea-golden-syrup/ → data/honey_chelsea_golden_syrup_co.paa |
 | `marmalade_promite_co.paa` | `Keybro_Marmalade_Promite` | P1 / ready | Library: media/food-drink/food/spreads/promite/ → data/marmalade_promite_co.paa |
 | `marmalade_bonox_co.paa` | `Keybro_Marmalade_Bonox` | P1 / ready | Library: media/food-drink/food/spreads/bonox/ → data/marmalade_bonox_co.paa |
-| `chips_cheezels_co.paa` | `Keybro_Chips_Cheezels` | P1 / ready | Library: media/food-drink/food/chips/cheezels/ → data/chips_cheezels_co.paa |
-| `chips_twisties_cheese_co.paa` | `Keybro_Chips_TwistiesCheese` | P1 / ready | Library: media/food-drink/food/chips/twisties-cheese/ → data/chips_twisties_cheese_co.paa |
+| `salted_Cheezels.paa` | `Keybro_Chips_Cheezels` (`Crackers` parent) | P1 / ready | Harri dump basename; Crackers UV remount |
+| `salted_Twisties_co.paa` | `Keybro_Chips_TwistiesCheese` (`Crackers` parent) | P1 / ready | Harri dump basename; Crackers UV remount |
 | `chips_thins_light_tangy_co.paa` | `Keybro_Chips_ThinsLightTangy` | P1 / stub | Agreed PAA name when photo arrives: data/chips_thins_light_tangy_co.paa |
-| `chips_doritos_cheese_supreme_co.paa` | `Keybro_Chips_DoritosCheeseSupreme` | P1 / ready | Library: media/food-drink/food/chips/doritos-cheese-supreme/ → data/chips_doritos_cheese_supreme_co.paa |
+| `salted_DoritosCheeseSupreme.paa` | `Keybro_Chips_DoritosCheeseSupreme` (`Crackers` parent) | P1 / ready | Harri dump basename; Crackers UV remount |
 | `chips_ccs_dutch_cheese_co.paa` | `Keybro_Chips_CCsDutchCheese` | P1 / stub | Agreed PAA name when photo arrives: data/chips_ccs_dutch_cheese_co.paa |
 | `salted_Gingernuts.paa` | `Keybro_Crackers_Gingernuts` | P1 / ready | Library: media/food-drink/food/biscuits/griffins-gingernuts/ → data/salted_Gingernuts.paa |
 | `salted_SuperWine.paa` | `Keybro_Crackers_SuperWine` | P1 / stub | Agreed PAA name when photo arrives: data/salted_SuperWine.paa |

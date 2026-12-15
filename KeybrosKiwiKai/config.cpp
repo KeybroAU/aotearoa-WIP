@@ -43,9 +43,6 @@ class CfgPatches
 			"Keybro_Chips_BluebirdSaltVinegar",
 			"Keybro_Chips_BluebirdChicken",
 			"Keybro_Chips_MunchosTomato",
-			"Keybro_Chips_GrainWaves",
-			"Keybro_Chips_Rashuns",
-			"Keybro_Chips_BurgerRings",
 			"Keybro_Crackers_Shrewsbury",
 			"Keybro_Crackers_SaltedThins",
 			"Keybro_Crackers_Shapes",
@@ -469,32 +466,9 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_munchos__tomato_co.paa"};
 	};
-	class Keybro_Chips_GrainWaves: Chips
-	{
-		scope = 2;
-		displayName = "Grain Waves";
-		descriptionShort = "Grain Waves Sour Cream & Chives - wholegrain waves for when you want chips but also dignity.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_grain_waves_co.paa"};
-	};
-	class Keybro_Chips_Rashuns: Chips
-	{
-		scope = 2;
-		displayName = "Rashuns";
-		descriptionShort = "Rashuns - cheese and bacon corn snacks. Finger-dust gold; dignity optional.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_rashuns_co.paa"};
-	};
-	class Keybro_Chips_BurgerRings: Chips
-	{
-		scope = 2;
-		displayName = "Burger Rings";
-		descriptionShort = "Burger Rings - crunchy corn rings with full-on burger flavour. No bun, no problem.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_burger_rings_co.paa"};
-	};
 
 	// --- Crackers / biscuits ---
+	// Grain Waves / Rashuns / Burger Rings: one class each (Crackers + salted_*). Legacy Keybro_Chips_* twins retired.
 
 	class Keybro_Crackers_Shrewsbury: Crackers
 	{
@@ -1045,22 +1019,23 @@ class CfgVehicles
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\marmalade_bonox_co.paa"};
 	};
 
-	// --- P1 chips ---
-	class Keybro_Chips_Cheezels: Chips
+	// --- P1 chips / salted remounts ---
+	// Harri PAA dump uses salted_Cheezels / salted_Twisties_co / salted_DoritosCheeseSupreme (Crackers UV).
+	class Keybro_Chips_Cheezels: Crackers
 	{
 		scope = 2;
 		displayName = "Cheezels";
 		descriptionShort = "Cheezels - cheese rings with a finger-sized hole. Finger-licious fun until the dust hits your keyboard.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_cheezels_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Cheezels.paa"};
 	};
-	class Keybro_Chips_TwistiesCheese: Chips
+	class Keybro_Chips_TwistiesCheese: Crackers
 	{
 		scope = 2;
 		displayName = "Twisties Cheese";
 		descriptionShort = "Twisties Cheese - life's pretty straight without them. Expect the unexpected crunch.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_twisties_cheese_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Twisties_co.paa"};
 	};
 	class Keybro_Chips_ThinsLightTangy: Chips
 	{
@@ -1070,13 +1045,13 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_thins_light_tangy_co.paa"};
 	};
-	class Keybro_Chips_DoritosCheeseSupreme: Chips
+	class Keybro_Chips_DoritosCheeseSupreme: Crackers
 	{
 		scope = 2;
 		displayName = "Doritos Cheese Supreme";
 		descriptionShort = "Doritos Cheese Supreme - bold cheese triangles. The only love triangle you wanted.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_doritos_cheese_supreme_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_DoritosCheeseSupreme.paa"};
 	};
 	class Keybro_Chips_CCsDutchCheese: Chips
 	{
