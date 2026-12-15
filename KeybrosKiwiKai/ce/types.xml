@@ -1008,25 +1008,6 @@
         <usage name="Office" />
         <value name="Tier1" />
     </type>
-    <type name="Keybro_Crackers_Spaceman">
-        <nominal>8</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>6</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="food" />
-        <tag name="shelves" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <usage name="Industrial" />
-        <usage name="School" />
-        <usage name="Office" />
-        <value name="Tier1" />
-    </type>
-
     <!-- Staples -->
     <type name="Keybro_Rice_Risotto">
         <nominal>6</nominal>
@@ -1168,6 +1149,24 @@
     </type>
 
     <!-- Zagorky / chocolate -->
+    <type name="Keybro_Zagorky_Spaceman">
+        <nominal>8</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>6</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="food" />
+        <tag name="shelves" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <usage name="Industrial" />
+        <usage name="School" />
+        <usage name="Office" />
+        <value name="Tier1" />
+    </type>
     <type name="Keybro_Zagorky_CM">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>

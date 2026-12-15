@@ -4,7 +4,8 @@
 // Smirnof class stays Keybro_SodaCan_Smirnof; its PAA file is SodaCan_Smirrnof.paa (triple r, Harri upload name).
 // Full PAA set: every texture in Harri's data folder maps to a Keybro_ class below.
 // Lolly packs + salted_* snack packs use Crackers (salted-cracker UV), not CandyBox.
-// TangyFruits.paa / zagorky_Spaceman.paa: convert from Library media/food-drink/food/lollies/ if missing.
+// TangyFruits.paa: convert from Library media/food-drink/food/lollies/ if missing.
+// zagorky_Spaceman.paa (Keybro_Zagorky_Spaceman): convert from Library media/food-drink/food/lollies/spaceman/ if missing.
 // KEY-89: P0+P1 shortlist classes added; PAAs often Desktop-dropped (see data/README.md). No & in new PAA names.
 
 class CfgPatches
@@ -66,12 +67,12 @@ class CfgPatches
 			"Keybro_Crackers_MilkBottles",
 			"Keybro_Crackers_Milkshakes",
 			"Keybro_Crackers_TangyFruits",
-			"Keybro_Crackers_Spaceman",
 			"Keybro_Cereal_HoneyPuffs",
 			"Keybro_Cereal_Milo",
 			"Keybro_Cereal_NutriGrain",
 			"Keybro_Cereal_RiceCrispies",
 			"Keybro_Zagorky_CherryRipe",
+			"Keybro_Zagorky_Spaceman",
 			"Keybro_Can_Tux",
 			"Keybro_Can_Tux_Opened",
 			"Keybro_Rice_Risotto",
@@ -666,14 +667,6 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\TangyFruits.paa"};
 	};
-	class Keybro_Crackers_Spaceman: Crackers
-	{
-		scope = 2;
-		displayName = "Spaceman Candy Sticks";
-		descriptionShort = "Spaceman candy sticks - original-flavour sticks in a novelty box. Funky little dude still on watch.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Spaceman.paa"};
-	};
 
 	// --- Staples ---
 
@@ -783,6 +776,14 @@ class CfgVehicles
 		descriptionShort = "Cherry Ripe - cherry and coconut wrapped in dark chocolate. Divisive. Delicious. Defend it.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_CherryRipe.paa"};
+	};
+	class Keybro_Zagorky_Spaceman: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Spaceman Candy Sticks";
+		descriptionShort = "Spaceman candy sticks - original-flavour sticks in a novelty box. Funky little dude still on watch.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Spaceman.paa"};
 	};
 
 	// --- Tins (closed + opened keep the same label) ---

@@ -54,7 +54,6 @@ All inherit vanilla `Crackers` (same UV as `salted_crackers_thins_co` / salted p
 | `MilkBottles.paa` | `Keybro_Crackers_MilkBottles` |
 | `Milkshakes.paa` | `Keybro_Crackers_Milkshakes` |
 | `TangyFruits.paa` | `Keybro_Crackers_TangyFruits` — **often missing from Harri’s 71-PAA dump**; convert Library `media/…/lollies/tangy-fruits/tangy-fruits-print.png` |
-| `zagorky_Spaceman.paa` | `Keybro_Crackers_Spaceman` (Library: `media/…/lollies/spaceman/`) |
 
 `crackers_shapes_co.paa` / `crackers_cookie_time_co.paa` (KEY-60 table above) are **not** the same files as `salted_*` flavour packs — Shapes BBQ and Cookie Time need those stems or they load white.
 
@@ -67,6 +66,7 @@ All inherit vanilla `Crackers` (same UV as `salted_crackers_thins_co` / salted p
 | `cerealbox_NUTRIGRAIN.paa` | `Keybro_Cereal_NutriGrain` |
 | `RiceCrispies.paa` | `Keybro_Cereal_RiceCrispies` |
 | `zagorky_CherryRipe.paa` | `Keybro_Zagorky_CherryRipe` |
+| `zagorky_Spaceman.paa` | `Keybro_Zagorky_Spaceman` (Library: `media/…/lollies/spaceman/`) |
 | `FoodCan_250g_TUX_CO.paa` | `Keybro_Can_Tux` (+ `_Opened`) |
 
 PNG sources: `media/food-drink/food/{chips,chocolate,tinned,lollies,cereal}/…`
