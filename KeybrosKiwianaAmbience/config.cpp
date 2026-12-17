@@ -1,6 +1,6 @@
 class CfgPatches
 {
-	class NZAmbienceAndWildlife
+	class KeybrosKiwianaAmbience
 	{
 		units[] =
 		{
@@ -37,16 +37,16 @@ class CfgPatches
 
 class CfgMods
 {
-	class NZAmbienceAndWildlife
+	class KeybrosKiwianaAmbience
 	{
-		dir = "NZAmbienceAndWildlife";
+		dir = "KeybrosKiwianaAmbience";
 		picture = "";
-		action = "";
-		hideName = 1;
+		action = "https://keybrogaming.com";
+		hideName = 0;
 		hidePicture = 1;
-		name = "NZ Ambience & Wildlife";
-		credits = "Kiwi DE";
-		author = "Kiwi DE";
+		name = "Keybros Kiwiana Ambience";
+		credits = "KeybroAU";
+		author = "KeybroAU";
 		authorID = "0";
 		version = "1.0";
 		extra = 0;
@@ -64,7 +64,7 @@ class CfgMods
 				value = "";
 				files[] =
 				{
-					"NZAmbienceAndWildlife/Scripts/4_World"
+					"KeybrosKiwianaAmbience/Scripts/4_World"
 				};
 			};
 			class missionScriptModule
@@ -72,7 +72,7 @@ class CfgMods
 				value = "";
 				files[] =
 				{
-					"NZAmbienceAndWildlife/Scripts/5_Mission"
+					"KeybrosKiwianaAmbience/Scripts/5_Mission"
 				};
 			};
 		};
@@ -83,63 +83,63 @@ class CfgSoundShaders
 {
 	class KiwiDE_KiwiScream1_Shader
 	{
-		samples[] = {{"\NZAmbienceAndWildlife\Bird_calls\Kiwi_scream", 1}};
+		samples[] = {{"\KeybrosKiwianaAmbience\Bird_calls\Kiwi_scream", 1}};
 		volume = 0.85;
 		range = 340;
 		limitation = 0;
 	};
 	class KiwiDE_KiwiScream2_Shader
 	{
-		samples[] = {{"\NZAmbienceAndWildlife\Bird_calls\Kiwi_scream2", 1}};
+		samples[] = {{"\KeybrosKiwianaAmbience\Bird_calls\Kiwi_scream2", 1}};
 		volume = 0.85;
 		range = 340;
 		limitation = 0;
 	};
 	class KiwiDE_KiwiRustle_Shader
 	{
-		samples[] = {{"\NZAmbienceAndWildlife\Bird_calls\Kiwi_rustling", 1}};
+		samples[] = {{"\KeybrosKiwianaAmbience\Bird_calls\Kiwi_rustling", 1}};
 		volume = 0.50;
 		range = 55;
 		limitation = 0;
 	};
 	class KiwiDE_KiwiChirp_Shader
 	{
-		samples[] = {{"\NZAmbienceAndWildlife\Bird_calls\Kiwi_Chirp", 1}};
+		samples[] = {{"\KeybrosKiwianaAmbience\Bird_calls\Kiwi_Chirp", 1}};
 		volume = 0.45;
 		range = 180;
 		limitation = 0;
 	};
 	class KiwiDE_KiwiFrightened_Shader
 	{
-		samples[] = {{"\NZAmbienceAndWildlife\Bird_calls\Kiwi_Frightened", 1}};
+		samples[] = {{"\KeybrosKiwianaAmbience\Bird_calls\Kiwi_Frightened", 1}};
 		volume = 0.90;
 		range = 150;
 		limitation = 0;
 	};
 	class KiwiDE_Tui_Shader
 	{
-		samples[] = {{"\NZAmbienceAndWildlife\Bird_calls\Tui_call", 1}};
+		samples[] = {{"\KeybrosKiwianaAmbience\Bird_calls\Tui_call", 1}};
 		volume = 0.65;
 		range = 140;
 		limitation = 0;
 	};
 	class KiwiDE_Bellbird_Shader
 	{
-		samples[] = {{"\NZAmbienceAndWildlife\Bird_calls\Bell_bird", 1}};
+		samples[] = {{"\KeybrosKiwianaAmbience\Bird_calls\Bell_bird", 1}};
 		volume = 0.65;
 		range = 140;
 		limitation = 0;
 	};
 	class KiwiDE_Kea_Shader
 	{
-		samples[] = {{"\NZAmbienceAndWildlife\Bird_calls\Kea", 1}};
+		samples[] = {{"\KeybrosKiwianaAmbience\Bird_calls\Kea", 1}};
 		volume = 0.65;
 		range = 160;
 		limitation = 0;
 	};
 	class KiwiDE_ForestAmbience_Shader
 	{
-		samples[] = {{"\NZAmbienceAndWildlife\Bird_calls\NZ_Bird_Ambience", 1}};
+		samples[] = {{"\KeybrosKiwianaAmbience\Bird_calls\NZ_Bird_Ambience", 1}};
 		volume = 0.40;
 		range = 140;
 		limitation = 0;
@@ -148,8 +148,8 @@ class CfgSoundShaders
 	{
 		samples[] =
 		{
-			{"\NZAmbienceAndWildlife\Bird_calls\Possum_grunt", 1},
-			{"\NZAmbienceAndWildlife\Bird_calls\Possum_grunt2", 1}
+			{"\KeybrosKiwianaAmbience\Bird_calls\Possum_grunt", 1},
+			{"\KeybrosKiwianaAmbience\Bird_calls\Possum_grunt2", 1}
 		};
 		volume = 1.0;
 		range = 240;
@@ -159,7 +159,7 @@ class CfgSoundShaders
 	{
 		samples[] =
 		{
-			{"\NZAmbienceAndWildlife\Bird_calls\Possum_frightened", 1}
+			{"\KeybrosKiwianaAmbience\Bird_calls\Possum_frightened", 1}
 		};
 		volume = 1.0;
 		range = 280;
@@ -167,7 +167,7 @@ class CfgSoundShaders
 	};
 	class NZ_Silent_SoundShader
 	{
-		samples[] = {{"\NZAmbienceAndWildlife\Bird_calls\Possum_frightened", 1}};
+		samples[] = {{"\KeybrosKiwianaAmbience\Bird_calls\Possum_frightened", 1}};
 		volume = 0.0;
 		range = 1;
 		limitation = 0;
@@ -832,7 +832,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Tahr Pelt";
 		descriptionShort = "A thick, shaggy hide harvested from a New Zealand Tahr.";
-		model = "\NZAmbienceAndWildlife\Animals\Tahr\Data\pelt_tahr.p3d";
+		model = "\KeybrosKiwianaAmbience\Animals\Tahr\Data\pelt_tahr.p3d";
 		weight = 3000;
 		itemSize[] = {5, 3};
 		peltGain = 4;
@@ -869,9 +869,9 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Kiwi";
 		descriptionShort = "A flightless, nocturnal New Zealand Kiwi bird foraging in the undergrowth.";
-		model = "\NZAmbienceAndWildlife\Animals\Kiwi\Data\kiwi.p3d";
+		model = "\KeybrosKiwianaAmbience\Animals\Kiwi\Data\kiwi.p3d";
 		hiddenSelections[] = {"camo"};
-		hiddenSelectionsTextures[] = {"NZAmbienceAndWildlife\Animals\Kiwi\Data\kiwi_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwianaAmbience\Animals\Kiwi\Data\kiwi_co.paa"};
 		hiddenSelectionsMaterials[] = {"dz\animals\gallus_gallus_domesticus\data\gallus_gallus_domesticus.rvmat"};
 		class AnimEvents
 		{
@@ -972,9 +972,9 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Dead Kiwi";
 		descriptionShort = "A dead New Zealand Kiwi bird. Can be skinned with a knife.";
-		model = "\NZAmbienceAndWildlife\Animals\Kiwi\Data\kiwi.p3d";
+		model = "\KeybrosKiwianaAmbience\Animals\Kiwi\Data\kiwi.p3d";
 		hiddenSelections[] = {"camo"};
-		hiddenSelectionsTextures[] = {"NZAmbienceAndWildlife\Animals\Kiwi\Data\kiwi_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwianaAmbience\Animals\Kiwi\Data\kiwi_co.paa"};
 		hiddenSelectionsMaterials[] = {"dz\animals\gallus_gallus_domesticus\data\gallus_gallus_domesticus.rvmat"};
 	};
 	class Animal_TahrDE: Animal_CapraHircus_Brown
@@ -982,10 +982,10 @@ class CfgVehicles
 		scope = 2;
 		displayName = "New Zealand Tahr";
 		descriptionShort = "A rugged mountain-dwelling New Zealand Tahr with a thick shaggy coat and swept-back horns.";
-		model = "\NZAmbienceAndWildlife\Animals\Tahr\Data\tahr.p3d";
+		model = "\KeybrosKiwianaAmbience\Animals\Tahr\Data\tahr.p3d";
 		aiAgentTemplate = "Herbivores_TahrDE";
 		hiddenSelections[] = {"camo"};
-		hiddenSelectionsTextures[] = {"NZAmbienceAndWildlife\Animals\Tahr\Data\tahr_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwianaAmbience\Animals\Tahr\Data\tahr_co.paa"};
 		hiddenSelectionsMaterials[] = {"dz\animals\capra_hircus\data\brown_goat.rvmat"};
 		class DamageSystem
 		{
@@ -1278,7 +1278,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Brushtail Possum";
 		descriptionShort = "A nocturnal New Zealand Brushtail Possum with thick red-brown fur and a bushy tail.";
-		model = "\NZAmbienceAndWildlife\Animals\Possum\Data\possum.p3d";
+		model = "\KeybrosKiwianaAmbience\Animals\Possum\Data\possum.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
 		class AnimEvents
@@ -1431,7 +1431,7 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Dead Brushtail Possum";
 		descriptionShort = "A dead New Zealand Brushtail Possum. Can be skinned with a knife.";
-		model = "\NZAmbienceAndWildlife\Animals\Possum\Data\possum.p3d";
+		model = "\KeybrosKiwianaAmbience\Animals\Possum\Data\possum.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
 	};

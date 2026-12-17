@@ -1,0 +1,46 @@
+Keybros Kiwiana Ambience
+New Zealand wildlife and bird calls for DayZ: huntable kiwi, brushtail possum and tahr, plus a forest full of tui, bellbird and kea.
+
+Designed by Keybro. https://keybrogaming.com
+
+Part of the Keybros Kiwiana set (food, clothing, kiwi-camo gear, and small QoL slot addons). This pack loads on its own.
+
+
+What's included
+
+Animals (custom models and textures)
+- Kiwi - flightless, nocturnal and extremely unimpressed to see you. Skin it for kiwi breast fillets, drumsticks and feathers.
+- Brushtail possum - New Zealand's favourite pest, now with grunts and a very dramatic scream. Dead possum can be skinned for possum legs (stinky, but better than starving).
+- Tahr - shaggy mountain goat in a very good coat. Hunt it for tahr meat and a tahr pelt.
+
+Bird calls
+- Kiwi: scream (two versions), chirp, frightened, rustling in the undergrowth
+- Tui, bellbird and kea calls
+- NZ forest bird ambience loop
+- Possum grunts and frightened screech
+
+Harvest items
+- Kiwi Breast Fillet, Kiwi Drumstick, Kiwi Feather
+- Tahr Meat, Tahr Pelt
+- Possum Leg
+(The meats and feather use vanilla models and textures.)
+
+
+Gameplay notes
+- Animals are new classes: Animal_KiwiDE, Animal_PossumDE, Animal_TahrDE (dead versions DeadKiwi_DE and DeadPossum_DE).
+- Bird calls play around the player in forested areas; animals make their own noises when startled.
+- This mod silences the vanilla red fox sound sets (the possum is built on the fox, and its bark would be very wrong on a possum). If you run a mod that relies on fox sounds, expect foxes to be quiet.
+- Needs vanilla animals only. No hard dependency on the other Keybros packs.
+
+
+Install
+Subscribe, then enable the mod in the DayZ launcher.
+
+Server
+Load the same mod on the server as on the client.
+
+This pack does not ship a ready-made Central Economy setup. To have the animals actually roam your map, add Animal_KiwiDE, Animal_PossumDE and Animal_TahrDE to your events.xml / cfgeventspawns.xml, and add the harvest items to types.xml if you want them lootable.
+
+
+Permissions
+This mod may not be repacked or used without permission.
