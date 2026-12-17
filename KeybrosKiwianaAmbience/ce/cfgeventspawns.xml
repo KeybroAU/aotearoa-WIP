@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!--
+    Spawn positions for the KeybrosKiwianaAmbience animal events (merge into the mission's cfgeventspawns.xml).
+    Assumed map: Aotearoa, world size 25600 m (x east, z north, origin south-west corner), north-up NZ
+    with the South Island in the south-west half and the North Island in the north-east half.
+    PLACEHOLDER COORDINATES: the terrain is not in this repo, so these are estimates.
+    Check each point on the real map (forest for kiwi/possum, alpine for tahr) and move any that
+    land in water, towns or open pasture.
+      AnimalTahrDE   : Southern Alps (South Island), ~x 7000-12000, z 3500-9500
+      AnimalKiwiDE   : native forest - Fiordland/Westland, Kahurangi, Stewart Island, Northland, King Country, Taranaki, Urewera
+      AnimalPossumDE : the same forests plus the Waikato bush and Nelson lakes country (possums are everywhere in NZ)
+-->
+<eventposdef>
+    <event name="AnimalKiwiDE">
+        <pos x="6282" z="5559" />
+        <pos x="6291" z="6146" />
+        <pos x="7426" z="5764" />
+        <pos x="9524" z="10135" />
+        <pos x="9303" z="9947" />
+        <pos x="7861" z="718" />
+        <pos x="11193" z="23671" />
+        <pos x="10845" z="23643" />
+        <pos x="13672" z="15569" />
+        <pos x="13402" z="15771" />
+        <pos x="12774" z="15038" />
+        <pos x="12222" z="15140" />
+        <pos x="17835" z="17358" />
+        <pos x="15169" z="17109" />
+    </event>
+    <event name="AnimalPossumDE">
+        <pos x="7259" z="6155" />
+        <pos x="8225" z="4489" />
+        <pos x="5070" z="4706" />
+        <pos x="8214" z="11205" />
+        <pos x="9702" z="10453" />
+        <pos x="11908" z="22481" />
+        <pos x="10631" z="22683" />
+        <pos x="15260" z="16375" />
+        <pos x="15744" z="16176" />
+        <pos x="15314" z="15465" />
+        <pos x="12616" z="13550" />
+        <pos x="12619" z="14926" />
+        <pos x="15621" z="18382" />
+        <pos x="14989" z="17569" />
+        <pos x="16599" z="16101" />
+        <pos x="18761" z="20510" />
+        <pos x="17209" z="19680" />
+        <pos x="11235" z="9300" />
+        <pos x="9445" z="9315" />
+    </event>
+    <event name="AnimalTahrDE">
+        <pos x="9080" z="7604" />
+        <pos x="9366" z="7858" />
+        <pos x="8572" z="6694" />
+        <pos x="10578" z="5683" />
+        <pos x="10297" z="5532" />
+        <pos x="9897" z="7426" />
+        <pos x="8260" z="5400" />
+        <pos x="9099" z="4552" />
+        <pos x="8506" z="5031" />
+        <pos x="7619" z="3892" />
+        <pos x="10305" z="8446" />
+        <pos x="10389" z="8118" />
+        <pos x="11426" z="8845" />
+        <pos x="11697" z="8590" />
+    </event>
+</eventposdef>

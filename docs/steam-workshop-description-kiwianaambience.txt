@@ -39,7 +39,14 @@ Subscribe, then enable the mod in the DayZ launcher.
 Server
 Load the same mod on the server as on the client.
 
-This pack does not ship a ready-made Central Economy setup. To have the animals actually roam your map, add Animal_KiwiDE, Animal_PossumDE and Animal_TahrDE to your events.xml / cfgeventspawns.xml, and add the harvest items to types.xml if you want them lootable.
+The mod ships a Central Economy setup in its ce/ folder (types.xml, events.xml, cfgeventspawns.xml). Copy ce/ into your mission, e.g. mpmissions/dayzOffline.aotearoa/keybroskiwiana_ce/, then inside <economycore> in cfgeconomycore.xml:
+
+<ce folder="keybroskiwiana_ce">
+    <file name="types.xml" type="types" />
+    <file name="events.xml" type="events" />
+</ce>
+
+Merge the three <event> blocks from cfgeventspawns.xml into your mission's cfgeventspawns.xml. The spawn positions are written for the Aotearoa map; on any other map, move them to suit (tahr in alpine areas, kiwi and possum in forest).
 
 
 Permissions

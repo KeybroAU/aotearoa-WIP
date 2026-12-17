@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!--
+    Central Economy animal events for KeybrosKiwianaAmbience.
+    Animals spawn through events at fixed positions (the vanilla animal pattern), not through types.xml.
+    Positions are in cfgeventspawns.xml (same folder). Event names must match there.
+
+    This file is NOT packed into the PBO. Copy ce/ into the mission, e.g.
+    mpmissions\dayzOffline.aotearoa\keybroskiwiana_ce\
+    and add inside <economycore> in cfgeconomycore.xml:
+
+    <ce folder="keybroskiwiana_ce">
+        <file name="types.xml" type="types" />
+        <file name="events.xml" type="events" />
+    </ce>
+
+    cfgeventspawns.xml is read from the mission root: merge its three <event> blocks into the
+    mission's own cfgeventspawns.xml.
+
+    Nominal values are for a 25.6 km map; min/max are the CE group-count limits. Tune after playtest.
+-->
+<events>
+    <event name="AnimalKiwiDE">
+        <nominal>14</nominal>
+        <min>8</min>
+        <max>18</max>
+        <lifetime>180</lifetime>
+        <restock>0</restock>
+        <saferadius>60</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1" />
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="2" min="1" type="Animal_KiwiDE" />
+        </children>
+    </event>
+    <event name="AnimalPossumDE">
+        <nominal>16</nominal>
+        <min>8</min>
+        <max>20</max>
+        <lifetime>180</lifetime>
+        <restock>0</restock>
+        <saferadius>60</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1" />
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="2" min="1" type="Animal_PossumDE" />
+        </children>
+    </event>
+    <event name="AnimalTahrDE">
+        <nominal>8</nominal>
+        <min>4</min>
+        <max>10</max>
+        <lifetime>180</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1" />
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="3" min="1" type="Animal_TahrDE" />
+        </children>
+    </event>
+</events>
