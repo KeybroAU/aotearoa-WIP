@@ -1,28 +1,27 @@
 # MerkGod `data/`
 
-Config references `MerkGod\data\*.paa`. Source PNGs are here for Harri to UV-bake and convert with ImageToPAA / TexView2.
+Config references `MerkGod\data\<exact-basename>.paa` matching Harri’s MerkGod Desktop\data GIMP PAA drop.
 
-## Ready / near-ready
+## Required PAAs (pack these)
 
-| Config `.paa` | Source now | Notes |
+| Config `.paa` | Class | Notes |
 |---|---|---|
-| `sombrero_merkgod_co.paa` | `sombrero_merkgod_co.png` + `uv/sombrero_cowboyhat_co.png` | Cowboy-hat UV cutout (top brim, underside ring, crown band). Convert PNG → PAA. |
-| (UV ref) | `uv/cowboyhat_vanilla_co_ref.jpg` | Vanilla cowboy-hat `_co` layout reference — not packed. |
+| `tshirt_TunicBlood.paa` | `Tshirt_TunicBlood` | Blood tunic on tee UV |
+| `tshirt_TunicBloodheart.paa` | `Tshirt_TunicBloodheart` | Blood + Sacred Heart |
+| `tshirt_black_ZEN.paa` | `Tshirt_black_ZEN` | Zen black tee |
+| `tshirt_ZenBlack.paa` | `Tshirt_ZenBlack` | Zenarchist black tee |
+| `Skirt_Kilt.paa` | `Skirt_Kilt` | Plaid kilt on skirt UV |
+| `sombrero_merkgod_co.paa` | `MerkGod_Sombrero` | Cowboy-hat UV; PNG source also here |
 
-## Still need UV bake → PAA
+Drop Harri’s Desktop GIMP PAAs into this folder (exact basenames) before packing.
 
-| Config `.paa` | Preferred source layers (`png/`) | Vanilla UV start |
-|---|---|---|
-| `tunic_merkgod_co.paa` | `flat_tunic-body.png`, `flat_tunic-sleeve-*.png`, `flat_sacred-heart.png` (chest decal) | `TShirt` / tee `_co` |
-| `robe_merkgod_co.paa` | `flat_robe-red.png` (photo ref: `photo_robe-red.png`) | Hoodie `_co` |
-| `kilt_merkgod_co.paa` | `flat_kilt-plaid.png` | Cargo pants `_co` |
-| `sporran_merkgod_co.paa` | `flat_sporran.png` | Pouches / small attachment |
-| `belt_merkgod_co.paa` | `flat_belt-leather.png` | Civilian belt |
-| `glasses_merkgod_co.paa` | `flat_sunglasses.png` | Sport glasses |
+## Source / UV (not packed)
 
-`png/photo_*.png` are photoreal draped refs; prefer `flat_*` for UV work.
-
-Sacred Heart is **not** a separate class — bake onto the tunic chest UV (or a second hiddenSelection later if the tee p3d is split).
+| File | Notes |
+|---|---|
+| `sombrero_merkgod_co.png` + `uv/sombrero_cowboyhat_co.png` | Cowboy-hat UV cutout if re-baking |
+| `uv/cowboyhat_vanilla_co_ref.jpg` | Vanilla cowboy-hat `_co` layout reference |
+| `png/flat_*` / `png/photo_*` | Print / draped refs for future UV work |
 
 ## Pack
 

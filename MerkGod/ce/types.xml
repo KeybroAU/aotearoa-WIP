@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <!--
-    Central Economy loot stubs for MerkGod (7 clothing classes).
-    Values follow closest vanilla parents (tee / hoodie / cargo pants /
-    cowboy hat / pouches / civilian belt / sport glasses) at low Town rates.
+    Central Economy loot stubs for MerkGod (6 clothing classes).
+    Values follow closest vanilla parents (tee / skirt / cowboy hat) at low Town rates.
     Tune nominal/min/lifetime/usages before going live.
 
     This file is NOT packed into the PBO. Copy ce/ into the mission, e.g.
@@ -14,7 +13,7 @@
     </ce>
 -->
 <types>
-    <type name="MerkGod_Tunic">
+    <type name="Tshirt_TunicBlood">
         <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
@@ -30,8 +29,8 @@
         <value name="Tier3" />
     </type>
 
-    <type name="MerkGod_Robe">
-        <nominal>4</nominal>
+    <type name="Tshirt_TunicBloodheart">
+        <nominal>5</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
         <min>2</min>
@@ -42,10 +41,43 @@
         <category name="clothes" />
         <usage name="Town" />
         <usage name="Village" />
+        <value name="Tier2" />
         <value name="Tier3" />
     </type>
 
-    <type name="MerkGod_Kilt">
+    <type name="Tshirt_black_ZEN">
+        <nominal>6</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="clothes" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <value name="Tier2" />
+        <value name="Tier3" />
+    </type>
+
+    <type name="Tshirt_ZenBlack">
+        <nominal>6</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="clothes" />
+        <usage name="Town" />
+        <usage name="Village" />
+        <value name="Tier2" />
+        <value name="Tier3" />
+    </type>
+
+    <type name="Skirt_Kilt">
         <nominal>5</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
@@ -62,51 +94,6 @@
     </type>
 
     <type name="MerkGod_Sombrero">
-        <nominal>4</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>2</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <value name="Tier2" />
-        <value name="Tier3" />
-    </type>
-
-    <type name="MerkGod_Sporran">
-        <nominal>3</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Town" />
-        <value name="Tier3" />
-    </type>
-
-    <type name="MerkGod_Belt">
-        <nominal>5</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>2</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Town" />
-        <usage name="Village" />
-        <value name="Tier2" />
-    </type>
-
-    <type name="MerkGod_Glasses">
         <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
