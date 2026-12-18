@@ -1,18 +1,32 @@
 Jesus outfit clothing layers (KEY-102)
 
-Repo path: media/clothing-layers/jesus-outfit/
-Source: refs/jesus-outfit-source.jpg
+Source: jesus-outfit-source.jpg
+Also: /cursor/stores/self/media/kiwiana-clothing/refs/jesus-outfit-source.jpg
 
 REMAKE (2026-12-18): All eight layer PNGs were replaced with photoreal remakes
 of the same garments (extreme fabric/metal realism). Source cutouts were too
 fringey/muddy after cleanup for usable DayZ texture refs.
 Remade files: tunic-white, robe-red, sacred-heart, sombrero, kilt-plaid,
 sporran, belt-leather, sunglasses.
-(Pre-remake cutout backups and remake JPG sources kept in Project Library only.)
+Pre-remake cutout backups: refs/backup-before-photoreal-20261218/
+Remake JPG sources: refs/photoreal-remakes/
 
-QA composite: refs/layers-composite-qa.png
+QA composite: layers-composite-qa.png
 Excluded from outfit: rifles, scooter guy, background, YEAH GOOD THANKS text.
 
 FLAT SECONDARY (KEY-106): Orthographic / UV-friendly de-folded panels in
-layers-flat/ (same kebab filenames). QA: refs/layers-flat-composite-qa.png
-Prefer flats for DayZ clothing UV baking; photoreal draped set stays in layers/.
+layers-flat/ (same kebab filenames). QA: layers-flat-composite-qa.png
+Remake JPGs: refs/flat-remakes/. Prefer flats for DayZ clothing UV baking.
+
+TUNIC SLEEVE SPLIT (KEY-107, 2026-12-18): Bloody tunic flat is no longer one
+composite T-shirt. Split from the existing flat (fabric + blood preserved):
+  - tunic-body.png — flat front torso panel only (no sleeves)
+  - tunic-sleeve-left.png — viewer-left short sleeve
+  - tunic-sleeve-right.png — viewer-right short sleeve
+  - tunic-white.png — alias of tunic-body.png (body-only; replaces old T-shirt)
+Pre-split composite backup:
+  refs/backup-tunic-flat-composite-before-sleeve-split.png
+Split remake JPGs: refs/flat-remakes/flat-remake-tunic-body.jpg,
+  flat-remake-tunic-sleeve-left.jpg, flat-remake-tunic-sleeve-right.jpg
+Proof: refs/tunic-split-proof.png
+Other flat pieces remain one transparent PNG each (already individual).
