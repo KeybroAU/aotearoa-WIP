@@ -12,3 +12,7 @@ sporran, belt-leather, sunglasses.
 
 QA composite: refs/layers-composite-qa.png
 Excluded from outfit: rifles, scooter guy, background, YEAH GOOD THANKS text.
+
+FLAT SECONDARY (KEY-106): Orthographic / UV-friendly de-folded panels in
+layers-flat/ (same kebab filenames). QA: refs/layers-flat-composite-qa.png
+Prefer flats for DayZ clothing UV baking; photoreal draped set stays in layers/.
