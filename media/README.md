@@ -3,7 +3,7 @@
 Everything under `media/` lives in one of two trees:
 
 - `food-drink/` — packaging layers, wrappers, prints, refs for NZ/AU food & drink brands; plus in-game texture fail shots
-- `clothing-layers/` — clothing reskin layers by brand/family (Keybro, Kiwide, Zenarchist, Hardcore DayZ, Fonterra, camo, solids, prints, patches, UV drafts)
+- `clothing-layers/` — clothing reskin layers by brand/family (Keybro, Kiwide, Zenarchist, Hardcore DayZ, Fonterra, camo, solids, prints, patches, UV drafts) plus outfit packs such as `jesus-outfit/`
 
 ```
 media/
@@ -13,6 +13,7 @@ media/
 │   ├── fonterra/          (+ layers/, refs/, uv/)
 │   ├── hardcoredayz/
 │   ├── hunting-camo/
+│   ├── jesus-outfit/      (+ layers/, refs/)
 │   ├── keybrogaming/
 │   ├── kiwide/            (+ finished/, uv/)
 │   ├── logos-transparent/
