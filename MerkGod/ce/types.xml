@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <!--
-    Central Economy loot stubs for MerkGod (6 clothing classes).
-    Values follow closest vanilla parents (tee / skirt / cowboy hat) at low Town rates.
-    Tune nominal/min/lifetime/usages before going live.
+    Central Economy loot for MerkGod (6 clothing classes).
+    Matches every scope=2 class in MerkGod/config.cpp.
+
+    Economy style (Keybros clothing pack pattern — same shape as
+    KeybrosKiwiCamo tees/hoodies, civilian usages instead of Military):
+      Tees:          nominal 5–8, lifetime 14400, min ~half, Town/Village/School, Tier1–3
+      Special tunic: slightly rarer than plain Zen tees
+      Skirt/kilt:    nominal 5, Town/Village, Tier2–3
+      Sombrero:      nominal 4, Town/Village/Farm (cowboy-hat vibe), Tier2–3
+    Branded-pack rates stay far below vanilla TShirt flood (~40).
 
     This file is NOT packed into the PBO. Copy ce/ into the mission, e.g.
     mpmissions\dayzOffline.chernarusplus\merkgod_ce\
@@ -11,10 +18,13 @@
     <ce folder="merkgod_ce">
         <file name="types.xml" type="types" />
     </ce>
+
+    Harri: tune nominal/min/lifetime/usages per item if needed.
 -->
 <types>
+    <!-- Tee — Tshirt_ColorBase / blood tunic -->
     <type name="Tshirt_TunicBlood">
-        <nominal>6</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
         <min>3</min>
@@ -25,10 +35,13 @@
         <category name="clothes" />
         <usage name="Town" />
         <usage name="Village" />
+        <usage name="School" />
+        <value name="Tier1" />
         <value name="Tier2" />
         <value name="Tier3" />
     </type>
 
+    <!-- Tee — Sacred Heart blood tunic (rarer variant) -->
     <type name="Tshirt_TunicBloodheart">
         <nominal>5</nominal>
         <lifetime>14400</lifetime>
@@ -41,15 +54,17 @@
         <category name="clothes" />
         <usage name="Town" />
         <usage name="Village" />
+        <usage name="School" />
         <value name="Tier2" />
         <value name="Tier3" />
     </type>
 
+    <!-- Tee — Zen black (Desktop basename; also exists in KeybrosKiwiClothing) -->
     <type name="Tshirt_black_ZEN">
-        <nominal>6</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -57,15 +72,18 @@
         <category name="clothes" />
         <usage name="Town" />
         <usage name="Village" />
+        <usage name="School" />
+        <value name="Tier1" />
         <value name="Tier2" />
         <value name="Tier3" />
     </type>
 
+    <!-- Tee — Zenarchist black -->
     <type name="Tshirt_ZenBlack">
-        <nominal>6</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -73,10 +91,13 @@
         <category name="clothes" />
         <usage name="Town" />
         <usage name="Village" />
+        <usage name="School" />
+        <value name="Tier1" />
         <value name="Tier2" />
         <value name="Tier3" />
     </type>
 
+    <!-- Skirt — Skirt_ColorBase / plaid kilt -->
     <type name="Skirt_Kilt">
         <nominal>5</nominal>
         <lifetime>14400</lifetime>
@@ -93,6 +114,7 @@
         <value name="Tier3" />
     </type>
 
+    <!-- Hat — CowboyHat_ColorBase / sombrero UV -->
     <type name="MerkGod_Sombrero">
         <nominal>4</nominal>
         <lifetime>14400</lifetime>
@@ -105,6 +127,7 @@
         <category name="clothes" />
         <usage name="Town" />
         <usage name="Village" />
+        <usage name="Farm" />
         <value name="Tier2" />
         <value name="Tier3" />
     </type>

@@ -31,7 +31,17 @@ Print / flat layers under `data/png/` (`flat_*` preferred for UV; `photo_*` as d
 
 ## Central Economy
 
-`ce/types.xml` is mission-side only. Copy to e.g. `mpmissions\…\merkgod_ce\` and register in `cfgeconomycore.xml` (see comment in the XML).
+`ce/types.xml` covers all six spawnable classes (tees / kilt / sombrero). Mission-side only — not packed into the PBO.
+
+Copy to e.g. `mpmissions\…\merkgod_ce\` and register in `cfgeconomycore.xml`:
+
+```xml
+<ce folder="merkgod_ce">
+    <file name="types.xml" type="types" />
+</ce>
+```
+
+Rates follow Keybros clothing-pack CE (low branded nominals, `clothes` category, civilian Town/Village/School; sombrero also Farm). Tune in the XML if needed.
 
 ## Pack
 
