@@ -20,6 +20,7 @@ Bottom → top:
 - `zenarchist/` — Anarchy Peace logo layers + black/white tee templates; `finished/` `_co` textures
 - `hardcoredayz/` — Hardcore DayZ chest-print text layer
 - `fonterra/` — Fonterra hivis/beanie prints, logo layer, refs, UV draft
+- `jesus-outfit/` — photoreal garment layers (tunic, robe, kilt, sombrero, etc.) + source/composite refs; see `docs/jesus-outfit-p3d-rundown.md`
 - `camo/` — photoreal camo colour fabric bases — see `camo/README.md`
 - `hunting-camo/` — marsh camo + Kiwide hunting patch/zipper set + bush/earth leftovers
 - `solids/` — solid / heather tee UV fabric bases

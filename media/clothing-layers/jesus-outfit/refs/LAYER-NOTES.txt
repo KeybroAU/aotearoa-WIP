@@ -1,0 +1,14 @@
+Jesus outfit clothing layers (KEY-102)
+
+Repo path: media/clothing-layers/jesus-outfit/
+Source: refs/jesus-outfit-source.jpg
+
+REMAKE (2026-12-18): All eight layer PNGs were replaced with photoreal remakes
+of the same garments (extreme fabric/metal realism). Source cutouts were too
+fringey/muddy after cleanup for usable DayZ texture refs.
+Remade files: tunic-white, robe-red, sacred-heart, sombrero, kilt-plaid,
+sporran, belt-leather, sunglasses.
+(Pre-remake cutout backups and remake JPG sources kept in Project Library only.)
+
+QA composite: refs/layers-composite-qa.png
+Excluded from outfit: rifles, scooter guy, background, YEAH GOOD THANKS text.
