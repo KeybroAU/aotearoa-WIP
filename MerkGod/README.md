@@ -4,25 +4,26 @@ DayZ clothing pack for Harri’s **MerkGod** Jesus outfit. Separate from [Keybro
 
 Layout matches sibling Keybros mods: `$PBOPREFIX$`, `config.cpp`, `mod.cpp`, textures in `data\`, CE stubs in `ce\` (not packed).
 
+Texture basenames match Harri’s MerkGod `Desktop\data` GIMP PAA drop. Drop / convert those `.paa` files into `MerkGod\data\` before packing.
+
 ## Classes
 
-| Class | Vanilla parent | Texture (`MerkGod\data\…`) |
-|---|---|---|
-| `MerkGod_Tunic` | `Tshirt_ColorBase` | `tunic_merkgod_co.paa` (Sacred Heart on chest UV) |
-| `MerkGod_Robe` | `Hoodie_ColorBase` | `robe_merkgod_co.paa` |
-| `MerkGod_Kilt` | `CargoPants_ColorBase` | `kilt_merkgod_co.paa` |
-| `MerkGod_Sombrero` | `CowboyHat_ColorBase` | `sombrero_merkgod_co.paa` ← UV cutout ready as PNG |
-| `MerkGod_Sporran` | `PlateCarrierPouches` | `sporran_merkgod_co.paa` |
-| `MerkGod_Belt` | `CivilianBelt` | `belt_merkgod_co.paa` |
-| `MerkGod_Glasses` | `SportGlasses_ColorBase` | `glasses_merkgod_co.paa` |
+| Class | Vanilla parent | Texture (`MerkGod\data\…`) | Notes |
+|---|---|---|---|
+| `Tshirt_TunicBlood` | `Tshirt_ColorBase` | `tshirt_TunicBlood.paa` | Blood tunic; `itemSize {4,2}` (+1 vs tee `{3,2}`) |
+| `Tshirt_TunicBloodheart` | `Tshirt_ColorBase` | `tshirt_TunicBloodheart.paa` | Blood + Sacred Heart; `itemSize {4,2}` |
+| `Tshirt_black_ZEN` | `Tshirt_ColorBase` | `tshirt_black_ZEN.paa` | Zen black; `itemSize {4,2}` |
+| `Tshirt_ZenBlack` | `Tshirt_ColorBase` | `tshirt_ZenBlack.paa` | Zenarchist black; `itemSize {4,2}` |
+| `Skirt_Kilt` | `Skirt_ColorBase` | `Skirt_Kilt.paa` | Plaid kilt; `itemSize {4,2}` (+1 vs skirt `{3,2}`) |
+| `MerkGod_Sombrero` | `CowboyHat_ColorBase` | `sombrero_merkgod_co.paa` | Vanilla cowboy-hat UV / class |
 
 Models are vanilla placeholders until custom p3ds exist. See Project store `docs/jesus-outfit-p3d-rundown.md`.
 
+**Load-order note:** `Tshirt_black_ZEN` / `Tshirt_ZenBlack` are also defined in KeybrosKiwiClothing (pointing at that pack’s `data\`). If both mods load, last wins — keep only one owner of those classnames, or unload the duplicate pack.
+
 ## Sombrero UV
 
-`data/uv/sombrero_cowboyhat_co.png` (and `data/sombrero_merkgod_co.png`) is painted onto the vanilla cowboy-hat `_co` island layout (top/brim, underside ring, crown band). Convert to `sombrero_merkgod_co.paa` before packing.
-
-Library copy: Project store `media/kiwiana-clothing/jesus-outfit/uv/sombrero_cowboyhat_co.png`.
+`data/uv/sombrero_cowboyhat_co.png` (and `data/sombrero_merkgod_co.png`) is painted onto the vanilla cowboy-hat `_co` island layout. Convert to `sombrero_merkgod_co.paa` before packing (or use Harri’s Desktop GIMP PAA).
 
 ## Source layers
 

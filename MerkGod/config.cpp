@@ -1,9 +1,9 @@
 // MerkGod — Jesus-outfit clothing pack (Harri).
 // Layout matches KeybrosKiwiClothing: $PBOPREFIX$, config.cpp, mod.cpp, textures in data\.
-// PNG print layers live in data\png\ (flat_*) and UV bake in data\uv\; convert to *.paa
-// with ImageToPAA before packing. Config always references the .paa names below.
-// Placeholder models = closest vanilla parents until custom p3ds exist (see
-// docs/jesus-outfit-p3d-rundown.md / Project store jesus-outfit-p3d-rundown).
+// Texture basenames match Harri's MerkGod Desktop\data GIMP PAA drop. Config paths are
+// MerkGod\data\<exact-basename>.paa. Convert / drop .paa beside this config before packing.
+// Sombrero = CowboyHat_ColorBase (vanilla cowboy-hat UV), same pattern as other Keybros hat reskins.
+// itemSize on tshirt_* and Skirt_Kilt is +1 inventory footprint vs vanilla parent defaults.
 
 class CfgPatches
 {
@@ -11,13 +11,12 @@ class CfgPatches
 	{
 		units[] =
 		{
-			"MerkGod_Tunic",
-			"MerkGod_Robe",
-			"MerkGod_Kilt",
-			"MerkGod_Sombrero",
-			"MerkGod_Sporran",
-			"MerkGod_Belt",
-			"MerkGod_Glasses"
+			"Tshirt_TunicBlood",
+			"Tshirt_TunicBloodheart",
+			"Tshirt_black_ZEN",
+			"Tshirt_ZenBlack",
+			"Skirt_Kilt",
+			"MerkGod_Sombrero"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -27,10 +26,7 @@ class CfgPatches
 			"DZ_Characters",
 			"DZ_Characters_Tops",
 			"DZ_Characters_Pants",
-			"DZ_Characters_Headgear",
-			"DZ_Characters_Glasses",
-			"DZ_Characters_Belts",
-			"DZ_Characters_Vests"
+			"DZ_Characters_Headgear"
 		};
 	};
 };
@@ -48,7 +44,7 @@ class CfgMods
 		credits = "KeybroAU / Harri";
 		author = "KeybroAU";
 		authorID = "0";
-		version = "0.1";
+		version = "0.2";
 		extra = 0;
 		type = "mod";
 	};
@@ -57,115 +53,101 @@ class CfgMods
 class CfgVehicles
 {
 	class Tshirt_ColorBase;
-	class Hoodie_ColorBase;
-	class CargoPants_ColorBase;
+	class Skirt_ColorBase;
 	class CowboyHat_ColorBase;
-	class SportGlasses_ColorBase;
-	class CivilianBelt;
-	class PlateCarrierPouches;
 
-	// --- Tunic (tee) — Sacred Heart baked onto chest UV of tunic_merkgod_co ---
+	// --- Blood tunic (tee UV) ---
 
-	class MerkGod_Tunic: Tshirt_ColorBase
+	class Tshirt_TunicBlood: Tshirt_ColorBase
 	{
 		scope = 2;
-		displayName = "MerkGod Linen Tunic";
-		descriptionShort = "Off-white linen tunic with Sacred Heart chest piece. Yeah good thanks.";
+		displayName = "MerkGod Blood Tunic";
+		descriptionShort = "Off-white linen tunic. The stains are historical. Allegedly.";
+		// Vanilla Tshirt_ColorBase itemSize {3,2} → +1 footprint
+		itemSize[] = {4, 2};
 		hiddenSelectionsTextures[] =
 		{
-			"MerkGod\data\tunic_merkgod_co.paa",
-			"MerkGod\data\tunic_merkgod_co.paa",
-			"MerkGod\data\tunic_merkgod_co.paa"
+			"MerkGod\data\tshirt_TunicBlood.paa",
+			"MerkGod\data\tshirt_TunicBlood.paa",
+			"MerkGod\data\tshirt_TunicBlood.paa"
 		};
 	};
 
-	// --- Red robe / cape volume as hoodie placeholder ---
+	// --- Blood tunic + Sacred Heart ---
 
-	class MerkGod_Robe: Hoodie_ColorBase
+	class Tshirt_TunicBloodheart: Tshirt_ColorBase
 	{
 		scope = 2;
-		displayName = "MerkGod Crimson Robe";
-		descriptionShort = "Heavy red robe energy on a hoodie silhouette until the cape p3d lands.";
+		displayName = "MerkGod Sacred Heart Blood Tunic";
+		descriptionShort = "Blood-stained linen with the Sacred Heart still glowing. Yeah good thanks.";
+		itemSize[] = {4, 2};
 		hiddenSelectionsTextures[] =
 		{
-			"MerkGod\data\robe_merkgod_co.paa",
-			"MerkGod\data\robe_merkgod_co.paa",
-			"MerkGod\data\robe_merkgod_co.paa"
+			"MerkGod\data\tshirt_TunicBloodheart.paa",
+			"MerkGod\data\tshirt_TunicBloodheart.paa",
+			"MerkGod\data\tshirt_TunicBloodheart.paa"
 		};
 	};
 
-	// --- Kilt as cargo pants placeholder (plaid UV) ---
+	// --- Zen black tees (same basenames as Desktop data drop) ---
 
-	class MerkGod_Kilt: CargoPants_ColorBase
+	class Tshirt_black_ZEN: Tshirt_ColorBase
+	{
+		scope = 2;
+		displayName = "Zen Black T-Shirt";
+		descriptionShort = "MerkGod-approved Zenarchist black tee. Quietly loud.";
+		itemSize[] = {4, 2};
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGod\data\tshirt_black_ZEN.paa",
+			"MerkGod\data\tshirt_black_ZEN.paa",
+			"MerkGod\data\tshirt_black_ZEN.paa"
+		};
+	};
+
+	class Tshirt_ZenBlack: Tshirt_ColorBase
+	{
+		scope = 2;
+		displayName = "Zenarchist Black T-Shirt";
+		descriptionShort = "The other Zen black. Same vibes, different bake.";
+		itemSize[] = {4, 2};
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGod\data\tshirt_ZenBlack.paa",
+			"MerkGod\data\tshirt_ZenBlack.paa",
+			"MerkGod\data\tshirt_ZenBlack.paa"
+		};
+	};
+
+	// --- Kilt as Skirt_ColorBase (basename Skirt_Kilt.paa) ---
+
+	class Skirt_Kilt: Skirt_ColorBase
 	{
 		scope = 2;
 		displayName = "MerkGod Plaid Kilt";
-		descriptionShort = "Red/green tartan kilt vibes. Pleats pending custom p3d.";
+		descriptionShort = "It's a skirt. It's a kilt. Pleats pending custom p3d — don't ask, just wear it.";
+		// Vanilla Skirt_ColorBase itemSize {3,2} → +1 footprint (same step-up as tees)
+		itemSize[] = {4, 2};
 		hiddenSelectionsTextures[] =
 		{
-			"MerkGod\data\kilt_merkgod_co.paa",
-			"MerkGod\data\kilt_merkgod_co.paa",
-			"MerkGod\data\kilt_merkgod_co.paa"
+			"MerkGod\data\Skirt_Kilt.paa",
+			"MerkGod\data\Skirt_Kilt.paa",
+			"MerkGod\data\Skirt_Kilt.paa"
 		};
 	};
 
-	// --- Sombrero on cowboy-hat UV (data\uv\sombrero_cowboyhat_co.png → sombrero_merkgod_co.paa) ---
+	// --- Sombrero on vanilla CowboyHat (cowboy-hat UV → sombrero_merkgod_co.paa) ---
 
 	class MerkGod_Sombrero: CowboyHat_ColorBase
 	{
 		scope = 2;
 		displayName = "MerkGod Sombrero";
-		descriptionShort = "Black embroidered sombrero cut for the vanilla cowboy-hat UV. Wide brim salvation.";
+		descriptionShort = "Black embroidered sombrero on the vanilla cowboy-hat class. Wide brim salvation.";
 		hiddenSelectionsTextures[] =
 		{
 			"MerkGod\data\sombrero_merkgod_co.paa",
 			"MerkGod\data\sombrero_merkgod_co.paa",
 			"MerkGod\data\sombrero_merkgod_co.paa"
-		};
-	};
-
-	// --- Sporran as pouch attachment placeholder (hangs off vest/belt until own p3d) ---
-
-	class MerkGod_Sporran: PlateCarrierPouches
-	{
-		scope = 2;
-		displayName = "MerkGod Sporran";
-		descriptionShort = "Fur sporran with Celtic cantle. Pouch attachment stand-in until belt proxy exists.";
-		hiddenSelectionsTextures[] =
-		{
-			"MerkGod\data\sporran_merkgod_co.paa",
-			"MerkGod\data\sporran_merkgod_co.paa",
-			"MerkGod\data\sporran_merkgod_co.paa"
-		};
-	};
-
-	// --- Belt ---
-
-	class MerkGod_Belt: CivilianBelt
-	{
-		scope = 2;
-		displayName = "MerkGod Leather Belt";
-		descriptionShort = "Thick black leather belt, engraved brass buckle. Holds the outfit together spiritually.";
-		hiddenSelectionsTextures[] =
-		{
-			"MerkGod\data\belt_merkgod_co.paa",
-			"MerkGod\data\belt_merkgod_co.paa",
-			"MerkGod\data\belt_merkgod_co.paa"
-		};
-	};
-
-	// --- Sunglasses ---
-
-	class MerkGod_Glasses: SportGlasses_ColorBase
-	{
-		scope = 2;
-		displayName = "MerkGod Shades";
-		descriptionShort = "Dark aviator energy. Don't stare into the Sacred Heart without these.";
-		hiddenSelectionsTextures[] =
-		{
-			"MerkGod\data\glasses_merkgod_co.paa",
-			"MerkGod\data\glasses_merkgod_co.paa",
-			"MerkGod\data\glasses_merkgod_co.paa"
 		};
 	};
 };
