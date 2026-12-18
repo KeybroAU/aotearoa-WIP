@@ -13,7 +13,7 @@ media/
 │   ├── fonterra/          (+ layers/, refs/, uv/)
 │   ├── hardcoredayz/
 │   ├── hunting-camo/
-│   ├── jesus-outfit/      (+ layers/, refs/)
+│   ├── jesus-outfit/      (+ layers/, layers-flat/, refs/)
 │   ├── keybrogaming/
 │   ├── kiwide/            (+ finished/, uv/)
 │   ├── logos-transparent/
