@@ -1,0 +1,7 @@
+*.cpp
+*.c
+$PBOPREFIX$
+*.paa
+*.ogg
+*.rvmat
+Scripts\*\*
