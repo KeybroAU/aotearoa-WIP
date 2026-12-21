@@ -18,19 +18,21 @@ Config references `MerkGod\data\<exact-basename>.paa` matching Harri’s MerkGod
 | Config `.p3d` | Class / role | Notes |
 |---|---|---|
 | `Skirt_Kilt.p3d` | `Skirt_Kilt` **ground / inventory** (`model=`) | Like vanilla `Skirt_g.p3d`. Keep Skirt_ColorBase hiddenSelections. |
-| `Skirt_Kilt_m.p3d` | `Skirt_Kilt` **worn male** (`ClothingTypes.male`) | Like vanilla `Skirt_m.p3d`. Must be character-weighted clothing mesh, not the ground prop. |
-| `Skirt_Kilt_f.p3d` | `Skirt_Kilt` **worn female** (`ClothingTypes.female`) | Like vanilla `Skirt_f.p3d`. Same as male but female body weights/fit. |
+| `Skirt_Kilt_M.p3d` | `Skirt_Kilt` **worn male** (`ClothingTypes.male`) | Harri Desktop exact basename (uppercase `M`). Character-weighted clothing mesh, not the ground prop. |
+| `Skirt_Kilt_F.p3d` | `Skirt_Kilt` **worn female** (`ClothingTypes.female`) | Harri Desktop exact basename (uppercase `F`). Female body weights/fit. |
 
-### Harri export checklist (Desktop → `MerkGod\data\`)
+### Desktop drop (exact basenames — case-sensitive on Linux)
 
-Repo currently ships config paths for all three. Only the ground mesh (`Skirt_Kilt.p3d`) was previously named in Desktop/docs — **export and drop the two worn meshes** or inventory will show the long kilt while the character still fails / falls back badly when worn:
+Harri’s MerkGod Desktop files (pack these into `MerkGod\data\`):
 
-1. From the finished kilt Object Builder source, save/export **male worn** as `Skirt_Kilt_m.p3d` (vanilla skirt male skeleton / LODs).
-2. Export **female worn** as `Skirt_Kilt_f.p3d`.
-3. Keep ground as `Skirt_Kilt.p3d` (inventory / world proxy).
-4. Do **not** leave `ClothingTypes` on vanilla `\dz\characters\pants\Skirt_m.p3d` / `Skirt_f.p3d` — that is the short-skirt bug this config fixes.
+| File | Role |
+|---|---|
+| `Skirt_Kilt.p3d` | Ground / inventory (`model=`) |
+| `Skirt_Kilt_M.p3d` | Worn male (`ClothingTypes.male`) |
+| `Skirt_Kilt_F.p3d` | Worn female (`ClothingTypes.female`) |
+| `Kilt_Texture.paa` | Diffuse for all three selections |
 
-If you only have one worn mesh for now, duplicate it to both `_m` and `_f` basenames for packing, then refine female fit later. Naming matches `MerkGod\data\` + `Skirt_Kilt*` Desktop family (not `kilt_g` / `kilt_m` aliases).
+Config paths must match these basenames exactly — DayZ on Linux servers is case-sensitive (`_m` ≠ `_M`). Do **not** leave `ClothingTypes` on vanilla `\dz\characters\pants\Skirt_m.p3d` / `Skirt_f.p3d`.
 
 Drop Harri’s Desktop GIMP PAAs / finished `.p3d` into this folder (exact basenames) before packing.
 

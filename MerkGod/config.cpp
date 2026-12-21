@@ -4,7 +4,7 @@
 // MerkGod\data\<exact-basename>.paa. Convert / drop .paa beside this config before packing.
 // Skirt_Kilt: ground model MerkGod\data\Skirt_Kilt.p3d + Kilt_Texture.paa.
 // ClothingTypes must override vanilla Skirt_m / Skirt_f or the character wears the short skirt.
-// Worn meshes: MerkGod\data\Skirt_Kilt_m.p3d / Skirt_Kilt_f.p3d (Harri Desktop exports — see data/README).
+// Worn meshes: MerkGod\data\Skirt_Kilt_M.p3d / Skirt_Kilt_F.p3d (Harri Desktop exact basenames — case matters on Linux).
 // Sombrero = CowboyHat_ColorBase (vanilla cowboy-hat UV), same pattern as other Keybros hat reskins.
 // itemSize on tshirt_* and Skirt_Kilt is +1 inventory footprint vs vanilla parent defaults.
 
@@ -143,8 +143,8 @@ class CfgVehicles
 		};
 		class ClothingTypes
 		{
-			male = "MerkGod\data\Skirt_Kilt_m.p3d";
-			female = "MerkGod\data\Skirt_Kilt_f.p3d";
+			male = "MerkGod\data\Skirt_Kilt_M.p3d";
+			female = "MerkGod\data\Skirt_Kilt_F.p3d";
 		};
 	};
 

@@ -14,10 +14,10 @@ Texture basenames match Harri’s MerkGod `Desktop\data` GIMP PAA drop. Drop / c
 | `Tshirt_TunicBloodheart` | `Tshirt_ColorBase` | `tshirt_TunicBloodheart.paa` | Blood + Sacred Heart; `itemSize {4,2}` |
 | `Tshirt_black_ZEN` | `Tshirt_ColorBase` | `tshirt_black_ZEN.paa` | Zen black; `itemSize {4,2}` |
 | `Tshirt_ZenBlack` | `Tshirt_ColorBase` | `tshirt_ZenBlack.paa` | Zenarchist black; `itemSize {4,2}` |
-| `Skirt_Kilt` | `Skirt_ColorBase` | `Kilt_Texture.paa` | Ground `Skirt_Kilt.p3d`; worn `Skirt_Kilt_m.p3d` / `Skirt_Kilt_f.p3d` via `ClothingTypes`; `itemSize {4,2}` |
+| `Skirt_Kilt` | `Skirt_ColorBase` | `Kilt_Texture.paa` | Ground `Skirt_Kilt.p3d`; worn `Skirt_Kilt_M.p3d` / `Skirt_Kilt_F.p3d` via `ClothingTypes`; `itemSize {4,2}` |
 | `MerkGod_Sombrero` | `CowboyHat_ColorBase` | `sombrero_merkgod_co.paa` | Vanilla cowboy-hat UV / class |
 
-Kilt ground model: `MerkGod\data\Skirt_Kilt.p3d`. On-body meshes must be set in `ClothingTypes` (male/female) — inheriting vanilla `Skirt_m` / `Skirt_f` shows the short skirt while inventory still shows the long kilt. See `MerkGod/data/README.md` for the `_m` / `_f` export checklist. Other classes still use vanilla parent models until custom p3ds exist. See `docs/jesus-outfit-p3d-rundown.md`.
+Kilt ground model: `MerkGod\data\Skirt_Kilt.p3d`. On-body meshes must be set in `ClothingTypes` (male/female) — inheriting vanilla `Skirt_m` / `Skirt_f` shows the short skirt while inventory still shows the long kilt. Worn basenames match Harri’s Desktop drop exactly: `Skirt_Kilt_M.p3d` / `Skirt_Kilt_F.p3d` (case-sensitive on Linux servers). See `MerkGod/data/README.md`. Other classes still use vanilla parent models until custom p3ds exist. See `docs/jesus-outfit-p3d-rundown.md`.
 
 **Load-order note:** `Tshirt_black_ZEN` / `Tshirt_ZenBlack` are also defined in KeybrosKiwiClothing (pointing at that pack’s `data\`). If both mods load, last wins — keep only one owner of those classnames, or unload the duplicate pack.
 
