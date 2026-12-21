@@ -2,7 +2,9 @@
 // Layout matches KeybrosKiwiClothing: $PBOPREFIX$, config.cpp, mod.cpp, textures in data\.
 // Texture basenames match Harri's MerkGod Desktop\data GIMP PAA drop. Config paths are
 // MerkGod\data\<exact-basename>.paa. Convert / drop .paa beside this config before packing.
-// Skirt_Kilt uses custom MerkGod\data\Skirt_Kilt.p3d + MerkGod\data\Kilt_Texture.paa.
+// Skirt_Kilt: ground model MerkGod\data\Skirt_Kilt.p3d + Kilt_Texture.paa.
+// ClothingTypes must override vanilla Skirt_m / Skirt_f or the character wears the short skirt.
+// Worn meshes: MerkGod\data\Skirt_Kilt_m.p3d / Skirt_Kilt_f.p3d (Harri Desktop exports — see data/README).
 // Sombrero = CowboyHat_ColorBase (vanilla cowboy-hat UV), same pattern as other Keybros hat reskins.
 // itemSize on tshirt_* and Skirt_Kilt is +1 inventory footprint vs vanilla parent defaults.
 
@@ -45,7 +47,7 @@ class CfgMods
 		credits = "KeybroAU / Harri";
 		author = "KeybroAU";
 		authorID = "0";
-		version = "0.3";
+		version = "0.4";
 		extra = 0;
 		type = "mod";
 	};
@@ -122,6 +124,8 @@ class CfgVehicles
 
 	// --- Kilt as Skirt_ColorBase (custom p3d + Kilt_Texture.paa) ---
 	// hiddenSelections inherited from Skirt_ColorBase (camoGround / camoMale / camoFemale)
+	// model = inventory/ground (vanilla Skirt_g role). ClothingTypes = on-body worn meshes.
+	// Without ClothingTypes override, inherit points at vanilla \dz\characters\pants\Skirt_m/f.p3d.
 
 	class Skirt_Kilt: Skirt_ColorBase
 	{
@@ -136,6 +140,11 @@ class CfgVehicles
 			"MerkGod\data\Kilt_Texture.paa",
 			"MerkGod\data\Kilt_Texture.paa",
 			"MerkGod\data\Kilt_Texture.paa"
+		};
+		class ClothingTypes
+		{
+			male = "MerkGod\data\Skirt_Kilt_m.p3d";
+			female = "MerkGod\data\Skirt_Kilt_f.p3d";
 		};
 	};
 
