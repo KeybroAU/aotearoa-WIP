@@ -1,4 +1,6 @@
 *.cpp
 $PBOPREFIX$
 *.paa
+*.p3d
 data\*.paa
+data\*.p3d
