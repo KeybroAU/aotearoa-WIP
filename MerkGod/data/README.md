@@ -34,7 +34,7 @@ Harri’s MerkGod Desktop files (pack these into `MerkGod\data\`):
 
 Config paths must match these basenames exactly — DayZ on Linux servers is case-sensitive (`_m` ≠ `_M`). Do **not** leave `ClothingTypes` on vanilla `\dz\characters\pants\Skirt_m.p3d` / `Skirt_f.p3d`.
 
-Drop Harri’s Desktop GIMP PAAs / finished `.p3d` into this folder (exact basenames) before packing.
+Kilt pack binaries are in this folder (from Harri’s upload: `Kilt_G.p3d` → `Skirt_Kilt.p3d`; worn `Skirt_Kilt_M/F.p3d`; `Kilt_Texture.paa`). Other Desktop GIMP PAAs still drop here before packing.
 
 ## Source / UV (not packed)
 
