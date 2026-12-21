@@ -15,11 +15,26 @@ Config references `MerkGod\data\<exact-basename>.paa` matching Harri’s MerkGod
 
 ## Required models (pack these)
 
-| Config `.p3d` | Class | Notes |
+| Config `.p3d` | Class / role | Notes |
 |---|---|---|
-| `Skirt_Kilt.p3d` | `Skirt_Kilt` | Finished kilt mesh; keep Skirt_ColorBase hiddenSelections |
+| `Skirt_Kilt.p3d` | `Skirt_Kilt` **ground / inventory** (`model=`) | Like vanilla `Skirt_g.p3d`. Keep Skirt_ColorBase hiddenSelections. |
+| `Skirt_Kilt_M.p3d` | `Skirt_Kilt` **worn male** (`ClothingTypes.male`) | Harri Desktop exact basename (uppercase `M`). Character-weighted clothing mesh, not the ground prop. |
+| `Skirt_Kilt_F.p3d` | `Skirt_Kilt` **worn female** (`ClothingTypes.female`) | Harri Desktop exact basename (uppercase `F`). Female body weights/fit. |
 
-Drop Harri’s Desktop GIMP PAAs / finished `.p3d` into this folder (exact basenames) before packing.
+### Desktop drop (exact basenames — case-sensitive on Linux)
+
+Harri’s MerkGod Desktop files (pack these into `MerkGod\data\`):
+
+| File | Role |
+|---|---|
+| `Skirt_Kilt.p3d` | Ground / inventory (`model=`) |
+| `Skirt_Kilt_M.p3d` | Worn male (`ClothingTypes.male`) |
+| `Skirt_Kilt_F.p3d` | Worn female (`ClothingTypes.female`) |
+| `Kilt_Texture.paa` | Diffuse for all three selections |
+
+Config paths must match these basenames exactly — DayZ on Linux servers is case-sensitive (`_m` ≠ `_M`). Do **not** leave `ClothingTypes` on vanilla `\dz\characters\pants\Skirt_m.p3d` / `Skirt_f.p3d`.
+
+Kilt pack binaries are in this folder (from Harri’s upload: `Kilt_G.p3d` → `Skirt_Kilt.p3d`; worn `Skirt_Kilt_M/F.p3d`; `Kilt_Texture.paa`). Other Desktop GIMP PAAs still drop here before packing.
 
 ## Source / UV (not packed)
 
