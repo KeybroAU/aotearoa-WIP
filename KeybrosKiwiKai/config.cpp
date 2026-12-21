@@ -5,6 +5,7 @@
 // Ship only skinned items whose .paa is present under data/.
 // Lolly packs + salted_* snack packs use Crackers (salted-cracker UV), not CandyBox.
 // KEY-100: only classes with PAAs present under data/ (Harri uploads + merged PRs). No invented textures.
+// KEY-113: Shapes BBQ restored as Keybro_Crackers_Shapes → salted_BBQShapes.paa (Desktop stem).
 
 class CfgPatches
 {
@@ -46,6 +47,7 @@ class CfgPatches
 			"Keybro_Crackers_BurgerRings",
 			"Keybro_Crackers_GrainWaves",
 			"Keybro_Crackers_Rashuns",
+			"Keybro_Crackers_Shapes",
 			"Keybro_Crackers_ChickenCrimpy",
 			"Keybro_Crackers_CheeseBacon",
 			"Keybro_Crackers_Pizza",
@@ -445,6 +447,15 @@ class CfgVehicles
 		descriptionShort = "Rashuns - cheese and bacon corn snacks. Finger-dust gold; dignity optional.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Rashuns.paa"};
+	};
+	class Keybro_Crackers_Shapes: Crackers
+	{
+		scope = 2;
+		displayName = "Shapes BBQ";
+		descriptionShort = "Arnott's Shapes BBQ - thicker-than-chips savoury crackers. BBQ flavour, zero grill required.";
+		hiddenSelections[] = {"camoGround"};
+		// Desktop dump stem salted_BBQShapes (was crackers_shapes_co under KEY-60 / KEY-100 trim).
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_BBQShapes.paa"};
 	};
 	class Keybro_Crackers_ChickenCrimpy: Crackers
 	{
