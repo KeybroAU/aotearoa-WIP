@@ -2,6 +2,7 @@
 // Layout matches KeybrosKiwiClothing: $PBOPREFIX$, config.cpp, mod.cpp, textures in data\.
 // Texture basenames match Harri's MerkGod Desktop\data GIMP PAA drop. Config paths are
 // MerkGod\data\<exact-basename>.paa. Convert / drop .paa beside this config before packing.
+// Skirt_Kilt uses custom MerkGod\data\Skirt_Kilt.p3d + MerkGod\data\Kilt_Texture.paa.
 // Sombrero = CowboyHat_ColorBase (vanilla cowboy-hat UV), same pattern as other Keybros hat reskins.
 // itemSize on tshirt_* and Skirt_Kilt is +1 inventory footprint vs vanilla parent defaults.
 
@@ -44,7 +45,7 @@ class CfgMods
 		credits = "KeybroAU / Harri";
 		author = "KeybroAU";
 		authorID = "0";
-		version = "0.2";
+		version = "0.3";
 		extra = 0;
 		type = "mod";
 	};
@@ -119,20 +120,22 @@ class CfgVehicles
 		};
 	};
 
-	// --- Kilt as Skirt_ColorBase (basename Skirt_Kilt.paa) ---
+	// --- Kilt as Skirt_ColorBase (custom p3d + Kilt_Texture.paa) ---
+	// hiddenSelections inherited from Skirt_ColorBase (camoGround / camoMale / camoFemale)
 
 	class Skirt_Kilt: Skirt_ColorBase
 	{
 		scope = 2;
 		displayName = "MerkGod Plaid Kilt";
-		descriptionShort = "It's a skirt. It's a kilt. Pleats pending custom p3d — don't ask, just wear it.";
+		descriptionShort = "It's a skirt. It's a kilt. Pleats and all — don't ask, just wear it.";
+		model = "MerkGod\data\Skirt_Kilt.p3d";
 		// Vanilla Skirt_ColorBase itemSize {3,2} → +1 footprint (same step-up as tees)
 		itemSize[] = {4, 2};
 		hiddenSelectionsTextures[] =
 		{
-			"MerkGod\data\Skirt_Kilt.paa",
-			"MerkGod\data\Skirt_Kilt.paa",
-			"MerkGod\data\Skirt_Kilt.paa"
+			"MerkGod\data\Kilt_Texture.paa",
+			"MerkGod\data\Kilt_Texture.paa",
+			"MerkGod\data\Kilt_Texture.paa"
 		};
 	};
 

@@ -10,10 +10,16 @@ Config references `MerkGod\data\<exact-basename>.paa` matching Harri’s MerkGod
 | `tshirt_TunicBloodheart.paa` | `Tshirt_TunicBloodheart` | Blood + Sacred Heart |
 | `tshirt_black_ZEN.paa` | `Tshirt_black_ZEN` | Zen black tee |
 | `tshirt_ZenBlack.paa` | `Tshirt_ZenBlack` | Zenarchist black tee |
-| `Skirt_Kilt.paa` | `Skirt_Kilt` | Plaid kilt on skirt UV |
+| `Kilt_Texture.paa` | `Skirt_Kilt` | Plaid kilt diffuse for custom `Skirt_Kilt.p3d` |
 | `sombrero_merkgod_co.paa` | `MerkGod_Sombrero` | Cowboy-hat UV; PNG source also here |
 
-Drop Harri’s Desktop GIMP PAAs into this folder (exact basenames) before packing.
+## Required models (pack these)
+
+| Config `.p3d` | Class | Notes |
+|---|---|---|
+| `Skirt_Kilt.p3d` | `Skirt_Kilt` | Finished kilt mesh; keep Skirt_ColorBase hiddenSelections |
+
+Drop Harri’s Desktop GIMP PAAs / finished `.p3d` into this folder (exact basenames) before packing.
 
 ## Source / UV (not packed)
 
@@ -25,4 +31,4 @@ Drop Harri’s Desktop GIMP PAAs into this folder (exact basenames) before packi
 
 ## Pack
 
-Do **not** pack `png/`, `uv/`, or this README. `include.txt` whitelists `*.paa` and `*.cpp` only.
+Do **not** pack `png/`, `uv/`, or this README. `include.txt` whitelists `*.paa`, `*.p3d`, and `*.cpp`.

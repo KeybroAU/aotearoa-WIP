@@ -97,7 +97,7 @@
         <value name="Tier3" />
     </type>
 
-    <!-- Skirt — Skirt_ColorBase / plaid kilt -->
+    <!-- Skirt — Skirt_ColorBase / custom Skirt_Kilt.p3d + Kilt_Texture.paa -->
     <type name="Skirt_Kilt">
         <nominal>5</nominal>
         <lifetime>14400</lifetime>
