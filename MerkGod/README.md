@@ -17,7 +17,7 @@ Texture basenames match Harri’s MerkGod `Desktop\data` GIMP PAA drop. Drop / c
 | `Skirt_Kilt` | `Skirt_ColorBase` | `Kilt_Texture.paa` | Ground `Skirt_Kilt.p3d`; worn `Skirt_Kilt_M.p3d` / `Skirt_Kilt_F.p3d` via `ClothingTypes`; `itemSize {4,2}` |
 | `MerkGod_Sombrero` | `CowboyHat_ColorBase` | `sombrero_merkgod_co.paa` | Vanilla cowboy-hat UV / class |
 
-Kilt ground model: `MerkGod\data\Skirt_Kilt.p3d`. On-body meshes must be set in `ClothingTypes` (male/female) — inheriting vanilla `Skirt_m` / `Skirt_f` shows the short skirt while inventory still shows the long kilt. Worn basenames match Harri’s Desktop drop exactly: `Skirt_Kilt_M.p3d` / `Skirt_Kilt_F.p3d` (case-sensitive on Linux servers). See `MerkGod/data/README.md`. Other classes still use vanilla parent models until custom p3ds exist. See `docs/jesus-outfit-p3d-rundown.md`.
+Kilt ground model: `MerkGod\data\Skirt_Kilt.p3d`. On-body meshes must be set in `ClothingTypes` (male/female) — inheriting vanilla `Skirt_m` / `Skirt_f` shows the short skirt while inventory still shows the long kilt. Worn basenames match Harri’s Desktop drop exactly: `Skirt_Kilt_M.p3d` / `Skirt_Kilt_F.p3d` (case-sensitive on Linux servers). Worn meshes bind through `MerkGod\data\model.cfg`: `CfgModels` classes `Skirt_Kilt_M` / `Skirt_Kilt_F` use `skeletonName = DayzTemporarySkeleton`; inventory class `Skirt_Kilt` stays unskinned. See `MerkGod/data/README.md`. Other classes still use vanilla parent models until custom p3ds exist. See `docs/jesus-outfit-p3d-rundown.md`.
 
 **Load-order note:** `Tshirt_black_ZEN` / `Tshirt_ZenBlack` are also defined in KeybrosKiwiClothing (pointing at that pack’s `data\`). If both mods load, last wins — keep only one owner of those classnames, or unload the duplicate pack.
 
@@ -51,4 +51,4 @@ Rates follow Keybros clothing-pack CE (low branded nominals, `clothes` category,
 
 Copy `mod.cpp` to `@MerkGod\mod.cpp` (beside `addons`, not inside the PBO).
 
-`include.txt` must keep `*.cpp` and `$PBOPREFIX$` or the PBO packs textures only.
+`include.txt` must keep `*.cpp`, `$PBOPREFIX$`, `*.p3d`, and `*.cfg` / `data\*.cfg` or the PBO ships without config, meshes, or `data\model.cfg`.

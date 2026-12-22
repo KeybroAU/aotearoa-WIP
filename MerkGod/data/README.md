@@ -17,9 +17,10 @@ Config references `MerkGod\data\<exact-basename>.paa` matching Harri’s MerkGod
 
 | Config `.p3d` | Class / role | Notes |
 |---|---|---|
-| `Skirt_Kilt.p3d` | `Skirt_Kilt` **ground / inventory** (`model=`) | Like vanilla `Skirt_g.p3d`. Keep Skirt_ColorBase hiddenSelections. |
-| `Skirt_Kilt_M.p3d` | `Skirt_Kilt` **worn male** (`ClothingTypes.male`) | Harri Desktop exact basename (uppercase `M`). Character-weighted clothing mesh, not the ground prop. |
-| `Skirt_Kilt_F.p3d` | `Skirt_Kilt` **worn female** (`ClothingTypes.female`) | Harri Desktop exact basename (uppercase `F`). Female body weights/fit. |
+| `Skirt_Kilt.p3d` | `Skirt_Kilt` **ground / inventory** (`model=`) | Like vanilla `Skirt_g.p3d`. Keep Skirt_ColorBase hiddenSelections. `model.cfg` class `Skirt_Kilt` (no skeleton). |
+| `Skirt_Kilt_M.p3d` | `Skirt_Kilt` **worn male** (`ClothingTypes.male`) | Harri Desktop exact basename (uppercase `M`). Character-weighted clothing mesh, not the ground prop. `model.cfg` class `Skirt_Kilt_M` (`DayzTemporarySkeleton`, sections `camoMale` / `zbytek`). |
+| `Skirt_Kilt_F.p3d` | `Skirt_Kilt` **worn female** (`ClothingTypes.female`) | Harri Desktop exact basename (uppercase `F`). Female body weights/fit. `model.cfg` class `Skirt_Kilt_F` (`DayzTemporarySkeleton`, sections `camoFemale` / `zbytek`). |
+| `model.cfg` | Worn skeleton + sections | Same folder as the p3ds so binarize finds it. Class names match p3d basenames. |
 
 ### Desktop drop (exact basenames — case-sensitive on Linux)
 
@@ -46,4 +47,4 @@ Kilt pack binaries are in this folder (from Harri’s upload: `Kilt_G.p3d` → `
 
 ## Pack
 
-Do **not** pack `png/`, `uv/`, or this README. `include.txt` whitelists `*.paa`, `*.p3d`, and `*.cpp`.
+Do **not** pack `png/`, `uv/`, or this README. `include.txt` whitelists `*.paa`, `*.p3d`, `*.cpp`, and `*.cfg` / `data\*.cfg` so `data\model.cfg` ships with the meshes.
