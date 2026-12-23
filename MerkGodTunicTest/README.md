@@ -21,7 +21,7 @@ Kameez needs the Takistan / Nasdara tops addon (`DZ_Characters_Nasdara_Tops`).
 
 ## Mesh
 
-Worn male and female hems were stretched from the vanilla coat hem to Y=0.08, near the ankle. Sleeves were widened. Bone selections were kept. Kameez and lab hems gained leftleg and rightleg weights below the knee so the long skirt can follow the legs.
+Worn male and female hems were stretched from the vanilla coat hem to Y=0.08, near the ankle. The front hem of each worn robe is then raised to about Y=0.42 so the character's pants show. The back and side hems stay near the ankle, so the robe still drops behind and on the sides. Sleeves were widened. Bone selections were kept. Kameez and lab hems gained leftleg and rightleg weights below the knee so the long skirt can follow the legs. Ground models are unchanged.
 
 The red stole is painted on the coat texture. The front torso already carries the hanging panels, and male and female share that UV, so no extra stole mesh was added.
 
@@ -33,7 +33,7 @@ Ground models stay the folded vanilla copies, reskinned. Debinarizing ODOL to ML
 
 Pack the `.paa` files. Do not pack the PNG sources.
 
-Load `@MerkGodTunicTest`. Spawn the six classes above. Wear-test male and female: ankle hem, sleeve width, clipping, Sacred Heart placement, the red stole on the front, and the blood stains on the blood classes.
+Load `@MerkGodTunicTest`. Spawn the six classes above. Wear-test male and female: raised front hem with pants visible, ankle hem at the back and sides, sleeve width, clipping, Sacred Heart placement, the red stole on the front, and the blood stains on the blood classes.
 
 ## Central Economy
 
