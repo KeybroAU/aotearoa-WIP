@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <!--
-    Central Economy loot for MerkGodTunic.
+    Central Economy loot for MerkGodTunicTest.
     Not packed into the PBO. Copy ce/ into the mission and register it in cfgeconomycore.xml.
 -->
 <types>

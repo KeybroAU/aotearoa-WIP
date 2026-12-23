@@ -1,11 +1,11 @@
-// MerkGodTunic — three Jesus robe versions from edited vanilla coat MLODs.
+// MerkGodTunicTest — three Jesus robe versions from edited vanilla coat MLODs.
 // Separate addon, same split as MerkGodSombrero. Vanilla P:\ files are unchanged.
 // PR 73 t-shirt tunic is a different branch and is not part of this pack.
 // Clean robes stay. Blood-stained robes are separate p3ds and spawn classes.
 
 class CfgPatches
 {
-	class MerkGodTunic
+	class MerkGodTunicTest
 	{
 		units[] =
 		{
@@ -30,9 +30,9 @@ class CfgPatches
 
 class CfgMods
 {
-	class MerkGodTunic
+	class MerkGodTunicTest
 	{
-		dir = "MerkGodTunic";
+		dir = "MerkGodTunicTest";
 		picture = "";
 		action = "https://keybrogaming.com";
 		hideName = 0;
@@ -58,19 +58,19 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Jesus Robe (Winter Coat)";
 		descriptionShort = "Cream ankle robe cut from the military winter coat. Red stole over the cream robe, Sacred Heart on the chest.";
-		model = "MerkGodTunic\data\robe_winter_g.p3d";
+		model = "MerkGodTunicTest\data\robe_winter_g.p3d";
 		weight = 800;
 		heatIsolation = 0.7;
 		hiddenSelectionsTextures[] =
 		{
-			"MerkGodTunic\data\robe_winter_co.paa",
-			"MerkGodTunic\data\robe_winter_co.paa",
-			"MerkGodTunic\data\robe_winter_co.paa"
+			"MerkGodTunicTest\data\robe_winter_co.paa",
+			"MerkGodTunicTest\data\robe_winter_co.paa",
+			"MerkGodTunicTest\data\robe_winter_co.paa"
 		};
 		class ClothingTypes
 		{
-			male = "MerkGodTunic\data\robe_winter_m.p3d";
-			female = "MerkGodTunic\data\robe_winter_f.p3d";
+			male = "MerkGodTunicTest\data\robe_winter_m.p3d";
+			female = "MerkGodTunicTest\data\robe_winter_f.p3d";
 		};
 	};
 
@@ -79,17 +79,17 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Jesus Robe (Kameez)";
 		descriptionShort = "Cream ankle robe cut from the kameez. Red stole over the cream robe, Sacred Heart on the chest.";
-		model = "MerkGodTunic\data\robe_kameez_g.p3d";
+		model = "MerkGodTunicTest\data\robe_kameez_g.p3d";
 		hiddenSelectionsTextures[] =
 		{
-			"MerkGodTunic\data\robe_kameez_co.paa",
-			"MerkGodTunic\data\robe_kameez_co.paa",
-			"MerkGodTunic\data\robe_kameez_co.paa"
+			"MerkGodTunicTest\data\robe_kameez_co.paa",
+			"MerkGodTunicTest\data\robe_kameez_co.paa",
+			"MerkGodTunicTest\data\robe_kameez_co.paa"
 		};
 		class ClothingTypes
 		{
-			male = "MerkGodTunic\data\robe_kameez_m.p3d";
-			female = "MerkGodTunic\data\robe_kameez_f.p3d";
+			male = "MerkGodTunicTest\data\robe_kameez_m.p3d";
+			female = "MerkGodTunicTest\data\robe_kameez_f.p3d";
 		};
 	};
 
@@ -98,17 +98,17 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Jesus Robe (Lab Coat)";
 		descriptionShort = "Cream ankle robe cut from the lab coat. Red stole over the cream robe, Sacred Heart on the chest.";
-		model = "MerkGodTunic\data\robe_lab_g.p3d";
+		model = "MerkGodTunicTest\data\robe_lab_g.p3d";
 		hiddenSelectionsTextures[] =
 		{
-			"MerkGodTunic\data\robe_lab_co.paa",
-			"MerkGodTunic\data\robe_lab_co.paa",
-			"MerkGodTunic\data\robe_lab_co.paa"
+			"MerkGodTunicTest\data\robe_lab_co.paa",
+			"MerkGodTunicTest\data\robe_lab_co.paa",
+			"MerkGodTunicTest\data\robe_lab_co.paa"
 		};
 		class ClothingTypes
 		{
-			male = "MerkGodTunic\data\robe_lab_m.p3d";
-			female = "MerkGodTunic\data\robe_lab_f.p3d";
+			male = "MerkGodTunicTest\data\robe_lab_m.p3d";
+			female = "MerkGodTunicTest\data\robe_lab_f.p3d";
 		};
 	};
 
@@ -117,19 +117,19 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Jesus Robe (Winter Coat, Blood)";
 		descriptionShort = "Blood-stained cream ankle robe cut from the military winter coat. Red stole, Sacred Heart, and the Jesus tunic blood stains.";
-		model = "MerkGodTunic\data\robe_winter_blood_g.p3d";
+		model = "MerkGodTunicTest\data\robe_winter_blood_g.p3d";
 		weight = 800;
 		heatIsolation = 0.7;
 		hiddenSelectionsTextures[] =
 		{
-			"MerkGodTunic\data\robe_winter_blood_co.paa",
-			"MerkGodTunic\data\robe_winter_blood_co.paa",
-			"MerkGodTunic\data\robe_winter_blood_co.paa"
+			"MerkGodTunicTest\data\robe_winter_blood_co.paa",
+			"MerkGodTunicTest\data\robe_winter_blood_co.paa",
+			"MerkGodTunicTest\data\robe_winter_blood_co.paa"
 		};
 		class ClothingTypes
 		{
-			male = "MerkGodTunic\data\robe_winter_blood_m.p3d";
-			female = "MerkGodTunic\data\robe_winter_blood_f.p3d";
+			male = "MerkGodTunicTest\data\robe_winter_blood_m.p3d";
+			female = "MerkGodTunicTest\data\robe_winter_blood_f.p3d";
 		};
 	};
 
@@ -138,17 +138,17 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Jesus Robe (Kameez, Blood)";
 		descriptionShort = "Blood-stained cream ankle robe cut from the kameez. Red stole, Sacred Heart, and the Jesus tunic blood stains.";
-		model = "MerkGodTunic\data\robe_kameez_blood_g.p3d";
+		model = "MerkGodTunicTest\data\robe_kameez_blood_g.p3d";
 		hiddenSelectionsTextures[] =
 		{
-			"MerkGodTunic\data\robe_kameez_blood_co.paa",
-			"MerkGodTunic\data\robe_kameez_blood_co.paa",
-			"MerkGodTunic\data\robe_kameez_blood_co.paa"
+			"MerkGodTunicTest\data\robe_kameez_blood_co.paa",
+			"MerkGodTunicTest\data\robe_kameez_blood_co.paa",
+			"MerkGodTunicTest\data\robe_kameez_blood_co.paa"
 		};
 		class ClothingTypes
 		{
-			male = "MerkGodTunic\data\robe_kameez_blood_m.p3d";
-			female = "MerkGodTunic\data\robe_kameez_blood_f.p3d";
+			male = "MerkGodTunicTest\data\robe_kameez_blood_m.p3d";
+			female = "MerkGodTunicTest\data\robe_kameez_blood_f.p3d";
 		};
 	};
 
@@ -157,17 +157,17 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Jesus Robe (Lab Coat, Blood)";
 		descriptionShort = "Blood-stained cream ankle robe cut from the lab coat. Red stole, Sacred Heart, and the Jesus tunic blood stains.";
-		model = "MerkGodTunic\data\robe_lab_blood_g.p3d";
+		model = "MerkGodTunicTest\data\robe_lab_blood_g.p3d";
 		hiddenSelectionsTextures[] =
 		{
-			"MerkGodTunic\data\robe_lab_blood_co.paa",
-			"MerkGodTunic\data\robe_lab_blood_co.paa",
-			"MerkGodTunic\data\robe_lab_blood_co.paa"
+			"MerkGodTunicTest\data\robe_lab_blood_co.paa",
+			"MerkGodTunicTest\data\robe_lab_blood_co.paa",
+			"MerkGodTunicTest\data\robe_lab_blood_co.paa"
 		};
 		class ClothingTypes
 		{
-			male = "MerkGodTunic\data\robe_lab_blood_m.p3d";
-			female = "MerkGodTunic\data\robe_lab_blood_f.p3d";
+			male = "MerkGodTunicTest\data\robe_lab_blood_m.p3d";
+			female = "MerkGodTunicTest\data\robe_lab_blood_f.p3d";
 		};
 	};
 };
