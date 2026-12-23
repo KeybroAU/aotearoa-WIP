@@ -1,6 +1,6 @@
 # MerkGodTunic
 
-Three cream Jesus robes with the existing Sacred Heart on the chest. Each one starts from a vanilla coat MLOD copied off P:\ and edited. Vanilla files were not overwritten.
+Three cream Jesus robes with a red stole hanging down the front on both sides, and the Sacred Heart on the chest between the stole panels. Each one starts from a vanilla coat MLOD copied off P:\ and edited. Vanilla files were not overwritten.
 
 This pack is separate from MerkGod. It is not the t-shirt reskin on PR 73.
 
@@ -18,13 +18,15 @@ Kameez needs the Takistan / Nasdara tops addon (`DZ_Characters_Nasdara_Tops`).
 
 Worn male and female hems were stretched from the vanilla coat hem to Y=0.08, near the ankle. Sleeves were widened. Bone selections were kept. Kameez and lab hems gained leftleg and rightleg weights below the knee so the long skirt can follow the legs.
 
+The red stole is painted on the coat texture. The front torso already carries the hanging panels, and male and female share that UV, so no extra stole mesh was added.
+
 Ground models stay the folded vanilla copies, reskinned. Debinarizing ODOL to MLOD leaves an empty Geometry LOD on the worn coats, same as the source export.
 
 ## Pack
 
 Pack the `.paa` files. Do not pack the PNG sources.
 
-Load `@MerkGodTunic`. Spawn the three classes above. Wear-test male and female: ankle hem, sleeve width, clipping, and Sacred Heart placement.
+Load `@MerkGodTunic`. Spawn the three classes above. Wear-test male and female: ankle hem, sleeve width, clipping, Sacred Heart placement, and the red stole on the front.
 
 ## Central Economy
 

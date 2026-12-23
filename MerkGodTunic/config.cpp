@@ -53,7 +53,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Jesus Robe (Winter Coat)";
-		descriptionShort = "Cream ankle robe cut from the military winter coat. Sacred Heart on the chest.";
+		descriptionShort = "Cream ankle robe cut from the military winter coat. Red stole over the cream robe, Sacred Heart on the chest.";
 		model = "MerkGodTunic\data\robe_winter_g.p3d";
 		weight = 800;
 		heatIsolation = 0.7;
@@ -74,7 +74,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Jesus Robe (Kameez)";
-		descriptionShort = "Cream ankle robe cut from the kameez. Sacred Heart on the chest.";
+		descriptionShort = "Cream ankle robe cut from the kameez. Red stole over the cream robe, Sacred Heart on the chest.";
 		model = "MerkGodTunic\data\robe_kameez_g.p3d";
 		hiddenSelectionsTextures[] =
 		{
@@ -93,7 +93,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Jesus Robe (Lab Coat)";
-		descriptionShort = "Cream ankle robe cut from the lab coat. Sacred Heart on the chest.";
+		descriptionShort = "Cream ankle robe cut from the lab coat. Red stole over the cream robe, Sacred Heart on the chest.";
 		model = "MerkGodTunic\data\robe_lab_g.p3d";
 		hiddenSelectionsTextures[] =
 		{
