@@ -14,7 +14,8 @@ class CfgPatches
 			"MerkGod_JesusRobeLab",
 			"MerkGod_JesusRobeWinterBlood",
 			"MerkGod_JesusRobeKameezBlood",
-			"MerkGod_JesusRobeLabBlood"
+			"MerkGod_JesusRobeLabBlood",
+			"MerkGod_JesusOnePieceRobe"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -168,6 +169,27 @@ class CfgVehicles
 		{
 			male = "MerkGodTunicTest\data\robe_lab_blood_m.p3d";
 			female = "MerkGodTunicTest\data\robe_lab_blood_f.p3d";
+		};
+	};
+
+	class MerkGod_JesusOnePieceRobe: WinterMilitaryCoat_ColorBase
+	{
+		scope = 2;
+		displayName = "Jesus One-Piece Robe";
+		descriptionShort = "Cream robe shirt with the Sacred Heart, and a red cape over the shoulders. Long at the back and sides, open at the front so a kilt can show.";
+		model = "MerkGodTunicTest\data\robe_onepiece_g.p3d";
+		weight = 800;
+		heatIsolation = 0.7;
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunicTest\data\robe_onepiece_co.paa",
+			"MerkGodTunicTest\data\robe_onepiece_co.paa",
+			"MerkGodTunicTest\data\robe_onepiece_co.paa"
+		};
+		class ClothingTypes
+		{
+			male = "MerkGodTunicTest\data\robe_onepiece_m.p3d";
+			female = "MerkGodTunicTest\data\robe_onepiece_f.p3d";
 		};
 	};
 };

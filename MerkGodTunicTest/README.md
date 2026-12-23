@@ -2,6 +2,8 @@
 
 Three cream Jesus robes with a red stole hanging down the front on both sides, and the Sacred Heart on the chest between the stole panels. Each one starts from a vanilla coat MLOD copied off P:\ and edited. Vanilla files were not overwritten.
 
+`MerkGod_JesusOnePieceRobe` is a separate one-piece top. It starts from the ankle-length winter robe mesh. The cream shirt keeps the Sacred Heart. A red cape sits on the shoulders and falls long at the back and sides. The front is open from the belt down so the kilt and legs can show. The three coat robes are unchanged.
+
 Blood-stained versions are separate p3ds and spawn classes. The clean robes stay.
 
 This pack is separate from MerkGod. It is not the t-shirt reskin on PR 73.
@@ -16,6 +18,7 @@ This pack is separate from MerkGod. It is not the t-shirt reskin on PR 73.
 | `MerkGod_JesusRobeWinterBlood` | `WinterMilitaryCoat_ColorBase` | `MerkGodTunicTest\data\robe_winter_blood_g.p3d` | `MerkGodTunicTest\data\robe_winter_blood_m.p3d` | `MerkGodTunicTest\data\robe_winter_blood_f.p3d` | `MerkGodTunicTest\data\robe_winter_blood_co.paa` |
 | `MerkGod_JesusRobeKameezBlood` | `KameezShirt_ColorBase` | `MerkGodTunicTest\data\robe_kameez_blood_g.p3d` | `MerkGodTunicTest\data\robe_kameez_blood_m.p3d` | `MerkGodTunicTest\data\robe_kameez_blood_f.p3d` | `MerkGodTunicTest\data\robe_kameez_blood_co.paa` |
 | `MerkGod_JesusRobeLabBlood` | `LabCoat` | `MerkGodTunicTest\data\robe_lab_blood_g.p3d` | `MerkGodTunicTest\data\robe_lab_blood_m.p3d` | `MerkGodTunicTest\data\robe_lab_blood_f.p3d` | `MerkGodTunicTest\data\robe_lab_blood_co.paa` |
+| `MerkGod_JesusOnePieceRobe` | `WinterMilitaryCoat_ColorBase` | `MerkGodTunicTest\data\robe_onepiece_g.p3d` | `MerkGodTunicTest\data\robe_onepiece_m.p3d` | `MerkGodTunicTest\data\robe_onepiece_f.p3d` | `MerkGodTunicTest\data\robe_onepiece_co.paa` |
 
 Kameez needs the Takistan / Nasdara tops addon (`DZ_Characters_Nasdara_Tops`).
 
@@ -33,7 +36,7 @@ Ground models stay the folded vanilla copies, reskinned. Debinarizing ODOL to ML
 
 Pack the `.paa` files. Do not pack the PNG sources.
 
-Load `@MerkGodTunicTest`. Spawn the six classes above. Wear-test male and female: ankle hem, sleeve width, clipping, Sacred Heart placement, the red stole on the front, and the blood stains on the blood classes.
+Load `@MerkGodTunicTest`. Spawn the classes above. Wear-test male and female: ankle hem, sleeve width, clipping, Sacred Heart placement, the red stole on the front, and the blood stains on the blood classes. For the one-piece robe, check the open front over the kilt, the long cape at the back and sides, and male and female wear.
 
 ## Central Economy
 
