@@ -1,0 +1,9 @@
+*.cpp
+$PBOPREFIX$
+*.paa
+*.p3d
+*.cfg
+data\*.paa
+data\*.p3d
+data\*.cfg
+data\model.cfg
