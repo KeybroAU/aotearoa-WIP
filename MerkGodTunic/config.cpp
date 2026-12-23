@@ -1,6 +1,7 @@
 // MerkGodTunic — three Jesus robe versions from edited vanilla coat MLODs.
 // Separate addon, same split as MerkGodSombrero. Vanilla P:\ files are unchanged.
 // PR 73 t-shirt tunic is a different branch and is not part of this pack.
+// Clean robes stay. Blood-stained robes are separate p3ds and spawn classes.
 
 class CfgPatches
 {
@@ -10,7 +11,10 @@ class CfgPatches
 		{
 			"MerkGod_JesusRobeWinter",
 			"MerkGod_JesusRobeKameez",
-			"MerkGod_JesusRobeLab"
+			"MerkGod_JesusRobeLab",
+			"MerkGod_JesusRobeWinterBlood",
+			"MerkGod_JesusRobeKameezBlood",
+			"MerkGod_JesusRobeLabBlood"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -105,6 +109,65 @@ class CfgVehicles
 		{
 			male = "MerkGodTunic\data\robe_lab_m.p3d";
 			female = "MerkGodTunic\data\robe_lab_f.p3d";
+		};
+	};
+
+	class MerkGod_JesusRobeWinterBlood: WinterMilitaryCoat_ColorBase
+	{
+		scope = 2;
+		displayName = "Jesus Robe (Winter Coat, Blood)";
+		descriptionShort = "Blood-stained cream ankle robe cut from the military winter coat. Red stole, Sacred Heart, and the Jesus tunic blood stains.";
+		model = "MerkGodTunic\data\robe_winter_blood_g.p3d";
+		weight = 800;
+		heatIsolation = 0.7;
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunic\data\robe_winter_blood_co.paa",
+			"MerkGodTunic\data\robe_winter_blood_co.paa",
+			"MerkGodTunic\data\robe_winter_blood_co.paa"
+		};
+		class ClothingTypes
+		{
+			male = "MerkGodTunic\data\robe_winter_blood_m.p3d";
+			female = "MerkGodTunic\data\robe_winter_blood_f.p3d";
+		};
+	};
+
+	class MerkGod_JesusRobeKameezBlood: KameezShirt_ColorBase
+	{
+		scope = 2;
+		displayName = "Jesus Robe (Kameez, Blood)";
+		descriptionShort = "Blood-stained cream ankle robe cut from the kameez. Red stole, Sacred Heart, and the Jesus tunic blood stains.";
+		model = "MerkGodTunic\data\robe_kameez_blood_g.p3d";
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunic\data\robe_kameez_blood_co.paa",
+			"MerkGodTunic\data\robe_kameez_blood_co.paa",
+			"MerkGodTunic\data\robe_kameez_blood_co.paa"
+		};
+		class ClothingTypes
+		{
+			male = "MerkGodTunic\data\robe_kameez_blood_m.p3d";
+			female = "MerkGodTunic\data\robe_kameez_blood_f.p3d";
+		};
+	};
+
+	class MerkGod_JesusRobeLabBlood: LabCoat
+	{
+		scope = 2;
+		displayName = "Jesus Robe (Lab Coat, Blood)";
+		descriptionShort = "Blood-stained cream ankle robe cut from the lab coat. Red stole, Sacred Heart, and the Jesus tunic blood stains.";
+		model = "MerkGodTunic\data\robe_lab_blood_g.p3d";
+		hiddenSelectionsTextures[] =
+		{
+			"MerkGodTunic\data\robe_lab_blood_co.paa",
+			"MerkGodTunic\data\robe_lab_blood_co.paa",
+			"MerkGodTunic\data\robe_lab_blood_co.paa"
+		};
+		class ClothingTypes
+		{
+			male = "MerkGodTunic\data\robe_lab_blood_m.p3d";
+			female = "MerkGodTunic\data\robe_lab_blood_f.p3d";
 		};
 	};
 };
