@@ -1,0 +1,21 @@
+name: MerkGod worn kilt
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  check:
+    name: Check worn kilt meshes
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check worn kilt p3d and model.cfg
+        run: python .github/scripts/check_merkgod_worn_kilt.py
