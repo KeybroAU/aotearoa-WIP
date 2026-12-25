@@ -24,7 +24,7 @@ Kameez needs the Takistan / Nasdara tops addon (`DZ_Characters_Nasdara_Tops`).
 
 ## Mesh
 
-Worn male and female hems were stretched from the vanilla coat hem to Y=0.08, near the ankle. Sleeves were widened. Bone selections were kept. Kameez and lab hems gained leftleg and rightleg weights below the knee so the long skirt can follow the legs.
+Worn male and female hems were stretched from the vanilla coat hem to Y=0.08, near the ankle. Sleeves were widened. Vertices that moved down are weighted to the bones at their new height: thighs stay on the up-leg bones, and the shin and ankle hem use the leg and foot bones. Ground models are unchanged.
 
 The red stole is painted on the coat texture. The front torso already carries the hanging panels, and male and female share that UV, so no extra stole mesh was added.
 
