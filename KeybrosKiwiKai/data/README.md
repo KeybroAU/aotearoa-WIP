@@ -24,7 +24,7 @@ Grain Waves / Rashuns / Burger Rings: **one class each** via salted Crackers rem
 
 | File | Class |
 |---|---|
-| `crackers_shapes_co.paa` | `Keybro_Crackers_Shapes` — ImageToPAA from `data/png/crackers_shapes_co.png` if missing from dump |
+| `salted_BBQShapes.paa` | `Keybro_Crackers_Shapes` — Desktop stem (was `crackers_shapes_co`); PNG source `data/png/crackers_shapes_co.png` |
 | `crackers_cookie_time_co.paa` | `Keybro_Crackers_CookieTime` — ImageToPAA from `data/png/crackers_cookie_time_co.png` if missing |
 | `canned_Fruitsalad.paa` | `Keybro_Can_PamsFruitSalad` (+ `_Opened`) |
 
@@ -40,6 +40,7 @@ All inherit vanilla `Crackers` (same UV as `salted_crackers_thins_co` / salted p
 | `salted_Cheezels.paa` | `Keybro_Chips_Cheezels` |
 | `salted_Twisties_co.paa` | `Keybro_Chips_TwistiesCheese` |
 | `salted_DoritosCheeseSupreme.paa` | `Keybro_Chips_DoritosCheeseSupreme` |
+| `salted_BBQShapes.paa` | `Keybro_Crackers_Shapes` (Shapes BBQ; Desktop name) |
 | `salted_ChickenCrimpy.paa` | `Keybro_Crackers_ChickenCrimpy` |
 | `salted_CheeseBacon.paa` | `Keybro_Crackers_CheeseBacon` (rename local `salted_Cheese&Bacon.paa` — no `&`) |
 | `salted_pizza.paa` | `Keybro_Crackers_Pizza` |
@@ -55,7 +56,7 @@ All inherit vanilla `Crackers` (same UV as `salted_crackers_thins_co` / salted p
 | `Milkshakes.paa` | `Keybro_Crackers_Milkshakes` |
 | `TangyFruits.paa` | `Keybro_Crackers_TangyFruits` — **often missing from Harri’s 71-PAA dump**; convert Library `media/…/lollies/tangy-fruits/tangy-fruits-print.png` |
 
-`crackers_shapes_co.paa` / `crackers_cookie_time_co.paa` (KEY-60 table above) are **not** the same files as `salted_*` flavour packs — Shapes BBQ and Cookie Time need those stems or they load white.
+Shapes BBQ ships as `salted_BBQShapes.paa` (same UV family as other salted packs). `crackers_cookie_time_co.paa` is still separate from salted flavour packs — Cookie Time needs that stem or it loads white.
 
 ## Cereal / extras from asset list
 
