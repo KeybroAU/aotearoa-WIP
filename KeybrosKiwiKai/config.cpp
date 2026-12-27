@@ -99,7 +99,14 @@ class CfgPatches
 			"Keybro_Chips_TwistiesCheese",
 			"Keybro_Chips_DoritosCheeseSupreme",
 			"Keybro_Zagorky_Crunchie",
-			"Keybro_Zagorky_Picnic"
+			"Keybro_Zagorky_Picnic",
+			"Keybro_SodaCan_XXXXBitter",
+			"Keybro_SodaCan_PureBlonde",
+			"Keybro_Chips_SmithsOriginal",
+			"Keybro_Chips_RedRockDeliHoneySoy",
+			"Keybro_Chips_RedRockDeliSweetChilli",
+			"Keybro_Chips_RedRockDeliSeaSalt",
+			"Keybro_Zagorky_MonteCarlo"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -890,6 +897,65 @@ class CfgVehicles
 		descriptionShort = "Cadbury Picnic - nuts, caramel, biscuit chaos in one bar. Get among it.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Picnic.paa"};
+	};
+
+	// --- Aussie food & drink (batch 1) ---
+
+	class Keybro_SodaCan_XXXXBitter: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "XXXX Bitter";
+		descriptionShort = "Castlemaine XXXX Bitter full-strength lager from Queensland.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_XXXXBitter_co.paa"};
+	};
+	class Keybro_SodaCan_PureBlonde: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Pure Blonde";
+		descriptionShort = "Pure Blonde Ultra Low Carb lager. Crisp, clean Aussie beer.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_PureBlonde_co.paa"};
+	};
+	class Keybro_Chips_SmithsOriginal: Chips
+	{
+		scope = 2;
+		displayName = "Smith's Original Chips";
+		descriptionShort = "Smith's crinkle-cut Original salted potato chips made from Australian potatoes.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_smiths_original_co.paa"};
+	};
+	class Keybro_Chips_RedRockDeliHoneySoy: Chips
+	{
+		scope = 2;
+		displayName = "Red Rock Deli Honey Soy Chicken";
+		descriptionShort = "Red Rock Deli slow-cooked potato chips with honey soy chicken seasoning.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_redrockdeli_honeysoy_co.paa"};
+	};
+	class Keybro_Chips_RedRockDeliSweetChilli: Chips
+	{
+		scope = 2;
+		displayName = "Red Rock Deli Sweet Chilli & Sour Cream";
+		descriptionShort = "Red Rock Deli slow-cooked potato chips with sweet chilli and sour cream seasoning.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_redrockdeli_sweetchilli_co.paa"};
+	};
+	class Keybro_Chips_RedRockDeliSeaSalt: Chips
+	{
+		scope = 2;
+		displayName = "Red Rock Deli Sea Salt";
+		descriptionShort = "Red Rock Deli slow-cooked potato chips seasoned with Australian sea salt.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_redrockdeli_seasalt_co.paa"};
+	};
+	class Keybro_Zagorky_MonteCarlo: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Arnott's Monte Carlo";
+		descriptionShort = "Arnott's Monte Carlo sweet coconut biscuits with vanilla cream and raspberry jam.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_montecarlo_co.paa"};
 	};
 
 };
