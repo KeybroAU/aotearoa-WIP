@@ -1,6 +1,10 @@
 # Aussie food brands shortlist (NEW) — KEY-96
 
-**Date:** 2026-12-14 (Australia/Brisbane)  
+**Updated:** 2026-12-27 (Australia/Brisbane AEST)  
+**Wave 1 shipped (`KeybroAU/aotearoa-WIP` `main`, PR #80, commit `c184d4f`):** 7 Grade A Aussie skins merged into `KeybrosKiwiKai` (`Keybro_SodaCan_XXXXBitter`, `Keybro_SodaCan_PureBlonde`, `Keybro_Chips_SmithsOriginal`, `Keybro_Chips_RedRockDeliHoneySoy`, `Keybro_Chips_RedRockDeliSweetChilli`, `Keybro_Chips_RedRockDeliSeaSalt`, `Keybro_Zagorky_MonteCarlo`).  
+**Wave 2 in progress (cloud):** upgrading 5 weak refs and prepping UV sheets ahead of `ImageToPAA` once `DESKTOP-9A5BBKB` is back online.
+
+**Original date:** 2026-12-14 (Australia/Brisbane)  
 **Ask:** Harri — find more Aussie food brands; separate `aussie-layers` folder first (no config/PR unless clean stubs later).  
 **Checked against:** `KeybrosKiwiKai/config.cpp` displayNames + KEY-89 shortlist (`docs/kiwi-aussie-food-reskin-shortlist.md`).  
 **Prefs:** real packaging only; flat crop / clarity — no AI reinterpretation (`preferences.md`).
@@ -94,7 +98,7 @@ Full absolute root for every path above:
 3. **Can drinks:** Bundaberg LLB + Passionfruit mini cans, XXXX Bitter can, Pure Blonde can, Coopers can.  
 4. Cadbury Twirl / Boost after a cleaner flat wrap if Harri has a photo.
 
-**Config/PR:** not started — folders/layers first per Harri.
+**Config/PR:** Wave 1 (7 Grade A skins) merged in PR #80 (`c184d4f`). Wave 2 ref upgrades & UV sheets in prep in the cloud ahead of `ImageToPAA` on `DESKTOP-9A5BBKB`.
 
 ---
 
