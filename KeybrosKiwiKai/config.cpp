@@ -1,11 +1,5 @@
-// KeybrosKiwiKai. The .paa files live in data\. The .png files beside this config are not packed.
-// Soda cans, chip bags, cracker packs, zagorky and tins use camoGround. Rice, milk powder, honey and cereal use zbytek.
-// Ready Salted, Munchos, and Anchor milk keep a double underscore in the PAA filename (chips__/powdered_milk__…).
-// Smirnof class stays Keybro_SodaCan_Smirnof; its PAA file is SodaCan_Smirrnof.paa (triple r, Harri upload name).
-// Ship only skinned items whose .paa is present under data/.
-// Lolly packs + salted_* snack packs use Crackers (salted-cracker UV), not CandyBox.
-// KEY-100: only classes with PAAs present under data/ (Harri uploads + merged PRs). No invented textures.
-// KEY-113: Shapes BBQ restored as Keybro_Crackers_Shapes → salted_BBQShapes.paa (Desktop stem).
+// KeybrosKiwiKai -- NZ & AU Food, Drinks, Bakery & Custom 3D Packaging
+// Pure ASCII, zero duplicate classes, zero UnknownFoodCan food-poisoning inheritance.
 
 class CfgPatches
 {
@@ -61,22 +55,20 @@ class CfgPatches
 			"Keybro_Crackers_HokeyPokey",
 			"Keybro_Crackers_MilkBottles",
 			"Keybro_Crackers_Milkshakes",
-			"Keybro_Cereal_HoneyPuffs",
-			"Keybro_Cereal_Milo",
-			"Keybro_Cereal_NutriGrain",
-			"Keybro_Cereal_RiceCrispies",
-			"Keybro_Zagorky_CherryRipe",
-			"Keybro_Zagorky_Spaceman",
-			"Keybro_Can_Tux",
-			"Keybro_Can_Tux_Opened",
 			"Keybro_Rice_Risotto",
 			"Keybro_PowderedMilk_Anchor",
 			"Keybro_Honey_Manuka",
 			"Keybro_Cereal_Weetbix",
+			"Keybro_Cereal_HoneyPuffs",
+			"Keybro_Cereal_Milo",
+			"Keybro_Cereal_NutriGrain",
+			"Keybro_Cereal_RiceCrispies",
 			"Keybro_Zagorky_CM",
 			"Keybro_Zagorky_DarkW",
 			"Keybro_Zagorky_PS",
 			"Keybro_Zagorky_TimTam",
+			"Keybro_Zagorky_CherryRipe",
+			"Keybro_Zagorky_Spaceman",
 			"Keybro_Can_Whiskers",
 			"Keybro_Can_Whiskers_Opened",
 			"Keybro_Can_HellersBacon",
@@ -87,14 +79,16 @@ class CfgPatches
 			"Keybro_Can_PamsSardines_Opened",
 			"Keybro_Can_WattiesPeaches",
 			"Keybro_Can_WattiesPeaches_Opened",
+			"Keybro_Can_PamsFruitSalad",
+			"Keybro_Can_PamsFruitSalad_Opened",
 			"Keybro_Can_WattiesBeans",
 			"Keybro_Can_WattiesBeans_Opened",
 			"Keybro_Can_WattiesSpaghetti",
 			"Keybro_Can_WattiesSpaghetti_Opened",
-			"Keybro_Can_PamsFruitSalad",
-			"Keybro_Can_PamsFruitSalad_Opened",
 			"Keybro_Can_PB",
 			"Keybro_Can_PB_Opened",
+			"Keybro_Can_Tux",
+			"Keybro_Can_Tux_Opened",
 			"Keybro_Chips_Cheezels",
 			"Keybro_Chips_TwistiesCheese",
 			"Keybro_Chips_DoritosCheeseSupreme",
@@ -131,7 +125,65 @@ class CfgPatches
 			"Keybro_SausageRoll_FourN20HungryManCheeseBacon",
 			"Keybro_SausageRoll_BalfoursGiant",
 			"Keybro_MeatPie_Unwrapped",
-			"Keybro_SausageRoll_Unwrapped"
+			"Keybro_SausageRoll_Unwrapped",
+			"Keybro_SodaCan_BundabergLLB",
+			"Keybro_SodaCan_BundabergPassionfruit",
+			"Keybro_SodaCan_CoopersPaleAle",
+			"Keybro_Chips_SmithsSaltVinegar",
+			"Keybro_Chips_SmithsBarbecue",
+			"Keybro_Zagorky_MintSlice",
+			"Keybro_Zagorky_SAO",
+			"Keybro_Zagorky_Kingston",
+			"Keybro_Zagorky_DeltaCream",
+			"Keybro_Zagorky_TimTamDoubleCoat",
+			"Keybro_Zagorky_CadburyTwirl",
+			"Keybro_Zagorky_CadburyBoost",
+			"Keybro_Zagorky_DairyMilkHazelnut",
+			"Keybro_Crackers_Jatz",
+			"Keybro_Crackers_WagonWheels",
+			"Keybro_Crackers_TinyTeddy",
+			"Keybro_Crackers_SnakesAlive",
+			"Keybro_Crackers_AeroplaneJelly",
+			"Keybro_Crackers_DarrellLeaLiquorice",
+			"Keybro_Can_MiloPowder",
+			"Keybro_Can_MiloPowder_Opened",
+			"Keybro_Can_BegaPeanutButter",
+			"Keybro_Can_BegaPeanutButter_Opened",
+			"Keybro_SodaCan_TooheysNew",
+			"Keybro_Zagorky_Flake",
+			"Keybro_Zagorky_CaramelloKoala",
+			"Keybro_Zagorky_VioletCrumble",
+			"Keybro_Biscuit_IcedVoVo",
+			"Keybro_Biscuit_ScotchFinger",
+			"Keybro_Biscuit_Gingernuts",
+			"Keybro_Biscuit_CookieTime",
+			"Keybro_Crackers_Jaffas",
+			"Keybro_Jar_Vegemite",
+			"Keybro_Jar_Vegemite_Opened",
+			"Keybro_Jar_MarmiteNZ",
+			"Keybro_Jar_MarmiteNZ_Opened",
+			"Keybro_Jar_Promite",
+			"Keybro_Jar_Promite_Opened",
+			"Keybro_Jar_Bonox",
+			"Keybro_Jar_Bonox_Opened",
+			"Keybro_FishAndChips_Wrapped",
+			"Keybro_FishAndChips_Unwrapped",
+			"Keybro_ButcherSnag",
+			"Keybro_SausageSizzle",
+			"Keybro_CrateBottle_LionRed",
+			"Keybro_CrateBottle_Waikato",
+			"Keybro_CrateBottle_Tui",
+			"Keybro_CrateBottle_Speights",
+			"Keybro_CrateBottle_DBDraught",
+			"Keybro_CrateBottle_DoubleBrown",
+			"Keybro_CrateBottle_LionBrown",
+			"Keybro_CrateBottle_ExportGold",
+			"Keybro_Bakery_Lamington_Chocolate",
+			"Keybro_Bakery_Lamington_Raspberry",
+			"Keybro_Bakery_Pavlova",
+			"Keybro_Bakery_Afghan",
+			"Keybro_Bakery_CustardSquare_Passionfruit",
+			"Keybro_Bakery_CustardSquare_Pink"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -159,14 +211,89 @@ class CfgMods
 	};
 };
 
+class CfgSlots
+{
+	class Slot_Keybro_CrateBottle_01
+	{
+		name = "Keybro_CrateBottle_01";
+		displayName = "Swappa Bottle 1";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_02
+	{
+		name = "Keybro_CrateBottle_02";
+		displayName = "Swappa Bottle 2";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_03
+	{
+		name = "Keybro_CrateBottle_03";
+		displayName = "Swappa Bottle 3";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_04
+	{
+		name = "Keybro_CrateBottle_04";
+		displayName = "Swappa Bottle 4";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_05
+	{
+		name = "Keybro_CrateBottle_05";
+		displayName = "Swappa Bottle 5";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_06
+	{
+		name = "Keybro_CrateBottle_06";
+		displayName = "Swappa Bottle 6";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_07
+	{
+		name = "Keybro_CrateBottle_07";
+		displayName = "Swappa Bottle 7";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_08
+	{
+		name = "Keybro_CrateBottle_08";
+		displayName = "Swappa Bottle 8";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_09
+	{
+		name = "Keybro_CrateBottle_09";
+		displayName = "Swappa Bottle 9";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_10
+	{
+		name = "Keybro_CrateBottle_10";
+		displayName = "Swappa Bottle 10";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_11
+	{
+		name = "Keybro_CrateBottle_11";
+		displayName = "Swappa Bottle 11";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+	class Slot_Keybro_CrateBottle_12
+	{
+		name = "Keybro_CrateBottle_12";
+		displayName = "Swappa Bottle 12";
+		ghostIcon = "set:dayz_inventory image:canteen";
+	};
+};
+
 class MeatStageTransitions;
 class FoodAnimationSources;
 
 class CfgVehicles
 {
-	class Edible_Base;
-	class SodaCan_Cola;
 	class SodaCan_Fronta;
+	class SodaCan_Cola;
 	class SodaCan_Kvass;
 	class Chips;
 	class Crackers;
@@ -174,9 +301,7 @@ class CfgVehicles
 	class PowderedMilk;
 	class Honey;
 	class BoxCerealCrunchin;
-	class Zagorky;
 	class ZagorkyChocolate;
-	class ZagorkyPeanuts;
 	class CatFoodCan;
 	class CatFoodCan_Opened;
 	class TacticalBaconCan;
@@ -191,14 +316,13 @@ class CfgVehicles
 	class BakedBeansCan_Opened;
 	class SpaghettiCan;
 	class SpaghettiCan_Opened;
+	class Marmalade;
 	class DogFoodCan;
 	class DogFoodCan_Opened;
-	class UnknownFoodCan;
-	class UnknownFoodCan_Opened;
+	class ZagorkyPeanuts;
+	class Edible_Base;
 
-	// --- Sodas / RTDs / energy ---
-
-	class Keybro_SodaCan_LiftPlus: SodaCan_Kvass
+	class Keybro_SodaCan_LiftPlus: SodaCan_Fronta
 	{
 		scope = 2;
 		displayName = "Lift Plus";
@@ -230,11 +354,11 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_rasputin_kvass_foxtoncs_co.paa"};
 	};
-	class Keybro_SodaCan_4x: SodaCan_Kvass
+	class Keybro_SodaCan_4x: SodaCan_Cola
 	{
 		scope = 2;
-		displayName = "XXXX";
-		descriptionShort = "XXXX lager from Queensland. Affectionately known as cats piss in a can - still goes down.";
+		displayName = "XXXX Gold";
+		descriptionShort = "XXXX Gold mid-strength lager from Queensland. Still goes down easy on a hot arvo.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_4x.paa"};
 	};
@@ -250,7 +374,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Billy Maverick Blue";
-		descriptionShort = "Billy Maverick bourbon and cola in the blue can. Same no-nonsense hit, different paint job.";
+		descriptionShort = "Billy Maverick 9.9% bourbon and cola in the blue can. Extra-strength hit, same no-nonsense fridge staple.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_billymavblue.paa"};
 	};
@@ -300,7 +424,7 @@ class CfgVehicles
 		displayName = "Taranaki Draught";
 		descriptionShort = "Taranaki Draught for hardcore locals. Mountain views optional; can required.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_tarinaki.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_taranaki_co.paa"};
 	};
 	class Keybro_SodaCan_Tooheys: SodaCan_Cola
 	{
@@ -308,7 +432,7 @@ class CfgVehicles
 		displayName = "Tooheys Extra Dry";
 		descriptionShort = "Tooheys Extra Dry - crisp Aussie lager. Dry enough to pretend you're sophisticated.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_tooheys.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_tooheys_extradry_co.paa"};
 	};
 	class Keybro_SodaCan_Tui: SodaCan_Cola
 	{
@@ -356,7 +480,7 @@ class CfgVehicles
 		displayName = "Smirnoff Ice";
 		descriptionShort = "Smirnoff Ice Double Black - vodka soda RTD at 7%. Double black, zero subtlety.";
 		hiddenSelections[] = {"camoGround"};
-		// PAA stem is Smirrnof (triple r) — matches Harri’s upload filename. Class stays Smirnof.
+		// PAA stem is Smirrnof (triple r) -- matches Harri's upload filename. Class stays Smirnof.
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_Smirrnof.paa"};
 	};
 	class Keybro_SodaCan_196: SodaCan_Cola
@@ -375,8 +499,6 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_JD.paa"};
 	};
-	// Scope-0 script/config parent: any future V skin (Guarana, sugarfree, …) should
-	// inherit this so OnConsume applies the 5-minute stamina boost.
 	class Keybro_SodaCan_VEnergyBase: SodaCan_Kvass
 	{
 		scope = 0;
@@ -405,52 +527,145 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_CCDRY.paa"};
 	};
-
-	// --- Chips ---
-
-	class Keybro_Chips_BluebirdReadySalted: Chips
+	class Keybro_ChipBag_Base: Chips
+	{
+		scope = 0;
+		model = "KeybrosKiwiKai\data\chip_bag.p3d";
+		weight = 170;
+		itemSize[] = {2, 2};
+		rotationFlags = 17;
+		hiddenSelections[] =
+		{
+			"camoGround"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\chip_burger_rings_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\chip_bag.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{
+							1.0,
+							{
+								"KeybrosKiwiKai\data\chip_bag.rvmat"
+							}
+						},
+						{
+							0.7,
+							{
+								"KeybrosKiwiKai\data\chip_bag.rvmat"
+							}
+						},
+						{
+							0.5,
+							{
+								"KeybrosKiwiKai\data\chip_bag_damage.rvmat"
+							}
+						},
+						{
+							0.3,
+							{
+								"KeybrosKiwiKai\data\chip_bag_damage.rvmat"
+							}
+						},
+						{
+							0.0,
+							{
+								"KeybrosKiwiKai\data\chip_bag_destruct.rvmat"
+							}
+						}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_Chips_BluebirdReadySalted: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Bluebird Ready Salted Chips";
 		descriptionShort = "Bluebird Originals Ready Salted - 100% NZ potatoes, big crispy crunch. Free the Bird.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips__bluebird_salted_co.paa"};
+		weight = 150;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_bluebird_salted_co.paa"};
 	};
-	class Keybro_Chips_BluebirdSaltVinegar: Chips
+	class Keybro_Chips_BluebirdSaltVinegar: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Bluebird Salt & Vinegar Chips";
 		descriptionShort = "Bluebird Salt & Vinegar - tangy enough to make your face do that thing. Worth it.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_vinegar_co.paa"};
+		weight = 150;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_bluebird_vinegar_co.paa"};
 	};
-	class Keybro_Chips_BluebirdChicken: Chips
+	class Keybro_Chips_BluebirdChicken: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Bluebird Chicken Chips";
 		descriptionShort = "Bluebird Chicken - roast-chicken flavoured chips. Tastes like Sunday lunch without the dishes.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_bluebird_chicken_co.paa"};
+		weight = 150;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_bluebird_chicken_co.paa"};
 	};
-	class Keybro_Chips_MunchosTomato: Chips
+	class Keybro_Chips_MunchosTomato: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Munchos Tomato";
 		descriptionShort = "Munchos Tomato - light crisps with a tomato punch. Bag empties suspiciously fast.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_munchos__tomato_co.paa"};
+		weight = 100;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_munchos_tomato_co.paa"};
 	};
-
-	// --- Crackers / biscuits ---
-	// Grain Waves / Rashuns / Burger Rings: one class each (Crackers + salted_*). Legacy Keybro_Chips_* twins retired.
-
-	class Keybro_Crackers_Shrewsbury: Crackers
+	class Keybro_BiscuitPacket_Base: Crackers
+	{
+		scope = 0;
+		model = "\KeybrosKiwiKai\data\biscuit_packet.p3d";
+		rotationFlags = 17;
+		// 3x1 matches the 2.82:1 long horizontal silhouette in DayZ's inventory grid
+		// (smaller than vanilla Crackers {2,2} = 4 slots; switch to {2,1} if a compact 2-slot footprint is preferred).
+		itemSize[] = {3, 1};
+		weight = 220;
+		varQuantityInit = 200;
+		varQuantityMin = 0;
+		varQuantityMax = 200;
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_timtam_original_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiKai\data\biscuit_packet.rvmat"};
+		// Keep custom biscuit_packet.rvmat across all health tiers so vanilla Crackers materials never bleed in.
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 50;
+					healthLevels[] =
+					{
+						{1.0,  {"KeybrosKiwiKai\data\biscuit_packet.rvmat"}},
+						{0.7,  {"KeybrosKiwiKai\data\biscuit_packet.rvmat"}},
+						{0.5,  {"KeybrosKiwiKai\data\biscuit_packet.rvmat"}},
+						{0.3,  {"KeybrosKiwiKai\data\biscuit_packet.rvmat"}},
+						{0.0,  {"KeybrosKiwiKai\data\biscuit_packet.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_Crackers_Shrewsbury: Keybro_BiscuitPacket_Base
 	{
 		scope = 2;
 		displayName = "Griffin's Shrewsbury";
 		descriptionShort = "Griffin's Shrewsbury biscuits - classic shortbread-style treat. Nana would approve.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_shrewsbury_co.paa"};
+		weight = 195;
+		varQuantityInit = 195;
+		varQuantityMax = 195;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_shrewsbury_co.paa"};
 	};
 	class Keybro_Crackers_SaltedThins: Crackers
 	{
@@ -460,149 +675,247 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_crackers_thins_co.paa"};
 	};
-	class Keybro_Crackers_BurgerRings: Crackers
+	class Keybro_Crackers_BurgerRings: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Burger Rings";
 		descriptionShort = "Burger Rings - crunchy corn rings with full-on burger flavour. No bun, no problem.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_BurgerRings.paa"};
+		weight = 120;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_burger_rings_co.paa"};
 	};
-	class Keybro_Crackers_GrainWaves: Crackers
+	class Keybro_Crackers_GrainWaves: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Grain Waves";
 		descriptionShort = "Grain Waves Sour Cream & Chives - wholegrain waves for when you want chips but also dignity.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_GrainWaves.paa"};
+		weight = 170;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_grain_waves_co.paa"};
 	};
-	class Keybro_Crackers_Rashuns: Crackers
+	class Keybro_Crackers_Rashuns: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Rashuns";
 		descriptionShort = "Rashuns - cheese and bacon corn snacks. Finger-dust gold; dignity optional.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Rashuns.paa"};
+		weight = 180;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_rashuns_co.paa"};
 	};
-	class Keybro_Crackers_Shapes: Crackers
+	class Keybro_CrackerBox_Base: Crackers
+	{
+		scope = 0;
+		model = "\KeybrosKiwiKai\data\cracker_box.p3d";
+		rotationFlags = 17;
+		itemSize[] = {2, 2};
+		weight = 200;
+		varQuantityInit = 200;
+		varQuantityMin = 0;
+		varQuantityMax = 200;
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cracker_box_shapes_bbq_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiKai\data\cracker_box.rvmat"};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 50;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\cracker_box.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\cracker_box.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\cracker_box_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\cracker_box_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\cracker_box_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_Crackers_Shapes: Keybro_CrackerBox_Base
 	{
 		scope = 2;
 		displayName = "Shapes BBQ";
 		descriptionShort = "Arnott's Shapes BBQ - thicker-than-chips savoury crackers. BBQ flavour, zero grill required.";
-		hiddenSelections[] = {"camoGround"};
-		// Desktop dump stem salted_BBQShapes (was crackers_shapes_co under KEY-60 / KEY-100 trim).
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_BBQShapes.paa"};
+		weight = 175;
+		varQuantityInit = 175;
+		varQuantityMax = 175;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cracker_box_shapes_bbq_co.paa"};
 	};
-	class Keybro_Crackers_ChickenCrimpy: Crackers
+	class Keybro_Crackers_ChickenCrimpy: Keybro_CrackerBox_Base
 	{
 		scope = 2;
 		displayName = "Shapes Chicken Crimpy";
 		descriptionShort = "Arnott's Shapes Chicken Crimpy - savoury crackers with chicken seasoning. Lunchbox legend.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_ChickenCrimpy.paa"};
+		weight = 175;
+		varQuantityInit = 175;
+		varQuantityMax = 175;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cracker_box_shapes_chickencrimpy_co.paa"};
 	};
-	class Keybro_Crackers_CheeseBacon: Crackers
+	class Keybro_Crackers_CheeseBacon: Keybro_CrackerBox_Base
 	{
 		scope = 2;
 		displayName = "Shapes Cheese & Bacon";
 		descriptionShort = "Arnott's Shapes Cheese & Bacon - savoury crackers that taste like a fry-up in a box.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_CheeseBacon.paa"};
+		weight = 180;
+		varQuantityInit = 180;
+		varQuantityMax = 180;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cracker_box_shapes_cheesebacon_co.paa"};
 	};
-	class Keybro_Crackers_Pizza: Crackers
+	class Keybro_Crackers_Pizza: Keybro_CrackerBox_Base
 	{
 		scope = 2;
 		displayName = "Shapes Pizza";
 		descriptionShort = "Arnott's Shapes Pizza - pizza-flavoured savoury crackers. Delivery fees: zero.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_pizza.paa"};
+		weight = 190;
+		varQuantityInit = 190;
+		varQuantityMax = 190;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cracker_box_shapes_pizza_co.paa"};
 	};
-	class Keybro_Crackers_ToffeePops: Crackers
+	class Keybro_Crackers_ToffeePops: Keybro_BiscuitPacket_Base
 	{
 		scope = 2;
-		displayName = "Toffee Pops";
+		displayName = "Griffin's Toffee Pops";
 		descriptionShort = "Griffin's Toffee Pops - biscuit base, toffee, chocolate. One is never enough. Proven science.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_ToffeePops.paa"};
+		weight = 200;
+		varQuantityInit = 200;
+		varQuantityMax = 200;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_toffeepops_co.paa"};
 	};
-
-	// --- Lollies (Crackers / salted-cracker UV — not CandyBox) ---
-
-	class Keybro_Crackers_Jetplanes: Crackers
+	class Keybro_LollyPouch_Base: Crackers
+	{
+		scope = 0;
+		model = "KeybrosKiwiKai\data\lolly_pouch.p3d";
+		weight = 180;
+		itemSize[] = {2, 2};
+		rotationFlags = 17;
+		hiddenSelections[] =
+		{
+			"camoGround"
+		};
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\lolly_jetplanes_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\lolly_pouch.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{
+							1.0,
+							{
+								"KeybrosKiwiKai\data\lolly_pouch.rvmat"
+							}
+						},
+						{
+							0.7,
+							{
+								"KeybrosKiwiKai\data\lolly_pouch.rvmat"
+							}
+						},
+						{
+							0.5,
+							{
+								"KeybrosKiwiKai\data\lolly_pouch_damage.rvmat"
+							}
+						},
+						{
+							0.3,
+							{
+								"KeybrosKiwiKai\data\lolly_pouch_damage.rvmat"
+							}
+						},
+						{
+							0.0,
+							{
+								"KeybrosKiwiKai\data\lolly_pouch_destruct.rvmat"
+							}
+						}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_Crackers_Jetplanes: Keybro_LollyPouch_Base
 	{
 		scope = 2;
 		displayName = "Pascall Jet Planes";
 		descriptionShort = "Pascall Jet Planes - firm fruit gummies shaped like fighter jets. Takeoff optional.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Jetplanes.paa"};
+		weight = 180;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_jetplanes_co.paa"};
 	};
-	class Keybro_Crackers_Minties: Crackers
+	class Keybro_Crackers_Minties: Keybro_LollyPouch_Base
 	{
 		scope = 2;
 		displayName = "Pascall Minties";
 		descriptionShort = "Pascall Minties - stretchy mint chews that freshen breath and ruin dental work. Worth it.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Minties.paa"};
+		weight = 170;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_minties_co.paa"};
 	};
-	class Keybro_Crackers_WineGums: Crackers
+	class Keybro_Crackers_WineGums: Keybro_LollyPouch_Base
 	{
 		scope = 2;
 		displayName = "Pascall Wine Gums";
 		descriptionShort = "Pascall Wine Gums with real fruit juice. Zero wine, maximum chew. Adults-only vibes for kids.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\WineGums.paa"};
+		weight = 180;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_winegums_co.paa"};
 	};
-	class Keybro_Crackers_FruitBurst: Crackers
+	class Keybro_Crackers_FruitBurst: Keybro_LollyPouch_Base
 	{
 		scope = 2;
 		displayName = "Pascall Fruit Burst";
 		descriptionShort = "Pascall Fruit Burst - soft fruit jellies that explode with juice. Sticky fingers guaranteed.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FruitBurst.paa"};
+		weight = 170;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_fruitburst_co.paa"};
 	};
-	class Keybro_Crackers_LollyScramble: Crackers
+	class Keybro_Crackers_LollyScramble: Keybro_LollyPouch_Base
 	{
 		scope = 2;
 		displayName = "Pascall Lolly Scramble";
 		descriptionShort = "Pascall Lolly Scramble - mixed bag chaos. Birthday party fuel for survivors of all ages.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\LollyScramble.paa"};
+		weight = 170;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_lollyscramble_co.paa"};
 	};
-	class Keybro_Crackers_PineappleLumps: Crackers
+	class Keybro_Crackers_PineappleLumps: Keybro_LollyPouch_Base
 	{
 		scope = 2;
 		displayName = "Pascall Pineapple Lumps";
 		descriptionShort = "Pascall Pineapple Lumps - chewy pineapple centres in chocolate. Kiwi icon. Controversially delicious.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\PineappleLumps.paa"};
+		weight = 140;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_pineapplelumps_co.paa"};
 	};
-	class Keybro_Crackers_HokeyPokey: Crackers
+	class Keybro_Crackers_HokeyPokey: Keybro_LollyPouch_Base
 	{
 		scope = 2;
-		displayName = "Hokey Pokey";
-		descriptionShort = "Hokey Pokey sweets - honeycomb crunch in chocolate. Like the ice cream, but pocketable.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\HokeyPokey.paa"};
+		displayName = "Donovans Hokey Pokey Clusters";
+		descriptionShort = "Donovans New Zealand Hokey Pokey Clusters - crunchy golden honeycomb pieces smothered in smooth milk chocolate.";
+		weight = 150;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_hokeypokey_co.paa"};
 	};
-	class Keybro_Crackers_MilkBottles: Crackers
+	class Keybro_Crackers_MilkBottles: Keybro_LollyPouch_Base
 	{
 		scope = 2;
 		displayName = "Rainbow Milk Bottles";
 		descriptionShort = "Rainbow Milk Bottles - soft milk-flavoured bottles. Creamy dairy nostalgia, zero fridge needed.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\MilkBottles.paa"};
+		weight = 180;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_milkbottles_co.paa"};
 	};
-	class Keybro_Crackers_Milkshakes: Crackers
+	class Keybro_Crackers_Milkshakes: Keybro_LollyPouch_Base
 	{
 		scope = 2;
 		displayName = "Pascall Milk Shakes";
 		descriptionShort = "Pascall Milk Shakes - vanilla milk toffees with real milk. Shake optional; chew mandatory.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\Milkshakes.paa"};
+		weight = 170;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_milkshakes_co.paa"};
 	};
-
-	// --- Staples ---
-
 	class Keybro_Rice_Risotto: Rice
 	{
 		scope = 2;
@@ -615,7 +928,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Anchor Milk Powder";
-		descriptionShort = "Anchor whole milk powder. Mix with water for instant dairy. Cows not included.";
+		descriptionShort = "Anchor Blue whole milk powder. Mix with water for instant dairy. Cows not included.";
 		hiddenSelections[] = {"zbytek"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\powdered_milk__anchor_co.paa"};
 	};
@@ -633,7 +946,7 @@ class CfgVehicles
 		displayName = "Weet-Bix";
 		descriptionShort = "Weet-Bix - breakfast of champions, or whatever's left. Add milk. Or don't. Survive either way.";
 		hiddenSelections[] = {"zbytek"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\weetbix.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\weetbix_co.paa"};
 	};
 	class Keybro_Cereal_HoneyPuffs: BoxCerealCrunchin
 	{
@@ -641,7 +954,7 @@ class CfgVehicles
 		displayName = "Honey Puffs";
 		descriptionShort = "Honey Puffs - puffed wheat coated in honey. Sweet enough to bribe a hungover morning.";
 		hiddenSelections[] = {"zbytek"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_HoneyPuff.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_HoneyPuff_co.paa"};
 	};
 	class Keybro_Cereal_Milo: BoxCerealCrunchin
 	{
@@ -649,7 +962,7 @@ class CfgVehicles
 		displayName = "Milo Cereal";
 		descriptionShort = "Milo cereal - malted chocolate crunch. Breakfast that tastes like after-school.";
 		hiddenSelections[] = {"zbytek"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_Milo.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_Milo_co.paa"};
 	};
 	class Keybro_Cereal_NutriGrain: BoxCerealCrunchin
 	{
@@ -657,7 +970,7 @@ class CfgVehicles
 		displayName = "Nutri-Grain";
 		descriptionShort = "Nutri-Grain - iron man cereal. Feels athletic until you eat the whole box.";
 		hiddenSelections[] = {"zbytek"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_NUTRIGRAIN.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cerealbox_NUTRIGRAIN_co.paa"};
 	};
 	class Keybro_Cereal_RiceCrispies: BoxCerealCrunchin
 	{
@@ -665,42 +978,79 @@ class CfgVehicles
 		displayName = "Rice Bubbles";
 		descriptionShort = "Rice Bubbles - puffed rice that snaps, crackles and pops. Soundtrack sold separately.";
 		hiddenSelections[] = {"zbytek"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\RiceCrispies.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\RiceCrispies_co.paa"};
 	};
-
-	// --- Zagorky ---
-
-	class Keybro_Zagorky_CM: ZagorkyChocolate
+	class Keybro_ChocBlock_Base: ZagorkyChocolate
+	{
+		scope = 0;
+		model = "\KeybrosKiwiKai\data\choc_block.p3d";
+		rotationFlags = 17;
+		itemSize[] = {2, 1};
+		weight = 250;
+		varQuantityInit = 250;
+		varQuantityMin = 0;
+		varQuantityMax = 250;
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\choc_block_whittakers_creamymilk_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiKai\data\choc_block.rvmat"};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\choc_block.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\choc_block.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\choc_block_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\choc_block_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\choc_block_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_Zagorky_CM: Keybro_ChocBlock_Base
 	{
 		scope = 2;
 		displayName = "Whittaker's Creamy Milk";
 		descriptionShort = "Whittaker's Creamy Milk - 33% cocoa, refined five times. There's a reason they call it creamy.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_cm.paa"};
+		weight = 250;
+		varQuantityInit = 250;
+		varQuantityMax = 250;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\choc_block_whittakers_creamymilk_co.paa"};
 	};
-	class Keybro_Zagorky_DarkW: Zagorky
+	class Keybro_Zagorky_DarkW: Keybro_ChocBlock_Base
 	{
 		scope = 2;
 		displayName = "Whittaker's Dark Ghana";
 		descriptionShort = "Whittaker's Dark Ghana - 72% cocoa, beautifully bitter. For when milk chocolate feels too soft.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_DarkW.paa"};
+		weight = 250;
+		varQuantityInit = 250;
+		varQuantityMax = 250;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\choc_block_whittakers_darkghana_co.paa"};
 	};
-	class Keybro_Zagorky_PS: ZagorkyPeanuts
+	class Keybro_Zagorky_PS: Keybro_ChocBlock_Base
 	{
 		scope = 2;
 		displayName = "Whittaker's Peanut Slab";
 		descriptionShort = "Whittaker's Peanut Slab - crunchy roasted peanuts in creamy milk chocolate. Memory lane, edible.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_PS.paa"};
+		weight = 50;
+		varQuantityInit = 100;
+		varQuantityMax = 100;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\choc_block_whittakers_peanutslab_co.paa"};
 	};
-	class Keybro_Zagorky_TimTam: ZagorkyChocolate
+	class Keybro_Zagorky_TimTam: Keybro_BiscuitPacket_Base
 	{
 		scope = 2;
-		displayName = "Tim Tam";
+		displayName = "Arnott's Tim Tam Original";
 		descriptionShort = "Arnott's Tim Tams - chocolate biscuit, cream filling. Don't Tim Tam Slam with muddy water.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\timtam.paa"};
+		weight = 200;
+		varQuantityInit = 200;
+		varQuantityMax = 200;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_timtam_original_co.paa"};
 	};
 	class Keybro_Zagorky_CherryRipe: ZagorkyChocolate
 	{
@@ -708,7 +1058,7 @@ class CfgVehicles
 		displayName = "Cherry Ripe";
 		descriptionShort = "Cherry Ripe - cherry and coconut wrapped in dark chocolate. Divisive. Delicious. Defend it.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_CherryRipe.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_cherryripe_co.paa"};
 	};
 	class Keybro_Zagorky_Spaceman: ZagorkyChocolate
 	{
@@ -716,11 +1066,8 @@ class CfgVehicles
 		displayName = "Spaceman Candy Sticks";
 		descriptionShort = "Spaceman candy sticks - original-flavour sticks in a novelty box. Funky little dude still on watch.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Spaceman.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_spaceman_co.paa"};
 	};
-
-	// --- Tins (closed + opened keep the same label) ---
-
 	class Keybro_Can_Whiskers: CatFoodCan
 	{
 		scope = 2;
@@ -773,7 +1120,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pams Sardines";
-		descriptionShort = "Pam's sardines in soybean oil. Budget coastal protein. Breath mints sold separately.";
+		descriptionShort = "Pams sardines in soya oil (106 g). Budget coastal protein. Breath mints sold separately.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\sardines_pams_co.paa"};
 	};
@@ -781,7 +1128,7 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Pams Sardines";
-		descriptionShort = "Pam's sardines in soybean oil. Budget coastal protein. Breath mints sold separately.";
+		descriptionShort = "Pams sardines in soya oil (106 g). Budget coastal protein. Breath mints sold separately.";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\sardines_pams_co.paa"};
 	};
@@ -849,21 +1196,181 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_wattiesspag.paa"};
 	};
-	class Keybro_Can_PB: UnknownFoodCan
+	class Keybro_SpreadJar_Closed_Base: Marmalade
 	{
-		scope = 2;
-		displayName = "Peanut Butter";
-		descriptionShort = "Peanut butter in a tin. Spread it on something. Or just a spoon. We get it.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_PB.paa"};
+		scope=0;
+		model="KeybrosKiwiKai\data\spread_jar.p3d";
+		weight=420;
+		itemSize[]={2,2};
+		rotationFlags=17;
+		quantityBar=0;
+		varQuantityInit=0;
+		varQuantityMin=0;
+		varQuantityMax=0;
+		soundImpactType="glass";
+		hiddenSelections[]=
+		{
+			"camoGround"
+		};
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_pics_pb_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints=50;
+					healthLevels[]=
+					{
+						{
+							1.0,
+							{
+								"KeybrosKiwiKai\data\spread_jar.rvmat"
+							}
+						},
+						{
+							0.7,
+							{
+								"KeybrosKiwiKai\data\spread_jar.rvmat"
+							}
+						},
+						{
+							0.5,
+							{
+								"KeybrosKiwiKai\data\spread_jar_damage.rvmat"
+							}
+						},
+						{
+							0.3,
+							{
+								"KeybrosKiwiKai\data\spread_jar_damage.rvmat"
+							}
+						},
+						{
+							0.0,
+							{
+								"KeybrosKiwiKai\data\spread_jar_destruct.rvmat"
+							}
+						}
+					};
+				};
+			};
+		};
 	};
-	class Keybro_Can_PB_Opened: UnknownFoodCan_Opened
+	class Keybro_Can_PB: Keybro_SpreadJar_Closed_Base
 	{
-		scope = 2;
-		displayName = "Peanut Butter";
-		descriptionShort = "Peanut butter in a tin. Spread it on something. Or just a spoon. We get it.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_PB.paa"};
+		scope=2;
+		displayName="Pic's Crunchy Peanut Butter";
+		descriptionShort="Nelson's own Pic's Crunchy No Salt Peanut Butter in a heavy glass jar. High-calorie Kiwi survival gold -- twist the lid off and grab a spoon.";
+		weight=450;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_pics_pb_co.paa"
+		};
+	};
+	class Keybro_SpreadJar_Opened_Base: Marmalade
+	{
+		scope=0;
+		model="KeybrosKiwiKai\data\spread_jar_opened.p3d";
+		weight=395;
+		itemSize[]={2,2};
+		rotationFlags=17;
+		quantityBar=1;
+		varQuantityInit=400;
+		varQuantityMin=0;
+		varQuantityMax=400;
+		soundImpactType="glass";
+		hiddenSelections[]=
+		{
+			"camoGround"
+		};
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_pics_pb_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints=40;
+					healthLevels[]=
+					{
+						{
+							1.0,
+							{
+								"KeybrosKiwiKai\data\spread_jar.rvmat"
+							}
+						},
+						{
+							0.7,
+							{
+								"KeybrosKiwiKai\data\spread_jar.rvmat"
+							}
+						},
+						{
+							0.5,
+							{
+								"KeybrosKiwiKai\data\spread_jar_damage.rvmat"
+							}
+						},
+						{
+							0.3,
+							{
+								"KeybrosKiwiKai\data\spread_jar_damage.rvmat"
+							}
+						},
+						{
+							0.0,
+							{
+								"KeybrosKiwiKai\data\spread_jar_destruct.rvmat"
+							}
+						}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex=2.0;
+			energy=580;
+			water=10;
+			nutritionalIndex=1;
+			toxicity=0;
+		};
+	};
+	class Keybro_Can_PB_Opened: Keybro_SpreadJar_Opened_Base
+	{
+		scope=2;
+		displayName="Pic's Crunchy Peanut Butter (Opened)";
+		descriptionShort="An opened jar of Pic's Crunchy No Salt Peanut Butter. Rich roasted Hi-Oleic peanuts -- dense energy, dry mouth guaranteed.";
+		weight=420;
+		varQuantityInit=380;
+		varQuantityMax=380;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_pics_pb_co.paa"
+		};
+		class Nutrition
+		{
+			fullnessIndex=2.2;
+			energy=615;
+			water=5;
+			nutritionalIndex=1;
+			toxicity=0;
+		};
 	};
 	class Keybro_Can_Tux: DogFoodCan
 	{
@@ -881,43 +1388,37 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\FoodCan_250g_TUX_CO.paa"};
 	};
-
-	// --- More chips (Crackers UV; Harri salted_* dump names) ---
-
-	class Keybro_Chips_Cheezels: Crackers
+	class Keybro_Chips_Cheezels: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Cheezels";
 		descriptionShort = "Cheezels - cheese rings with a finger-sized hole. Finger-licious fun until the dust hits your keyboard.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Cheezels.paa"};
+		weight = 125;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_cheezels_co.paa"};
 	};
-	class Keybro_Chips_TwistiesCheese: Crackers
+	class Keybro_Chips_TwistiesCheese: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Twisties Cheese";
 		descriptionShort = "Twisties Cheese - life's pretty straight without them. Expect the unexpected crunch.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_Twisties_co.paa"};
+		weight = 120;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_twisties_cheese_co.paa"};
 	};
-	class Keybro_Chips_DoritosCheeseSupreme: Crackers
+	class Keybro_Chips_DoritosCheeseSupreme: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Doritos Cheese Supreme";
 		descriptionShort = "Doritos Cheese Supreme - bold cheese triangles. The only love triangle you wanted.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_DoritosCheeseSupreme.paa"};
+		weight = 300;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_doritos_cheese_supreme_co.paa"};
 	};
-
-	// --- Chocolate bars (present PAAs) ---
-
 	class Keybro_Zagorky_Crunchie: ZagorkyChocolate
 	{
 		scope = 2;
 		displayName = "Cadbury Crunchie";
 		descriptionShort = "Cadbury Crunchie - honeycomb submerged in chocolate. Crumbles in the best way.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Crunchie.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_crunchie_co.paa"};
 	};
 	class Keybro_Zagorky_Picnic: ZagorkyPeanuts
 	{
@@ -925,11 +1426,8 @@ class CfgVehicles
 		displayName = "Cadbury Picnic";
 		descriptionShort = "Cadbury Picnic - nuts, caramel, biscuit chaos in one bar. Get among it.";
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_Picnic.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_picnic_co.paa"};
 	};
-
-	// --- Aussie food & drink (batch 1) ---
-
 	class Keybro_SodaCan_XXXXBitter: SodaCan_Cola
 	{
 		scope = 2;
@@ -946,70 +1444,67 @@ class CfgVehicles
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_PureBlonde_co.paa"};
 	};
-	class Keybro_Chips_SmithsOriginal: Chips
+	class Keybro_Chips_SmithsOriginal: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Smith's Original Chips";
 		descriptionShort = "Smith's crinkle-cut Original salted potato chips made from Australian potatoes.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_smiths_original_co.paa"};
+		weight = 170;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_smiths_original_co.paa"};
 	};
-	class Keybro_Chips_RedRockDeliHoneySoy: Chips
+	class Keybro_Chips_RedRockDeliHoneySoy: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Red Rock Deli Honey Soy Chicken";
 		descriptionShort = "Red Rock Deli slow-cooked potato chips with honey soy chicken seasoning.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_redrockdeli_honeysoy_co.paa"};
+		weight = 165;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_redrockdeli_honeysoy_co.paa"};
 	};
-	class Keybro_Chips_RedRockDeliSweetChilli: Chips
+	class Keybro_Chips_RedRockDeliSweetChilli: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Red Rock Deli Sweet Chilli & Sour Cream";
 		descriptionShort = "Red Rock Deli slow-cooked potato chips with sweet chilli and sour cream seasoning.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_redrockdeli_sweetchilli_co.paa"};
+		weight = 165;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_redrockdeli_sweetchilli_co.paa"};
 	};
-	class Keybro_Chips_RedRockDeliSeaSalt: Chips
+	class Keybro_Chips_RedRockDeliSeaSalt: Keybro_ChipBag_Base
 	{
 		scope = 2;
 		displayName = "Red Rock Deli Sea Salt";
 		descriptionShort = "Red Rock Deli slow-cooked potato chips seasoned with Australian sea salt.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chips_redrockdeli_seasalt_co.paa"};
+		weight = 165;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_redrockdeli_seasalt_co.paa"};
 	};
-	class Keybro_Zagorky_MonteCarlo: ZagorkyChocolate
+	class Keybro_Zagorky_MonteCarlo: Keybro_BiscuitPacket_Base
 	{
 		scope = 2;
 		displayName = "Arnott's Monte Carlo";
 		descriptionShort = "Arnott's Monte Carlo sweet coconut biscuits with vanilla cream and raspberry jam.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_montecarlo_co.paa"};
+		weight = 250;
+		varQuantityInit = 250;
+		varQuantityMax = 250;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_montecarlo_co.paa"};
 	};
-
-	// =========================================================================
-	// SHARED BASE: WRAPPED FOOD (Raw -> Cook -> Unwrap -> Edible Pastry)
-	// Matches 1:1 with scripts/4_World Keybro_WrappedFood_Base -> Edible_Base
-	// =========================================================================
 	class Keybro_WrappedFood_Base: Edible_Base
 	{
-		scope=0;
-		debug_ItemCategory=6;
-		rotationFlags=17;
-		weight=175;
-		interactionWeight=1;
-		itemSize[]={2,2};
-		quantityBar=1;
-		varQuantityInit=200;
-		varQuantityMin=0;
-		varQuantityMax=200;
-		varTemperatureFreezePoint=-0.5;
-		varTemperatureThawPoint=-0.5;
-		varTemperatureFreezeTime=2400;
-		varTemperatureThawTime=2400;
-		varTemperatureMax=110;
-		temperaturePerQuantityWeight=2;
-		inventorySlot[]=
+		scope = 0;
+		debug_ItemCategory = 6;
+		rotationFlags = 17;
+		weight = 175;
+		interactionWeight = 1;
+		itemSize[] = {2, 2};
+		quantityBar = 1;
+		varQuantityInit = 200;
+		varQuantityMin = 0;
+		varQuantityMax = 200;
+		varTemperatureFreezePoint = -0.5;
+		varTemperatureThawPoint = -0.5;
+		varTemperatureFreezeTime = 2400;
+		varTemperatureThawTime = 2400;
+		varTemperatureMax = 110;
+		temperaturePerQuantityWeight = 2;
+		inventorySlot[] =
 		{
 			"Ingredient",
 			"DirectCookingA",
@@ -1020,21 +1515,21 @@ class CfgVehicles
 			"SmokingC",
 			"SmokingD"
 		};
-		hiddenSelections[]={"zbytek"};
+		hiddenSelections[] = {"zbytek"};
 		class DamageSystem
 		{
 			class GlobalHealth
 			{
 				class Health
 				{
-					hitpoints=60;
-					healthLevels[]=
+					hitpoints = 60;
+					healthLevels[] =
 					{
-						{1.0,{}},
-						{0.7,{}},
-						{0.5,{}},
-						{0.3,{}},
-						{0.0,{}}
+						{1.0, {"KeybrosKiwiKai\data\meat_pie.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\meat_pie.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\meat_pie_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\meat_pie_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"}}
 					};
 				};
 			};
@@ -1046,73 +1541,88 @@ class CfgVehicles
 			{
 				class Raw
 				{
-					visual_properties[]={0,0,0};
-					nutrition_properties[]={2.0,150,20,1,0,4};
-					cooking_properties[]={0,0};
+					visual_properties[] = {0, 0, 0};
+					nutrition_properties[] = {2.0, 150, 20, 1, 0, 4};
+					cooking_properties[] = {0, 0};
 				};
 				class Rotten
 				{
-					visual_properties[]={-1,-1,1};
-					nutrition_properties[]={5.0,40,10,1,0,20,1,20};
-					cooking_properties[]={0,0};
+					visual_properties[] = {-1, -1, 1};
+					nutrition_properties[] = {5.0, 40, 10, 1, 0, 20, 1, 20};
+					cooking_properties[] = {0, 0};
 				};
 				class Baked
 				{
-					visual_properties[]={0,0,0};
-					nutrition_properties[]={2.0,520,45,1,0};
-					cooking_properties[]={70,35};
+					visual_properties[] = {0, 0, 0};
+					nutrition_properties[] = {2.0, 520, 45, 1, 0};
+					cooking_properties[] = {70, 35};
 				};
 				class Boiled
 				{
-					visual_properties[]={0,0,0};
-					nutrition_properties[]={2.0,440,65,1,0};
-					cooking_properties[]={100,40};
+					visual_properties[] = {0, 0, 0};
+					nutrition_properties[] = {2.0, 440, 65, 1, 0};
+					cooking_properties[] = {100, 40};
 				};
 				class Dried
 				{
-					visual_properties[]={0,0,0};
-					nutrition_properties[]={2.5,420,15,1,0};
-					cooking_properties[]={70,95,80};
+					visual_properties[] = {0, 0, 0};
+					nutrition_properties[] = {2.5, 420, 15, 1, 0};
+					cooking_properties[] = {70, 95, 80};
 				};
 				class Burned
 				{
-					visual_properties[]={0,0,2};
-					nutrition_properties[]={4.0,90,0,1,0,16,1,7};
-					cooking_properties[]={100,30};
+					visual_properties[] = {0, 0, 2};
+					nutrition_properties[] = {4.0, 90, 0, 1, 0, 16, 1, 7};
+					cooking_properties[] = {100, 30};
 				};
 			};
 			class FoodStageTransitions: MeatStageTransitions {};
 		};
-		soundImpactType="organic";
+		soundImpactType = "organic";
 	};
-
 	class Keybro_MeatPie_Wrapped_Base: Keybro_WrappedFood_Base
 	{
-		scope=0;
-		model="KeybrosKiwiKai\data\meat_pie.p3d";
-		hiddenSelectionsTextures[]={"KeybrosKiwiKai\data\meat_pie_fourn20_co.paa"};
-		hiddenSelectionsMaterials[]=
+		scope = 0;
+		model = "KeybrosKiwiKai\data\meat_pie.p3d";
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\meat_pie_fourn20_co.paa"};
+		hiddenSelectionsMaterials[] =
 		{
 			"KeybrosKiwiKai\data\meat_pie.rvmat",
 			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
 			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
 		};
 	};
-
 	class Keybro_SausageRoll_Wrapped_Base: Keybro_WrappedFood_Base
 	{
-		scope=0;
-		model="KeybrosKiwiKai\data\sausage_roll.p3d";
-		weight=175;
-		itemSize[]={3,1};
-		varQuantityInit=180;
-		varQuantityMax=180;
-		hiddenSelectionsTextures[]={"KeybrosKiwiKai\data\sausage_roll_fourn20_co.paa"};
-		hiddenSelectionsMaterials[]=
+		scope = 0;
+		model = "KeybrosKiwiKai\data\sausage_roll.p3d";
+		weight = 175;
+		itemSize[] = {3, 1};
+		varQuantityInit = 180;
+		varQuantityMax = 180;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\sausage_roll_fourn20_co.paa"};
+		hiddenSelectionsMaterials[] =
 		{
 			"KeybrosKiwiKai\data\sausage_roll.rvmat",
 			"KeybrosKiwiKai\data\sausage_roll_damage.rvmat",
 			"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"
+		};
+		class DamageSystem: DamageSystem
+		{
+			class GlobalHealth: GlobalHealth
+			{
+				class Health: Health
+				{
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\sausage_roll.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\sausage_roll.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\sausage_roll_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\sausage_roll_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"}}
+					};
+				};
+			};
 		};
 		class Food: Food
 		{
@@ -1120,21 +1630,17 @@ class CfgVehicles
 			{
 				class Baked: Baked
 				{
-					nutrition_properties[]={2.0,460,35,1,0};
-					cooking_properties[]={70,30};
+					nutrition_properties[] = {2.0, 460, 35, 1, 0};
+					cooking_properties[] = {70, 30};
 				};
 				class Boiled: Boiled
 				{
-					nutrition_properties[]={2.0,390,55,1,0};
-					cooking_properties[]={100,35};
+					nutrition_properties[] = {2.0, 390, 55, 1, 0};
+					cooking_properties[] = {100, 35};
 				};
 			};
 		};
 	};
-
-	// =========================================================================
-	// 15 WAVE 1 WRAPPED MEAT PIES (NZ + AU)
-	// =========================================================================
 	class Keybro_MeatPie_FourN20Classic: Keybro_MeatPie_Wrapped_Base
 	{
 		scope=2;
@@ -1169,7 +1675,34 @@ class CfgVehicles
 			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
 		};
 	};
-	class Keybro_MeatPie_JimmysMinceCheese: Keybro_MeatPie_Wrapped_Base
+	class Keybro_MeatPie_Paper_Base: Keybro_MeatPie_Wrapped_Base
+	{
+		scope = 0;
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\meat_pie_paper.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_paper_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_paper_destruct.rvmat"
+		};
+		class DamageSystem: DamageSystem
+		{
+			class GlobalHealth: GlobalHealth
+			{
+				class Health: Health
+				{
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\meat_pie_paper.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\meat_pie_paper.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\meat_pie_paper_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\meat_pie_paper_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\meat_pie_paper_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_MeatPie_JimmysMinceCheese: Keybro_MeatPie_Paper_Base
 	{
 		scope=2;
 		displayName="Jimmy's Mince & Cheese Pie";
@@ -1237,7 +1770,7 @@ class CfgVehicles
 			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
 		};
 	};
-	class Keybro_MeatPie_DadsPiesSteakCheese: Keybro_MeatPie_Wrapped_Base
+	class Keybro_MeatPie_DadsPiesSteakCheese: Keybro_MeatPie_Paper_Base
 	{
 		scope=2;
 		displayName="Dad's Pies Steak & Cheese Pie";
@@ -1254,7 +1787,7 @@ class CfgVehicles
 			"KeybrosKiwiKai\data\meat_pie_paper_destruct.rvmat"
 		};
 	};
-	class Keybro_MeatPie_MaketuMinceCheese: Keybro_MeatPie_Wrapped_Base
+	class Keybro_MeatPie_MaketuMinceCheese: Keybro_MeatPie_Paper_Base
 	{
 		scope=2;
 		displayName="Maketu Pies Mince & Cheese Pie";
@@ -1271,7 +1804,7 @@ class CfgVehicles
 			"KeybrosKiwiKai\data\meat_pie_paper_destruct.rvmat"
 		};
 	};
-	class Keybro_MeatPie_KaiPaiVenison: Keybro_MeatPie_Wrapped_Base
+	class Keybro_MeatPie_KaiPaiVenison: Keybro_MeatPie_Paper_Base
 	{
 		scope=2;
 		displayName="Kai Pai Venison & Rosemary Pie";
@@ -1390,10 +1923,6 @@ class CfgVehicles
 			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
 		};
 	};
-
-	// =========================================================================
-	// 8 WAVE 1 WRAPPED SAUSAGE ROLLS (NZ + AU)
-	// =========================================================================
 	class Keybro_SausageRoll_FourN20KingSize: Keybro_SausageRoll_Wrapped_Base
 	{
 		scope=2;
@@ -1428,7 +1957,34 @@ class CfgVehicles
 			"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"
 		};
 	};
-	class Keybro_SausageRoll_DadsPies: Keybro_SausageRoll_Wrapped_Base
+	class Keybro_SausageRoll_Paper_Base: Keybro_SausageRoll_Wrapped_Base
+	{
+		scope = 0;
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\sausage_roll_paper.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_paper_damage.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_paper_destruct.rvmat"
+		};
+		class DamageSystem: DamageSystem
+		{
+			class GlobalHealth: GlobalHealth
+			{
+				class Health: Health
+				{
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\sausage_roll_paper.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\sausage_roll_paper.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\sausage_roll_paper_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\sausage_roll_paper_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\sausage_roll_paper_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_SausageRoll_DadsPies: Keybro_SausageRoll_Paper_Base
 	{
 		scope=2;
 		displayName="Dad's Pies Sausage Roll";
@@ -1445,7 +2001,7 @@ class CfgVehicles
 			"KeybrosKiwiKai\data\sausage_roll_paper_destruct.rvmat"
 		};
 	};
-	class Keybro_SausageRoll_MaketuWhoppa: Keybro_SausageRoll_Wrapped_Base
+	class Keybro_SausageRoll_MaketuWhoppa: Keybro_SausageRoll_Paper_Base
 	{
 		scope=2;
 		displayName="Maketu Pies Whoppa Sausage Roll";
@@ -1530,11 +2086,6 @@ class CfgVehicles
 			"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"
 		};
 	};
-
-	// =========================================================================
-	// SHARED BASE & ITEMS: UNWRAPPED EDIBLE PASTRY (RAW / BAKED / BURNED)
-	// Matches 1:1 with scripts/4_World Keybro_UnwrappedPastry_Base -> Edible_Base
-	// =========================================================================
 	class Keybro_UnwrappedPastry_Base: Edible_Base
 	{
 		scope=0;
@@ -1629,7 +2180,6 @@ class CfgVehicles
 		};
 		soundImpactType="organic";
 	};
-
 	class Keybro_MeatPie_Unwrapped: Keybro_UnwrappedPastry_Base
 	{
 		scope=2;
@@ -1653,7 +2203,6 @@ class CfgVehicles
 			"KeybrosKiwiKai\data\meat_pie_unwrapped_burned.rvmat"
 		};
 	};
-
 	class Keybro_SausageRoll_Unwrapped: Keybro_UnwrappedPastry_Base
 	{
 		scope=2;
@@ -1691,6 +2240,1196 @@ class CfgVehicles
 					cooking_properties[]={100,35};
 				};
 			};
+		};
+	};
+	class Keybro_SodaCan_BundabergLLB: SodaCan_Fronta
+	{
+		scope = 2;
+		displayName = "Bundaberg Lemon, Lime & Bitters";
+		descriptionShort = "Craft-brewed Bundaberg Lemon, Lime & Bitters in a chilled Aussie can.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_BundabergLLB_co.paa"};
+	};
+	class Keybro_SodaCan_BundabergPassionfruit: SodaCan_Fronta
+	{
+		scope = 2;
+		displayName = "Bundaberg Passionfruit";
+		descriptionShort = "Craft-brewed Bundaberg Passionfruit sparkling drink made with real passionfruit.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_BundabergPassionfruit_co.paa"};
+	};
+	class Keybro_SodaCan_CoopersPaleAle: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Coopers Original Pale Ale";
+		descriptionShort = "Coopers Brewery Original Pale Ale from Adelaide. Naturally conditioned, green can classic.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_CoopersPaleAle_co.paa"};
+	};
+	class Keybro_Chips_SmithsSaltVinegar: Keybro_ChipBag_Base
+	{
+		scope = 2;
+		displayName = "Smith's Salt & Vinegar Chips";
+		descriptionShort = "Smith's crinkle-cut Salt & Vinegar potato chips. Sharp enough to curl your tongue.";
+		weight = 170;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_smiths_saltvinegar_co.paa"};
+	};
+	class Keybro_Chips_SmithsBarbecue: Keybro_ChipBag_Base
+	{
+		scope = 2;
+		displayName = "Smith's Barbecue Chips";
+		descriptionShort = "Smith's crinkle-cut Barbecue potato chips made from Australian potatoes.";
+		weight = 170;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\chip_smiths_barbecue_co.paa"};
+	};
+	class Keybro_Zagorky_MintSlice: Keybro_BiscuitPacket_Base
+	{
+		scope = 2;
+		displayName = "Arnott's Mint Slice";
+		descriptionShort = "Arnott's Mint Slice dark chocolate biscuit with cool peppermint cream centre.";
+		weight = 200;
+		varQuantityInit = 200;
+		varQuantityMax = 200;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_mintslice_co.paa"};
+	};
+	class Keybro_Zagorky_SAO: Keybro_BiscuitPacket_Base
+	{
+		scope = 2;
+		displayName = "Arnott's SAO";
+		descriptionShort = "Arnott's SAO flaky savoury crackers. Ready for butter, Vegemite, or a slice of cheese and tomato.";
+		weight = 250;
+		varQuantityInit = 250;
+		varQuantityMax = 250;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_sao_co.paa"};
+	};
+	class Keybro_Zagorky_Kingston: Keybro_BiscuitPacket_Base
+	{
+		scope = 2;
+		displayName = "Arnott's Kingston";
+		descriptionShort = "Arnott's Kingston crunchy oat and coconut biscuits joined with rich chocolate cream.";
+		weight = 200;
+		varQuantityInit = 200;
+		varQuantityMax = 200;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_kingston_co.paa"};
+	};
+	class Keybro_Zagorky_DeltaCream: Keybro_BiscuitPacket_Base
+	{
+		scope = 2;
+		displayName = "Arnott's Delta Cream";
+		descriptionShort = "Arnott's Delta Cream dark chocolate biscuits with a smooth vanilla cream filling.";
+		weight = 250;
+		varQuantityInit = 250;
+		varQuantityMax = 250;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_deltacream_co.paa"};
+	};
+	class Keybro_Zagorky_TimTamDoubleCoat: Keybro_BiscuitPacket_Base
+	{
+		scope = 2;
+		displayName = "Arnott's Tim Tam Double Coat";
+		descriptionShort = "Arnott's Tim Tam Double Coat. Two malted biscuits, chocolate cream, and an extra-thick coat of milk chocolate.";
+		weight = 200;
+		varQuantityInit = 200;
+		varQuantityMax = 200;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_timtam_doublecoat_co.paa"};
+	};
+	class Keybro_Zagorky_CadburyTwirl: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Cadbury Twirl";
+		descriptionShort = "Cadbury Twirl flaky milk chocolate fingers wrapped in smooth Cadbury Dairy Milk.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_cadbury_twirl_co.paa"};
+	};
+	class Keybro_Zagorky_CadburyBoost: ZagorkyPeanuts
+	{
+		scope = 2;
+		displayName = "Cadbury Boost";
+		descriptionShort = "Cadbury Boost milk chocolate bar packed with chewy caramel and biscuit pieces.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_cadbury_boost_co.paa"};
+	};
+	class Keybro_Zagorky_DairyMilkHazelnut: Keybro_ChocBlock_Base
+	{
+		scope = 2;
+		displayName = "Cadbury Dairy Milk Hazelnut";
+		descriptionShort = "Cadbury Dairy Milk milk chocolate loaded with crunchy roasted hazelnut pieces.";
+		weight = 180;
+		varQuantityInit = 180;
+		varQuantityMax = 180;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\choc_block_cadbury_hazelnut_co.paa"};
+	};
+	class Keybro_Crackers_Jatz: Keybro_CrackerBox_Base
+	{
+		scope = 2;
+		displayName = "Arnott's Jatz Original";
+		descriptionShort = "Arnott's Jatz crisp baked savoury crackers. Essential Aussie platter fuel.";
+		weight = 225;
+		varQuantityInit = 225;
+		varQuantityMax = 225;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cracker_box_jatz_co.paa"};
+	};
+	class Keybro_Crackers_WagonWheels: Keybro_CrackerBox_Base
+	{
+		scope = 2;
+		displayName = "Arnott's Wagon Wheels";
+		descriptionShort = "Arnott's Wagon Wheels Original biscuit with fluffy marshmallow, jam, and a choc coating.";
+		weight = 190;
+		varQuantityInit = 190;
+		varQuantityMax = 190;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cracker_box_wagonwheels_co.paa"};
+	};
+	class Keybro_Crackers_TinyTeddy: Crackers
+	{
+		scope = 2;
+		displayName = "Arnott's Tiny Teddy Chocolate";
+		descriptionShort = "Arnott's Tiny Teddy Chocolate crunchy bear-shaped biscuits straight from the lunchbox.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_tinyteddy_co.paa"};
+	};
+	class Keybro_Crackers_SnakesAlive: Keybro_LollyPouch_Base
+	{
+		scope = 2;
+		displayName = "Allen's Snakes Alive";
+		descriptionShort = "Allen's Snakes Alive chewy fruit-flavoured gummy snakes. Bite the heads off first.";
+		weight = 200;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_snakesalive_co.paa"};
+	};
+	class Keybro_Crackers_AeroplaneJelly: Keybro_CrackerBox_Base
+	{
+		scope = 2;
+		displayName = "Aeroplane Jelly Raspberry";
+		descriptionShort = "Aeroplane Jelly Original Raspberry crystals. I like Aeroplane Jelly.";
+		weight = 85;
+		varQuantityInit = 85;
+		varQuantityMax = 85;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cracker_box_aeroplanejelly_co.paa"};
+	};
+	class Keybro_Crackers_DarrellLeaLiquorice: Keybro_LollyPouch_Base
+	{
+		scope = 2;
+		displayName = "Darrell Lea Soft Eating Liquorice";
+		descriptionShort = "Darrell Lea Batch 37 Fresh Soft Eating Black Liquorice made in Australia.";
+		weight = 260;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_darrelllea_liquorice_co.paa"};
+	};
+	class Keybro_Can_MiloPowder: PeachesCan
+	{
+		scope = 2;
+		displayName = "Nestle Milo Tin";
+		descriptionShort = "Classic green tin of Nestle Milo chocolate malt drink powder. Eight heaped spoonfuls minimum.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_milo_powder_co.paa"};
+	};
+	class Keybro_Can_MiloPowder_Opened: PeachesCan_Opened
+	{
+		scope = 2;
+		displayName = "Nestle Milo Tin";
+		descriptionShort = "Classic green tin of Nestle Milo chocolate malt drink powder. Eight heaped spoonfuls minimum.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_milo_powder_co.paa"};
+	};
+	class Keybro_Can_BegaPeanutButter: Keybro_SpreadJar_Closed_Base
+	{
+		scope=2;
+		displayName="Bega Crunchy Peanut Butter";
+		descriptionShort="A classic yellow-lid jar of Bega Crunchy Peanut Butter -- never oily, never dry. Twist open for serious backcountry calories.";
+		weight=445;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_bega_pb_co.paa"
+		};
+	};
+	class Keybro_Can_BegaPeanutButter_Opened: Keybro_SpreadJar_Opened_Base
+	{
+		scope=2;
+		displayName="Bega Crunchy Peanut Butter (Opened)";
+		descriptionShort="An opened jar of Bega Crunchy Peanut Butter packed with roasted peanut crunch.";
+		weight=415;
+		varQuantityInit=375;
+		varQuantityMax=375;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_bega_pb_co.paa"
+		};
+		class Nutrition
+		{
+			fullnessIndex=2.2;
+			energy=605;
+			water=5;
+			nutritionalIndex=1;
+			toxicity=0;
+		};
+	};
+	class Keybro_SodaCan_TooheysNew: SodaCan_Cola
+	{
+		scope = 2;
+		displayName = "Tooheys New";
+		descriptionShort = "Tooheys New refreshing Aussie lager since 1869. Clean, malty NSW pub classic in a 375 mL can.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\SodaCan_tooheys_new_co.paa"};
+	};
+	class Keybro_Zagorky_Flake: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Cadbury Flake";
+		descriptionShort = "Cadbury Flake - crumbliest, flakiest milk chocolate bar. Eat it over a napkin or accept defeat.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_flake_co.paa"};
+	};
+	class Keybro_Zagorky_CaramelloKoala: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Cadbury Caramello Koala";
+		descriptionShort = "Cadbury Dairy Milk Caramello Koala - smooth milk chocolate filled with gooey flowing caramel.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_caramellokoala_co.paa"};
+	};
+	class Keybro_Zagorky_VioletCrumble: ZagorkyChocolate
+	{
+		scope = 2;
+		displayName = "Violet Crumble";
+		descriptionShort = "Menz Violet Crumble - shattering honeycomb drenched in choc. It's the way it shatters that matters.";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_violetcrumble_co.paa"};
+	};
+	class Keybro_Biscuit_IcedVoVo: Keybro_BiscuitPacket_Base
+	{
+		scope = 2;
+		displayName = "Arnott's Iced VoVo";
+		descriptionShort = "Arnott's Iced VoVo wheat biscuits topped with pink fondant, raspberry jam, and coconut.";
+		weight = 210;
+		varQuantityInit = 210;
+		varQuantityMax = 210;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_icedvovo_co.paa"};
+	};
+	class Keybro_Biscuit_ScotchFinger: Keybro_BiscuitPacket_Base
+	{
+		scope = 2;
+		displayName = "Arnott's Scotch Finger";
+		descriptionShort = "Arnott's The Original Scotch Finger buttery shortbread biscuits made to snap and dunk.";
+		weight = 250;
+		varQuantityInit = 250;
+		varQuantityMax = 250;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_scotchfinger_co.paa"};
+	};
+	class Keybro_Biscuit_Gingernuts: Keybro_BiscuitPacket_Base
+	{
+		scope = 2;
+		displayName = "Griffin's Gingernuts";
+		descriptionShort = "Griffin's Gingernuts - the ultimate Kiwi dunker. Hard enough to test your molars dry.";
+		weight = 250;
+		varQuantityInit = 250;
+		varQuantityMax = 250;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_gingernuts_co.paa"};
+	};
+	class Keybro_Biscuit_CookieTime: Keybro_BiscuitPacket_Base
+	{
+		scope = 2;
+		displayName = "Cookie Time Original 9-Pack";
+		descriptionShort = "Cookie Time Original Chocolate Chunk 9-pack from Christchurch. Real chocolate chunks, real Kiwi fuel.";
+		weight = 225;
+		varQuantityInit = 225;
+		varQuantityMax = 225;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_cookietime_co.paa"};
+	};
+	class Keybro_Crackers_Jaffas: Keybro_LollyPouch_Base
+	{
+		scope = 2;
+		displayName = "RJ's Jaffas";
+		descriptionShort = "RJ's Jaffas - crisp orange-flavoured shells around dark chocolate centres. Do not roll them down Baldwin Street.";
+		weight = 150;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_jaffas_co.paa"};
+	};
+	class Keybro_Jar_Vegemite: Keybro_SpreadJar_Closed_Base
+	{
+		scope=2;
+		displayName="Vegemite";
+		descriptionShort="A yellow-lid glass jar of Vegemite -- concentrated yeast extract rich in B vitamins. Spread it thin, mate, don't eat it like Nutella.";
+		weight=380;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_vegemite_co.paa"
+		};
+	};
+	class Keybro_Jar_Vegemite_Opened: Keybro_SpreadJar_Opened_Base
+	{
+		scope=2;
+		displayName="Vegemite (Opened)";
+		descriptionShort="An opened jar of glossy black Vegemite. Salty, savoury, and aggressively Australian.";
+		weight=355;
+		varQuantityInit=220;
+		varQuantityMax=220;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_vegemite_co.paa"
+		};
+		class Nutrition
+		{
+			fullnessIndex=1.8;
+			energy=260;
+			water=-10;
+			nutritionalIndex=1;
+			toxicity=0;
+		};
+	};
+	class Keybro_Jar_MarmiteNZ: Keybro_SpreadJar_Closed_Base
+	{
+		scope=2;
+		displayName="Sanitarium Marmite";
+		descriptionShort="Proudly made in Aotearoa since 1919. A red-lid glass jar of Sanitarium Marmite -- Kiwi pantry royalty.";
+		weight=520;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_marmite_nz_co.paa"
+		};
+	};
+	class Keybro_Jar_MarmiteNZ_Opened: Keybro_SpreadJar_Opened_Base
+	{
+		scope=2;
+		displayName="Sanitarium Marmite (Opened)";
+		descriptionShort="An opened jar of New Zealand Sanitarium Marmite. Rich dark yeast extract packed with B vitamins.";
+		weight=490;
+		varQuantityInit=500;
+		varQuantityMax=500;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_marmite_nz_co.paa"
+		};
+		class Nutrition
+		{
+			fullnessIndex=1.8;
+			energy=270;
+			water=-8;
+			nutritionalIndex=1;
+			toxicity=0;
+		};
+	};
+	class Keybro_Jar_Promite: Keybro_SpreadJar_Closed_Base
+	{
+		scope=2;
+		displayName="Promite";
+		descriptionShort="A red-lid glass jar of Promite Vegetable Extract Spread -- slightly sweeter, smoother, and fiercely defended by its loyal fans.";
+		weight=410;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_promite_co.paa"
+		};
+	};
+	class Keybro_Jar_Promite_Opened: Keybro_SpreadJar_Opened_Base
+	{
+		scope=2;
+		displayName="Promite (Opened)";
+		descriptionShort="An opened jar of dark, savoury-sweet Promite Vegetable Extract Spread.";
+		weight=385;
+		varQuantityInit=290;
+		varQuantityMax=290;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_promite_co.paa"
+		};
+		class Nutrition
+		{
+			fullnessIndex=1.8;
+			energy=280;
+			water=-5;
+			nutritionalIndex=1;
+			toxicity=0;
+		};
+	};
+	class Keybro_Jar_Bonox: Keybro_SpreadJar_Closed_Base
+	{
+		scope=2;
+		displayName="Bonox Beef Extract";
+		descriptionShort="Classic Bonox concentrated beef stock extract since 1919. Stir a spoonful into hot water on a freezing Southern Alps night -- or brave it straight.";
+		weight=400;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_bonox_co.paa"
+		};
+	};
+	class Keybro_Jar_Bonox_Opened: Keybro_SpreadJar_Opened_Base
+	{
+		scope=2;
+		displayName="Bonox Beef Extract (Opened)";
+		descriptionShort="An opened glass jar of thick, savoury Bonox concentrated beef stock.";
+		weight=375;
+		varQuantityInit=230;
+		varQuantityMax=230;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\spread_jar_bonox_co.paa"
+		};
+		class Nutrition
+		{
+			fullnessIndex=1.9;
+			energy=310;
+			water=0;
+			nutritionalIndex=1;
+			toxicity=0;
+		};
+	};
+	class Keybro_FishAndChips_Wrapped: Keybro_WrappedFood_Base
+	{
+		scope=2;
+		displayName="Fish & Chips Parcel";
+		descriptionShort="A hefty Kiwi chippy parcel of battered snapper and thick-cut chips wrapped in coastal newsprint and butcher twine. Heat before unwrapping.";
+		model="KeybrosKiwiKai\data\fish_chips_parcel.p3d";
+		weight=420;
+		itemSize[]={3,2};
+		varQuantityInit=450;
+		varQuantityMin=0;
+		varQuantityMax=450;
+		varTemperatureMax=110;
+		temperaturePerQuantityWeight=3;
+		hiddenSelections[]={"zbytek"};
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\fish_chips_parcel_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\fish_chips_parcel.rvmat",
+			"KeybrosKiwiKai\data\fish_chips_parcel_damage.rvmat",
+			"KeybrosKiwiKai\data\fish_chips_parcel_destruct.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints=60;
+					healthLevels[]=
+					{
+						{1.0,{"KeybrosKiwiKai\data\fish_chips_parcel.rvmat"}},
+						{0.7,{"KeybrosKiwiKai\data\fish_chips_parcel.rvmat"}},
+						{0.5,{"KeybrosKiwiKai\data\fish_chips_parcel_damage.rvmat"}},
+						{0.3,{"KeybrosKiwiKai\data\fish_chips_parcel_damage.rvmat"}},
+						{0.0,{"KeybrosKiwiKai\data\fish_chips_parcel_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+		class Food: Food
+		{
+			class FoodStages: FoodStages
+			{
+				class Raw: Raw
+				{
+					nutrition_properties[]={2.5,240,35,1,0,4};
+					cooking_properties[]={0,0};
+				};
+				class Baked: Baked
+				{
+					// High-calorie squad meal (450g quantity -> ~1350+ kcal total when eaten hot)
+					nutrition_properties[]={2.2,680,70,1,0};
+					cooking_properties[]={70,45};
+				};
+				class Boiled: Boiled
+				{
+					nutrition_properties[]={2.2,540,95,1,0};
+					cooking_properties[]={100,45};
+				};
+				class Dried: Dried
+				{
+					nutrition_properties[]={2.6,500,20,1,0};
+					cooking_properties[]={70,110,80};
+				};
+				class Burned: Burned
+				{
+					nutrition_properties[]={4.0,110,0,1,0,16,1,7};
+					cooking_properties[]={100,35};
+				};
+			};
+		};
+	};
+	class Keybro_FishAndChips_Unwrapped: Keybro_UnwrappedPastry_Base
+	{
+		scope=2;
+		displayName="Fish & Chips";
+		descriptionShort="Piping hot beer-battered snapper fillet, golden thick-cut pub chips, and a fresh lemon wedge served in folded chippy paper. Plenty to share with the squad.";
+		model="KeybrosKiwiKai\data\fish_chips_unwrapped.p3d";
+		weight=400;
+		itemSize[]={3,2};
+		quantityBar=1;
+		varQuantityInit=450;
+		varQuantityMin=0;
+		varQuantityMax=450;
+		varTemperatureMax=110;
+		temperaturePerQuantityWeight=3;
+		hiddenSelections[]={"zbytek"};
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\fish_chips_unwrapped_raw_co.paa",
+			"KeybrosKiwiKai\data\fish_chips_unwrapped_baked_co.paa",
+			"KeybrosKiwiKai\data\fish_chips_unwrapped_burned_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\fish_chips_unwrapped_raw.rvmat",
+			"KeybrosKiwiKai\data\fish_chips_unwrapped_baked.rvmat",
+			"KeybrosKiwiKai\data\fish_chips_unwrapped_burned.rvmat"
+		};
+		class Food: Food
+		{
+			class FoodStages: FoodStages
+			{
+				class Raw: Raw
+				{
+					visual_properties[]={0,0,0};
+					nutrition_properties[]={2.5,240,35,1,0,4};
+					cooking_properties[]={0,0};
+				};
+				class Rotten: Rotten
+				{
+					visual_properties[]={-1,-1,2};
+					nutrition_properties[]={5.0,55,10,1,0,20,1,20};
+					cooking_properties[]={0,0};
+				};
+				class Baked: Baked
+				{
+					visual_properties[]={0,1,1};
+					nutrition_properties[]={2.2,680,70,1,0};
+					cooking_properties[]={70,45};
+				};
+				class Boiled: Boiled
+				{
+					visual_properties[]={0,1,1};
+					nutrition_properties[]={2.2,540,95,1,0};
+					cooking_properties[]={100,45};
+				};
+				class Dried: Dried
+				{
+					visual_properties[]={0,1,1};
+					nutrition_properties[]={2.6,500,20,1,0};
+					cooking_properties[]={70,110,80};
+				};
+				class Burned: Burned
+				{
+					visual_properties[]={0,2,2};
+					nutrition_properties[]={4.0,110,0,1,0,16,1,7};
+					cooking_properties[]={100,35};
+				};
+			};
+		};
+	};
+	class Keybro_ButcherSnag: Edible_Base
+	{
+		scope = 2;
+		displayName = "Butcher Snag";
+		descriptionShort = "A plump natural-casing thick beef butcher snag seasoned with cracked pepper. Sizzle it on a camp BBQ, cast-iron camp oven, frying pan, or stick over the embers - do not eat it raw.";
+		model = "KeybrosKiwiKai\data\butcher_snag.p3d";
+		debug_ItemCategory = 6;
+		rotationFlags = 17;
+		weight = 140;
+		interactionWeight = 1;
+		itemSize[] = {2, 1};
+		quantityBar = 1;
+		varQuantityInit = 140;
+		varQuantityMin = 0;
+		varQuantityMax = 140;
+		varTemperatureFreezePoint = -0.5;
+		varTemperatureThawPoint = -0.5;
+		varTemperatureFreezeTime = 1800;
+		varTemperatureThawTime = 1800;
+		varTemperatureMax = 115;
+		temperaturePerQuantityWeight = 2;
+		inventorySlot[] =
+		{
+			"Ingredient",
+			"DirectCookingA",
+			"DirectCookingB",
+			"DirectCookingC",
+			"DirectCookingD",
+			"SmokingA",
+			"SmokingB",
+			"SmokingC",
+			"SmokingD"
+		};
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\butcher_snag_raw_co.paa",
+			"KeybrosKiwiKai\data\butcher_snag_baked_co.paa",
+			"KeybrosKiwiKai\data\butcher_snag_burned_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\butcher_snag_raw.rvmat",
+			"KeybrosKiwiKai\data\butcher_snag_baked.rvmat",
+			"KeybrosKiwiKai\data\butcher_snag_burned.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 50;
+					healthLevels[] =
+					{
+						{1.0, {}},
+						{0.7, {}},
+						{0.5, {}},
+						{0.3, {}},
+						{0.0, {}}
+					};
+				};
+			};
+		};
+		class AnimationSources: FoodAnimationSources {};
+		class Food
+		{
+			class FoodStages
+			{
+				class Raw
+				{
+					visual_properties[] = {0, 0, 0};
+					nutrition_properties[] = {2.0, 120, 20, 1, 0, 4};
+					cooking_properties[] = {0, 0};
+				};
+				class Rotten
+				{
+					visual_properties[] = {-1, -1, 2};
+					nutrition_properties[] = {5.0, 35, 10, 1, 0, 20, 1, 20};
+					cooking_properties[] = {0, 0};
+				};
+				class Baked
+				{
+					visual_properties[] = {0, 1, 1};
+					nutrition_properties[] = {2.0, 460, 40, 1, 0};
+					cooking_properties[] = {70, 30};
+				};
+				class Boiled
+				{
+					visual_properties[] = {0, 1, 1};
+					nutrition_properties[] = {2.0, 390, 65, 1, 0};
+					cooking_properties[] = {100, 35};
+				};
+				class Dried
+				{
+					visual_properties[] = {0, 1, 1};
+					nutrition_properties[] = {2.4, 380, 12, 1, 0};
+					cooking_properties[] = {70, 90, 80};
+				};
+				class Burned
+				{
+					visual_properties[] = {0, 2, 2};
+					nutrition_properties[] = {4.0, 80, 0, 1, 0, 16, 1, 7};
+					cooking_properties[] = {100, 25};
+				};
+			};
+			class FoodStageTransitions: MeatStageTransitions {};
+		};
+		soundImpactType = "organic";
+	};
+	class Keybro_SausageSizzle: Edible_Base
+	{
+		scope = 2;
+		displayName = "Hardware Store Sausage Sizzle";
+		descriptionShort = "The weekend legend: a freshly grilled butcher snag nestled diagonally in thick soft white bread, piled high with golden caramelized onions and finished with a glossy zig-zag of tomato sauce. Pure Aotearoa comfort food.";
+		model = "KeybrosKiwiKai\data\sausage_sizzle.p3d";
+		debug_ItemCategory = 6;
+		rotationFlags = 17;
+		weight = 220;
+		interactionWeight = 1;
+		itemSize[] = {2, 2};
+		quantityBar = 1;
+		varQuantityInit = 220;
+		varQuantityMin = 0;
+		varQuantityMax = 220;
+		varTemperatureFreezePoint = -0.5;
+		varTemperatureThawPoint = -0.5;
+		varTemperatureFreezeTime = 2400;
+		varTemperatureThawTime = 2400;
+		varTemperatureMax = 95;
+		temperaturePerQuantityWeight = 2;
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\sausage_sizzle_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\sausage_sizzle.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 50;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\sausage_sizzle.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\sausage_sizzle.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\sausage_sizzle_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\sausage_sizzle_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\sausage_sizzle_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex = 1.8;
+			energy = 740;
+			water = 95;
+			nutritionalIndex = 1;
+			toxicity = 0;
+		};
+		soundImpactType = "organic";
+	};
+	class Keybro_CrateBottle_Base: SodaCan_Kvass
+	{
+		scope = 0;
+		displayName = "NZ 745ml Swappa Beer Bottle";
+		descriptionShort = "Classic 745ml New Zealand brown glass returnable swappa crate quart bottle with crimped crown cap.";
+		model = "KeybrosKiwiKai\data\nz_crate_bottle.p3d";
+		weight = 500;
+		weightPerQuantityUnit = 1.0;
+		itemSize[] = {1, 3};
+		varQuantityInit = 745;
+		varQuantityMin = 0;
+		varQuantityMax = 745;
+		varQuantityDestroyOnMin = 1;
+		destroyOnEmpty = 1;
+		quantityBar = 1;
+		isMeleeWeapon = 1;
+		rotationFlags = 17;
+		inventorySlot[] =
+		{
+			"Keybro_CrateBottle_01",
+			"Keybro_CrateBottle_02",
+			"Keybro_CrateBottle_03",
+			"Keybro_CrateBottle_04",
+			"Keybro_CrateBottle_05",
+			"Keybro_CrateBottle_06",
+			"Keybro_CrateBottle_07",
+			"Keybro_CrateBottle_08",
+			"Keybro_CrateBottle_09",
+			"Keybro_CrateBottle_10",
+			"Keybro_CrateBottle_11",
+			"Keybro_CrateBottle_12"
+		};
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\nz_crate_bottle.rvmat"
+		};
+		class Nutrition
+		{
+			fullnessIndex = 1.5;
+			energy = 180;
+			water = 420;
+			nutritionalIndex = 75;
+			toxicity = 0;
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\nz_crate_bottle.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\nz_crate_bottle.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\nz_crate_bottle_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\nz_crate_bottle_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\nz_crate_bottle_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+		soundImpactType = "glass";
+	};
+	class Keybro_CrateBottle_LionRed: Keybro_CrateBottle_Base
+	{
+		scope = 2;
+		displayName = "Lion Red 745ml Swappa Bottle";
+		descriptionShort = "745ml brown glass quart bottle of Lion Red (4.0% ABV). Brewed in New Zealand since 1907 -- malty backbone with a clean hop finish. Fits any wooden Swappa Crate.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\nz_crate_bottle_lionred_co.paa"
+		};
+	};
+	class Keybro_CrateBottle_Waikato: Keybro_CrateBottle_Base
+	{
+		scope = 2;
+		displayName = "Waikato Draught 745ml Swappa Bottle";
+		descriptionShort = "745ml brown glass quart bottle of Waikato Draught (4.0% ABV). First brewed in the 1920s -- strong malty bitter taste and iconic green label. Fits any wooden Swappa Crate.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\nz_crate_bottle_waikato_co.paa"
+		};
+	};
+	class Keybro_CrateBottle_Tui: Keybro_CrateBottle_Base
+	{
+		scope = 2;
+		displayName = "Tui 745ml Swappa Bottle";
+		descriptionShort = "745ml brown glass quart bottle of Tui East India Pale Ale (4.0% ABV). Brewed on the banks of the Mangatainoka River since 1889. Yeah right. Fits any wooden Swappa Crate.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\nz_crate_bottle_tui_co.paa"
+		};
+	};
+	class Keybro_CrateBottle_Speights: Keybro_CrateBottle_Base
+	{
+		scope = 2;
+		displayName = "Speight's Gold Medal Ale 745ml Swappa Bottle";
+		descriptionShort = "745ml brown glass quart bottle of Speight's Gold Medal Ale (4.0% ABV). Pride of the South since 1876 -- crisp Otago malt and Pacific Jade hops. Fits any wooden Swappa Crate.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\nz_crate_bottle_speights_co.paa"
+		};
+	};
+	class Keybro_CrateBottle_DBDraught: Keybro_CrateBottle_Base
+	{
+		scope = 2;
+		displayName = "DB Draught 745ml Swappa Bottle";
+		descriptionShort = "745ml brown glass quart bottle of DB Draught (4.0% ABV). New Zealand's original draught beer since 1930 -- smooth copper-gold malt character. Fits any wooden Swappa Crate.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\nz_crate_bottle_dbdraught_co.paa"
+		};
+	};
+	class Keybro_CrateBottle_DoubleBrown: Keybro_CrateBottle_Base
+	{
+		scope = 2;
+		displayName = "Double Brown 745ml Swappa Bottle";
+		descriptionShort = "745ml brown glass quart bottle of Double Brown (4.0% ABV). Classic Kiwi DoBro naturally fermented bitter beer -- no frills, straight from the crate.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\nz_crate_bottle_doublebrown_co.paa"
+		};
+	};
+	class Keybro_CrateBottle_LionBrown: Keybro_CrateBottle_Base
+	{
+		scope = 2;
+		displayName = "Lion Brown 745ml Swappa Bottle";
+		descriptionShort = "745ml brown glass quart bottle of Lion Brown (4.0% ABV). Known as 'The Brown Bomber' since the 1940s -- nutty, biscuity full-bodied NZ draught ale. Fits any wooden Swappa Crate.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\nz_crate_bottle_lionbrown_co.paa"
+		};
+	};
+	class Keybro_CrateBottle_ExportGold: Keybro_CrateBottle_Base
+	{
+		scope = 2;
+		displayName = "Export Gold 745ml Swappa Bottle";
+		descriptionShort = "745ml brown glass quart bottle of DB Export Gold Classic Lager (4.0% ABV). Crisp, full-flavoured Kiwi golden lager best served ice cold. Fits any wooden Swappa Crate.";
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\nz_crate_bottle_exportgold_co.paa"
+		};
+	};
+	class Keybro_Bakery_Base: Edible_Base
+	{
+		scope = 0;
+		debug_ItemCategory = 6;
+		rotationFlags = 17;
+		interactionWeight = 1;
+		itemSize[] = {2, 2};
+		quantityBar = 1;
+		varQuantityMin = 0;
+		varTemperatureFreezePoint = -0.5;
+		varTemperatureThawPoint = -0.5;
+		varTemperatureFreezeTime = 2400;
+		varTemperatureThawTime = 2400;
+		varTemperatureMax = 75;
+		temperaturePerQuantityWeight = 2;
+		hiddenSelections[] = {"camoGround"};
+		soundImpactType = "organic";
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{1.0, {}},
+						{0.7, {}},
+						{0.5, {}},
+						{0.3, {}},
+						{0.0, {}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_Bakery_Lamington_Chocolate: Keybro_Bakery_Base
+	{
+		scope = 2;
+		displayName = "Chocolate Lamington";
+		descriptionShort = "A classic square vanilla sponge cake dipped in dark chocolate, generously rolled in desiccated coconut, and split with fresh whipped cream and a peek of raspberry jam on bakery greaseproof paper.";
+		model = "KeybrosKiwiKai\data\lamington.p3d";
+		weight = 140;
+		itemSize[] = {2, 2};
+		varQuantityInit = 140;
+		varQuantityMax = 140;
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\lamington_chocolate_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\lamington.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\lamington.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\lamington.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\lamington_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\lamington_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\lamington_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex = 1.6;
+			energy = 420;
+			water = 15;
+			nutritionalIndex = 1;
+			toxicity = 0;
+		};
+	};
+	class Keybro_Bakery_Lamington_Raspberry: Keybro_Bakery_Base
+	{
+		scope = 2;
+		displayName = "Raspberry Lamington";
+		descriptionShort = "A nostalgic Kiwi pink bakery lamington: light sponge soaked in raspberry jelly, rolled in snowy desiccated coconut, and filled with a generous ribbon of whipped cream on greaseproof paper.";
+		model = "KeybrosKiwiKai\data\lamington.p3d";
+		weight = 140;
+		itemSize[] = {2, 2};
+		varQuantityInit = 140;
+		varQuantityMax = 140;
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\lamington_raspberry_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\lamington.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\lamington.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\lamington.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\lamington_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\lamington_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\lamington_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex = 1.6;
+			energy = 410;
+			water = 20;
+			nutritionalIndex = 1;
+			toxicity = 0;
+		};
+	};
+	class Keybro_Bakery_Pavlova: Keybro_Bakery_Base
+	{
+		scope = 2;
+		displayName = "Pavlova Slice";
+		descriptionShort = "An iconic wedge of crisp cracked-crust white meringue with a soft marshmallow centre, crowned with swirled whipped cream, fresh green kiwifruit slices, and ripe halved strawberries on a scalloped paper doily. Do not start the Trans-Tasman argument.";
+		model = "KeybrosKiwiKai\data\pavlova_slice.p3d";
+		weight = 160;
+		itemSize[] = {2, 2};
+		varQuantityInit = 160;
+		varQuantityMax = 160;
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\pavlova_slice_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\pavlova_slice.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 35;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\pavlova_slice.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\pavlova_slice.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\pavlova_slice_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\pavlova_slice_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\pavlova_slice_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex = 1.5;
+			energy = 460;
+			water = 65;
+			nutritionalIndex = 1;
+			toxicity = 0;
+		};
+	};
+	class Keybro_Bakery_Afghan: Keybro_Bakery_Base
+	{
+		scope = 2;
+		displayName = "Afghan Biscuits";
+		descriptionShort = "A bakery pair of chunky rustic dark-chocolate cornflake biscuits topped with a glossy swirl of rich chocolate icing and a whole toasted walnut half pressed into the centre. Pure Aotearoa smoko fuel.";
+		model = "KeybrosKiwiKai\data\afghan_biscuit.p3d";
+		weight = 130;
+		itemSize[] = {2, 1};
+		varQuantityInit = 130;
+		varQuantityMax = 130;
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\afghan_biscuit_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\afghan_biscuit.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 45;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\afghan_biscuit.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\afghan_biscuit.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\afghan_biscuit_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\afghan_biscuit_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\afghan_biscuit_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex = 1.8;
+			energy = 510;
+			water = -5;
+			nutritionalIndex = 1;
+			toxicity = 0;
+		};
+	};
+	class Keybro_Bakery_CustardSquare_Passionfruit: Keybro_Bakery_Base
+	{
+		scope = 2;
+		displayName = "Passionfruit Custard Square";
+		descriptionShort = "A towering Kiwi bakery custard square: crisp golden flaky puff-pastry top and bottom sandwiching a thick slab of creamy vanilla custard, finished with glossy passionfruit-seed yellow icing. Guaranteed to explode cleanly on the first bite.";
+		model = "KeybrosKiwiKai\data\custard_square.p3d";
+		weight = 185;
+		itemSize[] = {2, 2};
+		varQuantityInit = 185;
+		varQuantityMax = 185;
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\custard_square_passionfruit_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\custard_square.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\custard_square.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\custard_square.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\custard_square_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\custard_square_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\custard_square_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex = 1.9;
+			energy = 540;
+			water = 45;
+			nutritionalIndex = 1;
+			toxicity = 0;
+		};
+	};
+	class Keybro_Bakery_CustardSquare_Pink: Keybro_Bakery_Base
+	{
+		scope = 2;
+		displayName = "Pink Custard Square";
+		descriptionShort = "A classic corner-bakery custard square with crisp laminated puff pastry, a hefty block of smooth pale-yellow vanilla custard, and glossy nostalgic pink fondant icing on greaseproof paper.";
+		model = "KeybrosKiwiKai\data\custard_square.p3d";
+		weight = 185;
+		itemSize[] = {2, 2};
+		varQuantityInit = 185;
+		varQuantityMax = 185;
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiKai\data\custard_square_pink_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiKai\data\custard_square.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\custard_square.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\custard_square.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\custard_square_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\custard_square_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\custard_square_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex = 1.9;
+			energy = 535;
+			water = 45;
+			nutritionalIndex = 1;
+			toxicity = 0;
 		};
 	};
 };
