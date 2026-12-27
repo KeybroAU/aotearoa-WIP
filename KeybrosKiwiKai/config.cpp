@@ -106,11 +106,36 @@ class CfgPatches
 			"Keybro_Chips_RedRockDeliHoneySoy",
 			"Keybro_Chips_RedRockDeliSweetChilli",
 			"Keybro_Chips_RedRockDeliSeaSalt",
-			"Keybro_Zagorky_MonteCarlo"
+			"Keybro_Zagorky_MonteCarlo",
+			"Keybro_MeatPie_FourN20Classic",
+			"Keybro_MeatPie_WestieMinceCheese",
+			"Keybro_MeatPie_JimmysMinceCheese",
+			"Keybro_MeatPie_BigBenMinceCheese",
+			"Keybro_MeatPie_BigBenSteakCheese",
+			"Keybro_MeatPie_BigBenXXLButterChicken",
+			"Keybro_MeatPie_DadsPiesSteakCheese",
+			"Keybro_MeatPie_MaketuMinceCheese",
+			"Keybro_MeatPie_KaiPaiVenison",
+			"Keybro_MeatPie_FourN20AngusBeef",
+			"Keybro_MeatPie_FourN20AngusCheeseBacon",
+			"Keybro_MeatPie_MrsMacsFamousBeef",
+			"Keybro_MeatPie_MrsMacsChilliBeefCheese",
+			"Keybro_MeatPie_BalfoursSquareBeef",
+			"Keybro_MeatPie_VilisBeef",
+			"Keybro_SausageRoll_FourN20KingSize",
+			"Keybro_SausageRoll_BigBenOriginal",
+			"Keybro_SausageRoll_DadsPies",
+			"Keybro_SausageRoll_MaketuWhoppa",
+			"Keybro_SausageRoll_MrsMacsGiant",
+			"Keybro_SausageRoll_MrsMacsBaconCheese",
+			"Keybro_SausageRoll_FourN20HungryManCheeseBacon",
+			"Keybro_SausageRoll_BalfoursGiant",
+			"Keybro_MeatPie_Unwrapped",
+			"Keybro_SausageRoll_Unwrapped"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
-		requiredAddons[] = {"DZ_Data", "DZ_Gear_Food", "DZ_Gear_Drinks"};
+		requiredAddons[] = {"DZ_Data", "DZ_Gear_Food", "DZ_Gear_Drinks", "DZ_Scripts"};
 	};
 };
 
@@ -134,8 +159,12 @@ class CfgMods
 	};
 };
 
+class MeatStageTransitions;
+class FoodAnimationSources;
+
 class CfgVehicles
 {
+	class Edible_Base;
 	class SodaCan_Cola;
 	class SodaCan_Fronta;
 	class SodaCan_Kvass;
@@ -958,4 +987,710 @@ class CfgVehicles
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_montecarlo_co.paa"};
 	};
 
+	// =========================================================================
+	// SHARED BASE: WRAPPED FOOD (Raw -> Cook -> Unwrap -> Edible Pastry)
+	// Matches 1:1 with scripts/4_World Keybro_WrappedFood_Base -> Edible_Base
+	// =========================================================================
+	class Keybro_WrappedFood_Base: Edible_Base
+	{
+		scope=0;
+		debug_ItemCategory=6;
+		rotationFlags=17;
+		weight=175;
+		interactionWeight=1;
+		itemSize[]={2,2};
+		quantityBar=1;
+		varQuantityInit=200;
+		varQuantityMin=0;
+		varQuantityMax=200;
+		varTemperatureFreezePoint=-0.5;
+		varTemperatureThawPoint=-0.5;
+		varTemperatureFreezeTime=2400;
+		varTemperatureThawTime=2400;
+		varTemperatureMax=110;
+		temperaturePerQuantityWeight=2;
+		inventorySlot[]=
+		{
+			"Ingredient",
+			"DirectCookingA",
+			"DirectCookingB",
+			"DirectCookingC",
+			"SmokingA",
+			"SmokingB",
+			"SmokingC",
+			"SmokingD"
+		};
+		hiddenSelections[]={"zbytek"};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints=60;
+					healthLevels[]=
+					{
+						{1.0,{}},
+						{0.7,{}},
+						{0.5,{}},
+						{0.3,{}},
+						{0.0,{}}
+					};
+				};
+			};
+		};
+		class AnimationSources: FoodAnimationSources {};
+		class Food
+		{
+			class FoodStages
+			{
+				class Raw
+				{
+					visual_properties[]={0,0,0};
+					nutrition_properties[]={2.0,150,20,1,0,4};
+					cooking_properties[]={0,0};
+				};
+				class Rotten
+				{
+					visual_properties[]={-1,-1,1};
+					nutrition_properties[]={5.0,40,10,1,0,20,1,20};
+					cooking_properties[]={0,0};
+				};
+				class Baked
+				{
+					visual_properties[]={0,0,0};
+					nutrition_properties[]={2.0,520,45,1,0};
+					cooking_properties[]={70,35};
+				};
+				class Boiled
+				{
+					visual_properties[]={0,0,0};
+					nutrition_properties[]={2.0,440,65,1,0};
+					cooking_properties[]={100,40};
+				};
+				class Dried
+				{
+					visual_properties[]={0,0,0};
+					nutrition_properties[]={2.5,420,15,1,0};
+					cooking_properties[]={70,95,80};
+				};
+				class Burned
+				{
+					visual_properties[]={0,0,2};
+					nutrition_properties[]={4.0,90,0,1,0,16,1,7};
+					cooking_properties[]={100,30};
+				};
+			};
+			class FoodStageTransitions: MeatStageTransitions {};
+		};
+		soundImpactType="organic";
+	};
+
+	class Keybro_MeatPie_Wrapped_Base: Keybro_WrappedFood_Base
+	{
+		scope=0;
+		model="KeybrosKiwiKai\data\meat_pie.p3d";
+		hiddenSelectionsTextures[]={"KeybrosKiwiKai\data\meat_pie_fourn20_co.paa"};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+
+	class Keybro_SausageRoll_Wrapped_Base: Keybro_WrappedFood_Base
+	{
+		scope=0;
+		model="KeybrosKiwiKai\data\sausage_roll.p3d";
+		weight=175;
+		itemSize[]={3,1};
+		varQuantityInit=180;
+		varQuantityMax=180;
+		hiddenSelectionsTextures[]={"KeybrosKiwiKai\data\sausage_roll_fourn20_co.paa"};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_damage.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"
+		};
+		class Food: Food
+		{
+			class FoodStages: FoodStages
+			{
+				class Baked: Baked
+				{
+					nutrition_properties[]={2.0,460,35,1,0};
+					cooking_properties[]={70,30};
+				};
+				class Boiled: Boiled
+				{
+					nutrition_properties[]={2.0,390,55,1,0};
+					cooking_properties[]={100,35};
+				};
+			};
+		};
+	};
+
+	// =========================================================================
+	// 15 WAVE 1 WRAPPED MEAT PIES (NZ + AU)
+	// =========================================================================
+	class Keybro_MeatPie_FourN20Classic: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Four'N Twenty Classic Meat Pie";
+		descriptionShort="An iconic Aussie Four'N Twenty Classic Meat Pie sealed in flow-wrap. Heat it up before unwrapping.";
+		weight=175;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_fourn20_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_WestieMinceCheese: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Westie Mince & Cheese Pie";
+		descriptionShort="A classic La Baguette Westie Mince & Cheese Pie from Aotearoa. Needs heating before you unwrap and tuck in.";
+		weight=170;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_westie_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_JimmysMinceCheese: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Jimmy's Mince & Cheese Pie";
+		descriptionShort="Roxburgh's legendary Jimmy's Mince & Cheese Pie in its signature paper bag. Cook it hot, then unwrap.";
+		weight=170;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_jimmys_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_paper.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_paper_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_paper_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_BigBenMinceCheese: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Big Ben Classic Mince & Cheese Pie";
+		descriptionShort="A Kiwi dairy staple: Big Ben Classic Mince & Cheese Pie. Cook before unwrapping.";
+		weight=170;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_bigben_mince_cheese_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_BigBenSteakCheese: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Big Ben Classic Steak & Cheese Pie";
+		descriptionShort="A Big Ben Classic Steak & Cheese Pie wrapped fresh for the pie warmer. Heat before unwrapping.";
+		weight=170;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_bigben_steak_cheese_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_BigBenXXLButterChicken: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Big Ben XXL Butter Chicken Pie";
+		descriptionShort="A hefty 210g Big Ben XXL Creamy Butter Chicken Pie. Cook thoroughly before unwrapping.";
+		weight=210;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_bigben_xxl_butter_chicken_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_DadsPiesSteakCheese: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Dad's Pies Steak & Cheese Pie";
+		descriptionShort="A Kiwi favourite Dad's Pies Steak & Cheese Pie in its signature kraft-and-blue bag. Heat before unwrapping.";
+		weight=180;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_dadspies_steak_cheese_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_paper.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_paper_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_paper_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_MaketuMinceCheese: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Maketu Pies Mince & Cheese Pie";
+		descriptionShort="Bay of Plenty's iconic Maketu Pies Mince & Cheese Pie in a white paper bag. Heat before unwrapping.";
+		weight=200;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_maketu_mince_cheese_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_paper.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_paper_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_paper_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_KaiPaiVenison: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Kai Pai Venison & Rosemary Pie";
+		descriptionShort="Wanaka's boutique Kai Pai Venison & Rosemary Pie. Cook until piping hot, then unwrap.";
+		weight=200;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_kaipai_venison_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_paper.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_paper_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_paper_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_FourN20AngusBeef: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Four'N Twenty Chunky Angus Beef Pie";
+		descriptionShort="A hearty Four'N Twenty Chunky Slow-Cooked Angus Beef Pie. Heat before unwrapping.";
+		weight=200;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_fourn20_angus_beef_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_FourN20AngusCheeseBacon: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Four'N Twenty Angus Beef, Cheese & Bacon Pie";
+		descriptionShort="A rich Four'N Twenty Chunky Angus Beef, Cheese & Bacon Pie. Heat before unwrapping.";
+		weight=200;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_fourn20_angus_cheese_bacon_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_MrsMacsFamousBeef: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Mrs Mac's Famous Beef Pie";
+		descriptionShort="If it's not a Mrs Mac's, take it back! Servo classic Famous Beef Pie. Cook before unwrapping.";
+		weight=175;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_mrsmacs_famous_beef_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_MrsMacsChilliBeefCheese: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Mrs Mac's Chilli Beef & Cheese Pie";
+		descriptionShort="A fiery Mrs Mac's Chilli Beef & Cheese Pie sealed in black servo wrap. Heat before unwrapping.";
+		weight=175;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_mrsmacs_chilli_beef_cheese_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_BalfoursSquareBeef: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Balfours Traditional Square Meat Pie";
+		descriptionShort="South Australia's famous Balfours Traditional Square Meat Pie in purple wrap. Cook before unwrapping.";
+		weight=175;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_balfours_square_beef_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+	class Keybro_MeatPie_VilisBeef: Keybro_MeatPie_Wrapped_Base
+	{
+		scope=2;
+		displayName="Vili's Family Bakery Beef Pie";
+		descriptionShort="Adelaide icon Vili's Family Bakery Beef Pie in blue-and-red wrap. Cook before unwrapping.";
+		weight=160;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_vilis_beef_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_damage.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_destruct.rvmat"
+		};
+	};
+
+	// =========================================================================
+	// 8 WAVE 1 WRAPPED SAUSAGE ROLLS (NZ + AU)
+	// =========================================================================
+	class Keybro_SausageRoll_FourN20KingSize: Keybro_SausageRoll_Wrapped_Base
+	{
+		scope=2;
+		displayName="Four'N Twenty King Size Sausage Roll";
+		descriptionShort="An iconic Four'N Twenty King Size Sausage Roll sealed in clear flow-wrap. Heat it up before unwrapping.";
+		weight=180;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_fourn20_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_damage.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"
+		};
+	};
+	class Keybro_SausageRoll_BigBenOriginal: Keybro_SausageRoll_Wrapped_Base
+	{
+		scope=2;
+		displayName="Big Ben Classic Original Sausage Roll";
+		descriptionShort="A classic NZ Big Ben Original Sausage Roll straight from the dairy chiller. Cook before unwrapping.";
+		weight=130;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_bigben_original_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_damage.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"
+		};
+	};
+	class Keybro_SausageRoll_DadsPies: Keybro_SausageRoll_Wrapped_Base
+	{
+		scope=2;
+		displayName="Dad's Pies Sausage Roll";
+		descriptionShort="A Dad's Pies Sausage Roll in its signature kraft-and-blue wrapper. Heat before unwrapping.";
+		weight=120;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_dadspies_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_paper.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_paper_damage.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_paper_destruct.rvmat"
+		};
+	};
+	class Keybro_SausageRoll_MaketuWhoppa: Keybro_SausageRoll_Wrapped_Base
+	{
+		scope=2;
+		displayName="Maketu Pies Whoppa Sausage Roll";
+		descriptionShort="A massive 200g Maketu Pies Whoppa Sausage Roll in a crisp white paper bag. Heat before unwrapping.";
+		weight=200;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_maketu_whoppa_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_paper.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_paper_damage.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_paper_destruct.rvmat"
+		};
+	};
+	class Keybro_SausageRoll_MrsMacsGiant: Keybro_SausageRoll_Wrapped_Base
+	{
+		scope=2;
+		displayName="Mrs Mac's Giant Sausage Roll";
+		descriptionShort="An Aussie servo staple: Mrs Mac's Giant Sausage Roll in black foil wrap. Cook before unwrapping.";
+		weight=175;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_mrsmacs_giant_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_damage.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"
+		};
+	};
+	class Keybro_SausageRoll_MrsMacsBaconCheese: Keybro_SausageRoll_Wrapped_Base
+	{
+		scope=2;
+		displayName="Mrs Mac's Bacon & Cheese Roll";
+		descriptionShort="A savoury Mrs Mac's Bacon & Cheese Sausage Roll. Heat before unwrapping.";
+		weight=140;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_mrsmacs_bacon_cheese_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_damage.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"
+		};
+	};
+	class Keybro_SausageRoll_FourN20HungryManCheeseBacon: Keybro_SausageRoll_Wrapped_Base
+	{
+		scope=2;
+		displayName="Four'N Twenty Hungry Man Cheese & Bacon Roll";
+		descriptionShort="A colossal 280g Four'N Twenty Hungry Man Cheese & Bacon Sausage Roll. Heat thoroughly before unwrapping.";
+		weight=280;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_fourn20_hungryman_cheese_bacon_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_damage.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"
+		};
+	};
+	class Keybro_SausageRoll_BalfoursGiant: Keybro_SausageRoll_Wrapped_Base
+	{
+		scope=2;
+		displayName="Balfours Traditional Giant Sausage Roll";
+		descriptionShort="South Australia's Balfours Traditional Giant Sausage Roll in purple wrap. Cook before unwrapping.";
+		weight=150;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_balfours_giant_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_damage.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_destruct.rvmat"
+		};
+	};
+
+	// =========================================================================
+	// SHARED BASE & ITEMS: UNWRAPPED EDIBLE PASTRY (RAW / BAKED / BURNED)
+	// Matches 1:1 with scripts/4_World Keybro_UnwrappedPastry_Base -> Edible_Base
+	// =========================================================================
+	class Keybro_UnwrappedPastry_Base: Edible_Base
+	{
+		scope=0;
+		debug_ItemCategory=6;
+		rotationFlags=17;
+		weight=170;
+		interactionWeight=1;
+		itemSize[]={2,2};
+		quantityBar=1;
+		varQuantityInit=200;
+		varQuantityMin=0;
+		varQuantityMax=200;
+		varTemperatureFreezePoint=-0.5;
+		varTemperatureThawPoint=-0.5;
+		varTemperatureFreezeTime=2400;
+		varTemperatureThawTime=2400;
+		varTemperatureMax=110;
+		temperaturePerQuantityWeight=2;
+		inventorySlot[]=
+		{
+			"Ingredient",
+			"DirectCookingA",
+			"DirectCookingB",
+			"DirectCookingC",
+			"SmokingA",
+			"SmokingB",
+			"SmokingC",
+			"SmokingD"
+		};
+		hiddenSelections[]={"zbytek"};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints=50;
+					healthLevels[]=
+					{
+						{1.0,{}},
+						{0.7,{}},
+						{0.5,{}},
+						{0.3,{}},
+						{0.0,{}}
+					};
+				};
+			};
+		};
+		class AnimationSources: FoodAnimationSources {};
+		class Food
+		{
+			class FoodStages
+			{
+				class Raw
+				{
+					visual_properties[]={0,0,0};
+					nutrition_properties[]={2.0,150,20,1,0,4};
+					cooking_properties[]={0,0};
+				};
+				class Rotten
+				{
+					visual_properties[]={-1,-1,2};
+					nutrition_properties[]={5.0,40,10,1,0,20,1,20};
+					cooking_properties[]={0,0};
+				};
+				class Baked
+				{
+					visual_properties[]={0,1,1};
+					nutrition_properties[]={2.0,520,45,1,0};
+					cooking_properties[]={70,35};
+				};
+				class Boiled
+				{
+					visual_properties[]={0,1,1};
+					nutrition_properties[]={2.0,440,65,1,0};
+					cooking_properties[]={100,40};
+				};
+				class Dried
+				{
+					visual_properties[]={0,1,1};
+					nutrition_properties[]={2.5,420,15,1,0};
+					cooking_properties[]={70,95,80};
+				};
+				class Burned
+				{
+					visual_properties[]={0,2,2};
+					nutrition_properties[]={4.0,90,0,1,0,16,1,7};
+					cooking_properties[]={100,30};
+				};
+			};
+			class FoodStageTransitions: MeatStageTransitions {};
+		};
+		soundImpactType="organic";
+	};
+
+	class Keybro_MeatPie_Unwrapped: Keybro_UnwrappedPastry_Base
+	{
+		scope=2;
+		displayName="Meat Pie";
+		descriptionShort="A freshly unwrapped flaky bakery meat pie with a golden scalloped crust. Always blow on the pie!";
+		model="KeybrosKiwiKai\data\meat_pie_unwrapped.p3d";
+		weight=170;
+		itemSize[]={2,2};
+		varQuantityInit=200;
+		varQuantityMax=200;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_unwrapped_raw_co.paa",
+			"KeybrosKiwiKai\data\meat_pie_unwrapped_baked_co.paa",
+			"KeybrosKiwiKai\data\meat_pie_unwrapped_burned_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\meat_pie_unwrapped_raw.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_unwrapped_baked.rvmat",
+			"KeybrosKiwiKai\data\meat_pie_unwrapped_burned.rvmat"
+		};
+	};
+
+	class Keybro_SausageRoll_Unwrapped: Keybro_UnwrappedPastry_Base
+	{
+		scope=2;
+		displayName="Sausage Roll";
+		descriptionShort="A freshly unwrapped flaky puff-pastry sausage roll packed with seasoned minced beef.";
+		model="KeybrosKiwiKai\data\sausage_roll_unwrapped.p3d";
+		weight=160;
+		itemSize[]={3,1};
+		varQuantityInit=180;
+		varQuantityMax=180;
+		hiddenSelectionsTextures[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_unwrapped_raw_co.paa",
+			"KeybrosKiwiKai\data\sausage_roll_unwrapped_baked_co.paa",
+			"KeybrosKiwiKai\data\sausage_roll_unwrapped_burned_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"KeybrosKiwiKai\data\sausage_roll_unwrapped_raw.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_unwrapped_baked.rvmat",
+			"KeybrosKiwiKai\data\sausage_roll_unwrapped_burned.rvmat"
+		};
+		class Food: Food
+		{
+			class FoodStages: FoodStages
+			{
+				class Baked: Baked
+				{
+					nutrition_properties[]={2.0,460,35,1,0};
+					cooking_properties[]={70,30};
+				};
+				class Boiled: Boiled
+				{
+					nutrition_properties[]={2.0,390,55,1,0};
+					cooking_properties[]={100,35};
+				};
+			};
+		};
+	};
 };
