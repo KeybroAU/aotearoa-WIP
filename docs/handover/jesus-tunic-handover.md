@@ -1,12 +1,13 @@
 # MerkGod Jesus tunic handover
 
-Updated 2026-12-27 6:10 PM Brisbane.
+Updated 2026-12-27 6:32 PM Brisbane.
 
-## Current status (27 Dec, 6:10 PM Brisbane)
+## Current status (27 Dec, 6:32 PM Brisbane)
 1. **`v11` (boots ground/inventory preview direction fix on `jesus_boots_g.p3d` only) — LIVE on Steam Workshop [`3861587819`](https://steamcommunity.com/sharedfiles/filedetails/?id=3861587819) (`ManifestID 4832958850036931572`)**:
    - Updated ONLY `MerkGodTunicTest\data\jesus_boots_g.p3d` (`7,920,023` B, SHA-256 `67EB312FAFA905043A7754BF6DE2804D8718957F8C128AF24390063ECDE85694`): rotated 180° around Y across all 9 LODs so toes/laces face `+Z`, and Memory LOD `invview` set to front-3/4 elevated camera eye `(0.344, 0.413, 0.416)` matching vanilla DayZ ground boots. All other 16 `.p3d`s, `config.cpp`, `model.cfg`, `types.xml`, `.paa`s, and `.rvmat`s untouched.
    - **Verification (`v11`)**: `binarize.exe` 0 errors / 0 bad warnings / 0 `inf`/`-nan`; `texHeaders.bin` (17 headers, `3,609` B); PBO `52,911,677` B, SHA-256 `3A34142A9492A12465279DE03EF735A28B806DA77B7C3D45E54AADAE51E0B876`, `DSCheckSignatures OK` across pack/publish/`DayZServer`; full LZO1X ODOL v56 verification passed **17 / 17** packed models (`jesus_boots_g.p3d` `LOD0 = 13,610`, `Mem1e15 = OK`, `invview = (0.344, 0.413, 0.416)`, zero regressions on the other 16 models).
-   - **Server & Workshop (`v11`)**: Synced to `DayZServer\@MerkGodTunicTest`; Steam Workshop `3861587819` live at `ManifestID 4832958850036931572` (`52,917,881` B, Public, tags/cover/4 gallery images intact, concise 1,799-char human BBCode description).
+   - **Server & Workshop (`v11`)**: Synced to `DayZServer\@MerkGodTunicTest`; Steam Workshop `3861587819` live at `ManifestID 4832958850036931572` (`52,917,881` B, Public, tags `Mod,Character,Equipment`, cover intact, concise 1,799-char human BBCode description).
+   - **Refreshed Workshop Gallery (27 Dec, 6:31 PM Brisbane, metadata-only)**: Added 5 new verified showcase JPGs (`gallery_ingame_boots_clean.jpg`, `gallery_ingame_sandals_clean.jpg` — both cleanly cropped around the character with zero UI panels/tooltips — plus `gallery_kilt_showcase.jpg`, `gallery_boots_showcase.jpg`, `gallery_sandals_showcase.jpg`, archived in `media/jesus-tunic/workshop-gallery-v11/`) alongside the 4 existing robe/vest/sombrero showcase images (**9 total gallery previews** + cover, `ManifestID 4832958850036931572` untouched).
 2. **`v10` (9-item `MerkGodTunicTest` pack: adds `MerkGod_Boots` tall distressed leather boots & `MerkGod_Sandals` weathered leather Jesus sandals) — superseded by `v11` above**:
    - **New 8th & 9th spawn classes** (all 7 existing `v9` items untouched; `"DZ_Characters_Shoes"` added to `requiredAddons[]`):
      - `MerkGod_Boots` (`"MerkGod Distressed Leather Boots"`, inherits `MilitaryBoots_ColorBase`, `Feet` slot, `itemSize[] = {4, 4}`, `weight = 1100`, `heatIsolation = 0.7`, vanilla boot `GlobalArmor` + knife slot + `DamageSystem` `healthLevels` -> `jesus_boots*.rvmat`). Uses `jesus_boots_{m,f,g}.p3d`, 4 PBR `.paa` maps (`jesus_boots_{co,nohq,smdi,as}.paa`), and 3 `.rvmat`s (`jesus_boots{,_damage,_destruct}.rvmat`), merged cleanly into `MerkGodTunicTest\data\model.cfg`.
