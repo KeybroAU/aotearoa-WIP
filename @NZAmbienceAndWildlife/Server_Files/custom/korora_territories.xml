@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<territory-type>
+	<!-- 1. Kamenka West Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="1550" z="1980" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="1630" z="2010" r="80" />
+	</territory>
+	<!-- 2. Kamenka East Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="2180" z="1960" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="2260" z="1980" r="80" />
+	</territory>
+	<!-- 3. Komarovo West Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="2780" z="1940" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="2860" z="1960" r="80" />
+	</territory>
+	<!-- 4. Komarovo East Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="3450" z="2080" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="3530" z="2100" r="80" />
+	</territory>
+	<!-- 5. Balota West Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="4150" z="2190" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="4230" z="2210" r="80" />
+	</territory>
+	<!-- 6. Balota Airfield Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="4850" z="2150" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="4930" z="2170" r="80" />
+	</territory>
+	<!-- 7. Cherno West Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="5520" z="1980" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="5600" z="2000" r="80" />
+	</territory>
+	<!-- 8. Cherno Harbor Coast -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="6220" z="2030" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="6300" z="2060" r="80" />
+	</territory>
+	<!-- 9. Cherno East Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="6920" z="2420" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="7000" z="2460" r="80" />
+	</territory>
+	<!-- 10. Prigorodki West Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="7450" z="2620" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="7530" z="2650" r="80" />
+	</territory>
+	<!-- 11. Prigorodki East Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="8050" z="2730" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="8120" z="2710" r="80" />
+	</territory>
+	<!-- 12. Cap Golova West Cove -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="8360" z="2380" r="90" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="8430" z="2410" r="75" />
+	</territory>
+	<!-- 13. Cap Golova East Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="8850" z="2090" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="8930" z="2060" r="80" />
+	</territory>
+	<!-- 14. Drakon West Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="9380" z="1830" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="9460" z="1810" r="80" />
+	</territory>
+	<!-- 15. Elektro West Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="9850" z="1740" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="9930" z="1730" r="80" />
+	</territory>
+	<!-- 16. Elektro Harbor Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="10350" z="1680" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="10430" z="1740" r="80" />
+	</territory>
+	<!-- 17. Elektro East Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="10780" z="2210" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="10850" z="2290" r="80" />
+	</territory>
+	<!-- 18. Otmel Cove Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="11150" z="2690" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="11230" z="2750" r="80" />
+	</territory>
+	<!-- 19. Kamyshovo West Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="11620" z="3180" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="11700" z="3230" r="80" />
+	</territory>
+	<!-- 20. Kamyshovo East Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="12250" z="3420" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="12330" z="3440" r="80" />
+	</territory>
+	<!-- 21. Skalisty Island West Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13150" z="3740" r="90" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13230" z="3760" r="75" />
+	</territory>
+	<!-- 22. Skalisty Island North Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13620" z="3860" r="90" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13690" z="3820" r="75" />
+	</territory>
+	<!-- 23. Skalisty Island South Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13780" z="3080" r="90" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13720" z="3150" r="75" />
+	</territory>
+	<!-- 24. Tulga South Coast -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13480" z="4450" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13450" z="4530" r="80" />
+	</territory>
+	<!-- 25. Three Valleys Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13440" z="5380" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13420" z="5460" r="80" />
+	</territory>
+	<!-- 26. Solnichniy South Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13520" z="6280" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13500" z="6360" r="80" />
+	</territory>
+	<!-- 27. Solnichniy North Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13310" z="7080" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13280" z="7160" r="80" />
+	</territory>
+	<!-- 28. Nizhnoye South Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13120" z="7820" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13090" z="7900" r="80" />
+	</territory>
+	<!-- 29. Nizhnoye North Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13050" z="8480" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13020" z="8560" r="80" />
+	</territory>
+	<!-- 30. Berezino South Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="12960" z="9020" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="12980" z="9100" r="80" />
+	</territory>
+	<!-- 31. Berezino Lumber Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13060" z="9560" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13080" z="9640" r="80" />
+	</territory>
+	<!-- 32. Berezino Harbor Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13250" z="10120" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13270" z="10200" r="80" />
+	</territory>
+	<!-- 33. Khelm Coast Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13380" z="10750" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13420" z="10830" r="80" />
+	</territory>
+	<!-- 34. Rify South Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13780" z="11320" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="13820" z="11400" r="80" />
+	</territory>
+	<!-- 35. Rify North Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="13980" z="12050" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="14020" z="12130" r="80" />
+	</territory>
+	<!-- 36. Berezki South Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="14180" z="12720" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="14220" z="12800" r="80" />
+	</territory>
+	<!-- 37. Svetlojarsk South Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="14390" z="13240" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="14430" z="13310" r="80" />
+	</territory>
+	<!-- 38. Svetlojarsk Harbor Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="14580" z="13580" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="14640" z="13640" r="80" />
+	</territory>
+	<!-- 39. Turovo Bay Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="14980" z="13780" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15050" z="13800" r="80" />
+	</territory>
+	<!-- 40. Northeast Cape Beach -->
+	<territory color="4280391411">
+		<zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="15260" z="13840" r="95" />
+		<zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15200" z="13820" r="80" />
+	</territory>
+</territory-type>

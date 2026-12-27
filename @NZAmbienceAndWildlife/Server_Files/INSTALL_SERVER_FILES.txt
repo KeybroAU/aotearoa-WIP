@@ -1,0 +1,186 @@
+========================================================================
+NZ AMBIENCE & WILDLIFE — SERVER INSTALLATION (PROTECTED FROM DAYZ UPDATES)
+
+1. AUTOMATIC WILDLIFE & AMBIENCE SPAWNING (WORKS ON ANY MAP):
+	• Nighttime Kiwis (21:00 - 05:00) & Nighttime Brushtail Possums
+	  (19:00 - 06:00) spawn automatically across conifer and broadleaf
+	  forests whenever @NZAmbienceAndWildlife is loaded.
+	• Curious New Zealand Weka spawn automatically 24/7 across rural
+	  forests, scrub, and pastures outside towns and cities (higher
+	  activity from 18:00 - 06:00, lower during the day) with no extra
+	  server setup required. Skinning them yields Weka Meat, Weka
+	  Feathers, and Bones.
+	• Curious New Zealand Kākāpōs spawn automatically in high-altitude
+	  forests (280m+) with no extra server setup required. Watch your
+	  pockets around them—these cheeky parrots aren't afraid of players
+	  and have a habit of walking right up to swipe small items out of
+	  your gear and bolting into the bush! Chase them down and give them
+	  a whack before they get away if you want your stuff back.
+	• Prehistoric New Zealand Giant Moas spawn automatically (solo or in
+	  pairs, higher activity at night) in deep conifer and broadleaf
+	  forests with no extra server setup required. Their deep, resonant
+	  calls echo up to 700m through the woods. They are peaceful while
+	  roaming their territory, but if a player or large animal enters
+	  within 35m—or a player fires an unsuppressed weapon within 400m—
+	  the pair will hiss and charge with bear-strength attacks (fleeing
+	  500m when reduced below 10% health). Skinning a Giant Moa yields
+	  16x Moa Steaks, 2x stacks of Moa Feathers, 2x stacks of Bones,
+	  2x Guts, and 2x Bone Hooks.
+	• Daytime and nighttime NZ forest ambience (Tui, Bellbird, Kea,
+	  Kiwi) plays automatically in forest areas.
+
+2. CUSTOM TYPES PERSISTENCE (PROTECTED VIA CUSTOM FOLDER):
+	• If you haven't already, create a "custom" folder inside your
+	  mission directory:
+	  mpmissions\<your_mission>\custom\
+	• Copy "nz_wildlife_types.xml" into that custom folder (includes
+	  Kiwi, Kākāpō, Weka, Possum, Tahr, Kunekune, Kororā, and Giant Moa
+	  meats, pelts, and feathers):
+	  mpmissions\<your_mission>\custom\nz_wildlife_types.xml
+	• Open mpmissions\<your_mission>\cfgeconomycore.xml and paste this
+	  block at the bottom right before the closing </economycore> tag:
+
+	<ce folder="custom">
+		<file name="nz_wildlife_types.xml" type="types" />
+	</ce>
+
+3. NEW ZEALAND TAHR HERD SPAWNING (HIGH-ELEVATION TERRITORIES):
+	• Copy "tahr_territories.xml" into your mission custom folder:
+	  mpmissions\<your_mission>\custom\tahr_territories.xml
+
+	• Open mpmissions\<your_mission>\cfgenvironment.xml:
+	  (a) Inside <territories> at the top, add:
+	      <file path="custom/tahr_territories.xml" />
+
+	  (b) Underneath the Goat <territory> block, add:
+	      <territory type="Herd" name="Tahr" behavior="DZSheepGroupBeh">
+	          <file usable="tahr_territories" />
+	      </territory>
+
+	• Open mpmissions\<your_mission>\db\events.xml and paste this block
+	  at the top of the Animal events (above AnimalBear):
+
+	<event name="AnimalTahr">
+		<nominal>10</nominal>
+		<min>5</min>
+		<max>12</max>
+		<lifetime>180</lifetime>
+		<restock>0</restock>
+		<saferadius>150</saferadius>
+		<distanceradius>0</distanceradius>
+		<cleanupradius>0</cleanupradius>
+		<flags deletable="0" init_random="0" remove_damaged="1" />
+		<position>fixed</position>
+		<limit>child</limit>
+		<active>1</active>
+		<children>
+			<child lootmax="0" lootmin="0" max="5" min="3" type="Animal_TahrDE" />
+		</children>
+	</event>
+
+	• Open mpmissions\<your_mission>\cfgeventspawns.xml and add this line
+	  at the bottom right before </eventposdef>:
+
+	<event name="AnimalTahr" />
+4. NEW ZEALAND KUNEKUNE PIG HERD SPAWNING (FARMS, ORCHARDS & PASTURES):
+	• Friendly, plump New Zealand Kunekune pigs spawn in three coat
+	  variants (Tan & Black Spotted, Black & Tan, and Dark Brown).
+	  Players can pet them with empty hands or feed them fresh/rotten
+	  fruit and vegetables (up to 5 times, 1-minute digestion cooldown
+	  per feeding) to earn +2 bonus pork steaks per feeding when skinned.
+
+	• Copy "kunekune_territories.xml" into your mission custom folder:
+	  mpmissions\<your_mission>\custom\kunekune_territories.xml
+
+	• Open mpmissions\<your_mission>\cfgenvironment.xml:
+	  (a) Inside <territories> at the top, add:
+	      <file path="custom/kunekune_territories.xml" />
+
+	  (b) Underneath the Tahr <territory> block, add:
+	      <territory type="Herd" name="Kunekune" behavior="DZSheepGroupBeh">
+	          <file usable="kunekune_territories" />
+	      </territory>
+
+	• Open mpmissions\<your_mission>\db\events.xml and paste this block
+	  at the top of the Animal events (above AnimalBear):
+
+	<event name="AnimalKunekune">
+		<nominal>10</nominal>
+		<min>5</min>
+		<max>12</max>
+		<lifetime>180</lifetime>
+		<restock>0</restock>
+		<saferadius>150</saferadius>
+		<distanceradius>0</distanceradius>
+		<cleanupradius>0</cleanupradius>
+		<flags deletable="0" init_random="0" remove_damaged="1" />
+		<position>fixed</position>
+		<limit>child</limit>
+		<active>1</active>
+		<children>
+			<child lootmax="0" lootmin="0" max="2" min="1" type="Animal_KunekuneDE_Spotted" />
+			<child lootmax="0" lootmin="0" max="2" min="1" type="Animal_KunekuneDE_BlackTan" />
+			<child lootmax="0" lootmin="0" max="2" min="1" type="Animal_KunekuneDE_Brown" />
+		</children>
+	</event>
+
+	• Open mpmissions\<your_mission>\cfgeventspawns.xml and add this line
+	  at the bottom right before </eventposdef>:
+
+	<event name="AnimalKunekune" />
+
+5. NEW ZEALAND KORORĀ (LITTLE BLUE PENGUIN) SPAWNING (COASTAL BEACHES):
+	• Shy native New Zealand Little Blue Penguins (Kororā) roam the
+	  beaches in coastal rafts of 5–8 birds. Approaching within 10m
+	  spooks the group, sending them bolting straight into the ocean
+	  where they vanish beneath the waves. Dropping raw or opened fish
+	  within 20m (and stepping back past 10m) lets a penguin waddle up,
+	  eat the fish, and leave a Small Stone, Bone Hook, or Metal Hook
+	  in its place. Skinning yields Kororā Breast Meat, Kororā Leg Meat,
+	  Small Guts, and Bones.
+
+	• Copy "korora_territories.xml" into your mission custom folder:
+	  mpmissions\<your_mission>\custom\korora_territories.xml
+
+	• Open mpmissions\<your_mission>\cfgenvironment.xml:
+	  (a) Inside <territories> at the top, add:
+	      <file path="custom/korora_territories.xml" />
+
+	  (b) Underneath the Kunekune <territory> block, add:
+	      <territory type="Herd" name="Korora" behavior="DZSheepGroupBeh">
+	          <file usable="korora_territories" />
+	      </territory>
+
+	• Open mpmissions\<your_mission>\db\events.xml and paste this block
+	  at the top of the Animal events (above AnimalBear):
+
+	<event name="AnimalKorora">
+		<nominal>10</nominal>
+		<min>8</min>
+		<max>12</max>
+		<lifetime>180</lifetime>
+		<restock>0</restock>
+		<saferadius>120</saferadius>
+		<distanceradius>0</distanceradius>
+		<cleanupradius>0</cleanupradius>
+		<flags deletable="0" init_random="0" remove_damaged="1" />
+		<position>fixed</position>
+		<limit>child</limit>
+		<active>1</active>
+		<children>
+			<child lootmax="0" lootmin="0" max="8" min="5" type="Animal_KororaDE" />
+		</children>
+	</event>
+
+	• Open mpmissions\<your_mission>\cfgeventspawns.xml and add this line
+	  at the bottom right before </eventposdef>:
+
+	<event name="AnimalKorora" />
+
+6. RECOMMENDED GLOBAL ANIMAL CAP (db\globals.xml):
+	• Open mpmissions\<your_mission>\db\globals.xml and ensure
+	  AnimalMaxCount is around 380 so custom Tahr, Kunekune, and Kororā
+	  groups spawn cleanly alongside vanilla wildlife without server lag:
+
+	<var name="AnimalMaxCount" type="0" value="380"/>
+========================================================================
