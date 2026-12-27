@@ -4,3 +4,9 @@ $PBOPREFIX$
 *.paa
 data\*.paa
 scripts\*\*
+*.p3d
+*.rvmat
+*.cfg
+data\*.p3d
+data\*.rvmat
+data\*.cfg
