@@ -1,10 +1,10 @@
-# Steam Workshop Description - MerkGodTunicTest (`v10`)
+# Steam Workshop Description - MerkGodTunicTest (`v11`)
 
 - **Mod:** `MerkGodTunicTest`
 - **Steam Workshop ID:** `3861587819` (https://steamcommunity.com/sharedfiles/filedetails/?id=3861587819)
-- **Live Build (`v10`):** Commit `c80a89c09e1b6ebbb905b28ed09a00c05045f8a8` | Manifest ID `7818922660113386862` | Key `Keybro.bikey`
+- **Live Build (`v11`):** Manifest ID `4832958850036931572` | PBO `52,911,677` B (`3A34142A9492A12465279DE03EF735A28B806DA77B7C3D45E54AADAE51E0B876`) | Key `Keybro.bikey`
 
-## Live Steam Workshop Description (BBCode, 1,735 chars)
+## Live Steam Workshop Description (BBCode, 1,799 chars)
 
 ```bbcode
 [h1]MerkGod Clothing Pack[/h1]
@@ -32,6 +32,7 @@ Custom DayZ clothing, footwear, and gear pack by KeybroAU. Standalone mod with v
 
 [h1]Recent Updates[/h1]
 [list]
+[*][b]v11:[/b] Fixed leather boots inventory preview direction.
 [*][b]v10:[/b] Added leather boots and leather sandals.
 [*][b]v9:[/b] Fixed kilt sporran movement.
 [*][b]v8:[/b] Added the Highland kilt.
