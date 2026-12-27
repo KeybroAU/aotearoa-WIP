@@ -1,0 +1,123 @@
+Keybros Kiwiana
+New Zealand DayZ content by Keybro — supermarket food and drink, clothing, kiwi-camo gear, and small QoL slot addons.
+
+Designed by Keybro. https://keybrogaming.com
+
+Mods in this collection
+- Keybros Kiwi Kai — NZ food, drink and lollies
+- Keybros Kiwi Clothing — branded and terrain clothing reskins
+- Keybros Kiwi Camo — full kiwi-camo gear set
+- Keybros Plate Carrier Slots — dual pouches on plate carriers
+- Keybros Tactical Belt Slots — First Aid Kit on the tactical belt
+
+Subscribe to each mod you want. They load independently (Camo already includes dual pouches on its own plate carrier).
+
+
+Keybros Kiwi Kai
+Familiar tins, chip bags, cans and lolly packs on vanilla food models.
+
+Drink
+- L&P
+- Fresh Up Apple
+- Lift Plus
+- Foxton Fizz Creaming Soda
+- White Monster
+- V
+
+Beer
+- XXXX (4x)
+- Export Gold
+- Great Northern
+- Speight's
+- Steinlager
+- Taranaki Draught
+- Tooheys
+- Tui
+- Carlton Dry
+
+RTD
+- Billy Maverick black
+- Billy Maverick blue
+- Cody's
+- Bundy Rum
+- Hard Rated
+- Smirnoff Ice
+- 196 Double Lemon
+- Jack Daniel's & Cola
+- Jim Beam & Cola
+- Canadian Club & Dry
+
+Snacks
+- Bluebird Ready Salted, Salt & Vinegar, Chicken
+- Munchos Tomato
+- Grain Waves, Rashuns, Burger Rings
+- Shapes BBQ, Chicken Crimpy, Cheese & Bacon, Pizza
+- Cookie Time, Toffee Pops
+- Shrewsbury cookies, Chocolate Thins
+
+Lollies
+Pascall and classic NZ packs (Crackers-style bags in game):
+- Jet Planes, Minties, Wine Gums, Fruit Burst
+- Lolly Scramble, Pineapple Lumps, Milk Shakes, Tangy Fruits
+- Hokey Pokey, Rainbow Milk Bottles, Spaceman Candy Sticks
+
+Staples & cereal
+- Rice Risotto (cook in a pot with water)
+- Anchor Milk Powder (mix with water)
+- Mānuka Honey
+- Weet-Bix, Honey Puffs, Milo Cereal, Nutri-Grain, Rice Bubbles
+
+Tins
+- Sealord Tuna, Pams Sardines, Hellers Bacon
+- Whiskers, Tux Dog Food
+- Wattie's Peaches, Baked Beans, Spaghetti
+- Pam's Fruit Salad, Peanut Butter
+
+Chocolate
+- Creamy Milk, Dark Ghana, Peanut Slab, Tim Tam, Cherry Ripe
+
+Gameplay notes
+- Opening a tin keeps its label.
+- Drinking V fills stamina and stops stamina drain for 5 minutes.
+- Lolly packs use the Crackers item type (bag model), not candy boxes.
+- Stats, portions and cooking follow the vanilla parents.
+
+
+Keybros Kiwi Clothing
+Tees, hoodies and kit with KeybroGaming, Kiwide, Fonterra, Zen and kiwi terrain colourways (bush, swamp, alpine, coastal, dusk, volcanic, tussock), plus kiwi-camo plate carrier and helmet variants.
+
+
+Keybros Kiwi Camo
+Nineteen kiwi-camo items: helmet, balaclava, tee, hoodie, tactical shirt, hunting jacket, cargo pants, plate carrier, pouches, tortilla bag, NBC set, gas mask, ghillie wrap, tactical gloves and M4A1.
+
+Highlights
+- Extra cargo on items that already had it (tees, hoodies, pants, jackets, bags, pouches).
+- The camo plate carrier takes two pouch sets at once (pouch slot + holster slot). Holster is pouches or a pistol holster — not both.
+- Tortilla bag accepts a First Aid Kit in the tool slot.
+
+
+Keybros Plate Carrier Slots
+Standalone QoL: vanilla and Keybro plate carriers can take a second pouch set in the holster slot. Not required if you only use the Kiwi Camo plate carrier.
+
+
+Keybros Tactical Belt Slots
+Standalone QoL: First Aid Kit attaches to the tactical belt in the knife-sheath or canteen slot.
+
+
+Install
+Subscribe, then enable each mod in the DayZ launcher. No hard dependencies between packs.
+
+Server
+Load the same mods on the server as on the client. New items do not replace vanilla classes — add them to the economy if you want them to spawn.
+
+Kiwi Kai CE example — copy ce/types.xml from the mod into your mission, e.g. mpmissions/dayzOffline.chernarusplus/keybroskai_ce/types.xml, then inside <economycore> in cfgeconomycore.xml:
+
+<ce folder="keybroskai_ce">
+    <file name="types.xml" type="types" />
+</ce>
+
+Kiwi Camo ships its own ce/types.xml the same way (folder name keybroskiwicamo_ce). Clothing and slot addons: add types only for classes you want spawning.
+
+
+Permissions
+These mods may not be repacked or used without permission.

@@ -1,0 +1,56 @@
+Keybros Kiwi Camo
+Full kiwi-camo gear set for DayZ — helmet to boots, pouches, NBC, gas mask, ghillie wrap and an M4A1.
+
+Designed by Keybro. https://keybrogaming.com
+
+Part of the Keybros Kiwiana set (food, clothing, kiwi-camo gear, and small QoL slot addons). This pack loads on its own.
+
+
+What's included
+Nineteen matching kiwi-camo items on vanilla models:
+
+Head & face
+- MICH 2001 helmet
+- Balaclava
+- Gas mask
+- NBC hood
+
+Tops & pants
+- Tee, hoodie, tactical shirt, hunting jacket
+- Cargo pants
+- NBC jacket and pants
+
+Hands & feet
+- Tactical gloves, NBC gloves, NBC boots
+
+Vest, bag & rifle
+- Plate carrier and pouches
+- Tortilla bag
+- Ghillie wrap
+- M4A1
+
+
+Highlights
+- Extra cargo on items that already had it (tees, hoodies, pants, jackets, bags, pouches, NBC top/pants).
+- The camo plate carrier takes two pouch sets at once (pouch slot + holster slot). Holster is pouches or a pistol holster — not both.
+- You do not need Keybros Plate Carrier Slots if you only use this camo plate carrier.
+- Tortilla bag accepts a First Aid Kit in the tool slot (pouches stay on the vest — bag proxies don't suit pouch meshes).
+
+
+Install
+Subscribe, then enable the mod in the DayZ launcher. No hard dependency on the other Keybros packs.
+
+Server
+Load the same mod on the server as on the client. New items do not replace vanilla classes — add them to the economy if you want them to spawn.
+
+CE example — copy ce/types.xml from the mod into your mission, e.g. mpmissions/dayzOffline.chernarusplus/keybroskiwicamo_ce/types.xml, then inside <economycore> in cfgeconomycore.xml:
+
+<ce folder="keybroskiwicamo_ce">
+    <file name="types.xml" type="types" />
+</ce>
+
+Military-leaning rates based on vanilla parents (NBC set and ghillie wrap enabled at low rates where vanilla was nominal 0). Tune to taste.
+
+
+Permissions
+This mod may not be repacked or used without permission.

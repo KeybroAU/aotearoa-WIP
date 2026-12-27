@@ -1,0 +1,48 @@
+Keybros Kiwi Clothing
+New Zealand DayZ clothing by Keybro — branded tees, Kiwide kit, Fonterra gear, and NZ terrain colourways.
+
+Designed by Keybro. https://keybrogaming.com
+
+Part of the Keybros Kiwiana set (food, clothing, kiwi-camo gear, and small QoL slot addons). This pack loads on its own.
+
+
+What's included
+Tees, hoodies and kit on vanilla clothing models — photoreal fabric look, NZ brand and terrain vibes.
+
+Branded tees
+- KeybroGaming.com
+- Kiwide Classic, Kiwide Black, Kiwide Black 2
+- AB, Christchurch (CHCH), HF
+- Zen Black, Zenarchist Black
+- Kiwi, Kiwi Camo, White
+
+NZ terrain colourways (tee + hoodie each)
+Bush, swamp, alpine, coastal, dusk, volcanic, tussock — fern undergrowth through to golden tussock.
+
+Hoodie & beanie
+- Fonterra hoodie
+- Fonterra beanie
+
+Gear
+- Kiwi Camo plate carrier
+- Kiwi MICH 2001 helmet
+- Kiwide tortilla bag
+
+Gameplay notes
+- Reskins of vanilla parents — same slots and behaviour unless noted.
+- The KeybroGaming tee carries more cargo than a stock tee.
+- Pants are not in this pack (terrain patterns are tee + hoodie only).
+- Distinct from Keybros Kiwi Camo (the full matching camo loadout pack).
+
+
+Install
+Subscribe, then enable the mod in the DayZ launcher. No hard dependency on the other Keybros packs.
+
+Server
+Load the same mod on the server as on the client. New items do not replace vanilla classes — add them to the economy if you want them to spawn.
+
+This pack does not ship a ready-made CE types.xml. Add types only for the classes you want spawning (or loot them via traders / admin).
+
+
+Permissions
+This mod may not be repacked or used without permission.
