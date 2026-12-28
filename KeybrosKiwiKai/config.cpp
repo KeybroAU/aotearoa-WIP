@@ -667,13 +667,15 @@ class CfgVehicles
 		varQuantityMax = 195;
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_shrewsbury_co.paa"};
 	};
-	class Keybro_Crackers_SaltedThins: Crackers
+	class Keybro_Crackers_SaltedThins: Keybro_BiscuitPacket_Base
 	{
 		scope = 2;
 		displayName = "Griffin's Chocolate Thins";
 		descriptionShort = "Griffin's Chocolate Thins - thin chocolate biscuits. Crisp, sweet, dangerously moreish.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\salted_crackers_thins_co.paa"};
+		weight = 180;
+		varQuantityInit = 180;
+		varQuantityMax = 180;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\biscuit_choc_thins_co.paa"};
 	};
 	class Keybro_Crackers_BurgerRings: Keybro_ChipBag_Base
 	{
@@ -1064,9 +1066,32 @@ class CfgVehicles
 	{
 		scope = 2;
 		displayName = "Spaceman Candy Sticks";
-		descriptionShort = "Spaceman candy sticks - original-flavour sticks in a novelty box. Funky little dude still on watch.";
+		descriptionShort = "Spaceman candy sticks - original-flavour sticks in a pocket cardboard novelty box. Funky little dude still on watch.";
+		model = "\KeybrosKiwiKai\data\spaceman_box.p3d";
+		rotationFlags = 2;
+		itemSize[] = {1, 2};
+		weight = 25;
 		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\zagorky_spaceman_co.paa"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\spaceman_box_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiKai\data\cracker_box.rvmat"};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\cracker_box.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\cracker_box.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\cracker_box_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\cracker_box_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\cracker_box_destruct.rvmat"}}
+					};
+				};
+			};
+		};
 	};
 	class Keybro_Can_Whiskers: CatFoodCan
 	{
@@ -2378,13 +2403,15 @@ class CfgVehicles
 		varQuantityMax = 190;
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cracker_box_wagonwheels_co.paa"};
 	};
-	class Keybro_Crackers_TinyTeddy: Crackers
+	class Keybro_Crackers_TinyTeddy: Keybro_CrackerBox_Base
 	{
 		scope = 2;
 		displayName = "Arnott's Tiny Teddy Chocolate";
 		descriptionShort = "Arnott's Tiny Teddy Chocolate crunchy bear-shaped biscuits straight from the lunchbox.";
-		hiddenSelections[] = {"camoGround"};
-		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\crackers_tinyteddy_co.paa"};
+		weight = 200;
+		varQuantityInit = 200;
+		varQuantityMax = 200;
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\cracker_box_tinyteddy_co.paa"};
 	};
 	class Keybro_Crackers_SnakesAlive: Keybro_LollyPouch_Base
 	{
@@ -2412,20 +2439,89 @@ class CfgVehicles
 		weight = 260;
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\lolly_darrelllea_liquorice_co.paa"};
 	};
-	class Keybro_Can_MiloPowder: PeachesCan
+	class Keybro_MiloTin_Closed_Base: Keybro_SpreadJar_Closed_Base
 	{
-		scope = 2;
-		displayName = "Nestle Milo Tin";
-		descriptionShort = "Classic green tin of Nestle Milo chocolate malt drink powder. Eight heaped spoonfuls minimum.";
+		scope = 0;
+		model = "\KeybrosKiwiKai\data\milo_tin.p3d";
+		weight = 460;
+		itemSize[] = {2, 2};
+		rotationFlags = 2;
+		soundImpactType = "metal";
 		hiddenSelections[] = {"camoGround"};
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_milo_powder_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiKai\data\milo_tin.rvmat"};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 60;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\milo_tin.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\milo_tin.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\milo_tin_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\milo_tin_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\milo_tin_destruct.rvmat"}}
+					};
+				};
+			};
+		};
 	};
-	class Keybro_Can_MiloPowder_Opened: PeachesCan_Opened
+	class Keybro_MiloTin_Opened_Base: Keybro_SpreadJar_Opened_Base
+	{
+		scope = 0;
+		model = "\KeybrosKiwiKai\data\milo_tin_opened.p3d";
+		weight = 430;
+		itemSize[] = {2, 2};
+		rotationFlags = 2;
+		varQuantityInit = 460;
+		varQuantityMin = 0;
+		varQuantityMax = 460;
+		soundImpactType = "metal";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_milo_powder_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiKai\data\milo_tin.rvmat"};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 50;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\milo_tin.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\milo_tin.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\milo_tin_damage.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\milo_tin_damage.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\milo_tin_destruct.rvmat"}}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex = 2.0;
+			energy = 420;
+			water = 0;
+			nutritionalIndex = 1;
+			toxicity = 0;
+		};
+	};
+	class Keybro_Can_MiloPowder: Keybro_MiloTin_Closed_Base
 	{
 		scope = 2;
 		displayName = "Nestle Milo Tin";
-		descriptionShort = "Classic green tin of Nestle Milo chocolate malt drink powder. Eight heaped spoonfuls minimum.";
-		hiddenSelections[] = {"camoGround"};
+		descriptionShort = "Classic green tin of Nestle Milo chocolate malt drink powder. Pop the lid off bare-handed — eight heaped spoonfuls minimum.";
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_milo_powder_co.paa"};
+	};
+	class Keybro_Can_MiloPowder_Opened: Keybro_MiloTin_Opened_Base
+	{
+		scope = 2;
+		displayName = "Nestle Milo Tin (Opened)";
+		descriptionShort = "An opened green tin of Nestle Milo chocolate malt drink powder. Crunchy malty goodness straight off the spoon.";
 		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\canned_milo_powder_co.paa"};
 	};
 	class Keybro_Can_BegaPeanutButter: Keybro_SpreadJar_Closed_Base

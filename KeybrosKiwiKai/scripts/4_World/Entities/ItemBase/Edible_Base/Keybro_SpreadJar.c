@@ -72,3 +72,10 @@ class Keybro_Jar_Promite_Opened extends Keybro_SpreadJar_Opened_Base {};
 
 class Keybro_Jar_Bonox extends Keybro_SpreadJar_Closed_Base {};
 class Keybro_Jar_Bonox_Opened extends Keybro_SpreadJar_Opened_Base {};
+
+// Pop-top dry powder tins (bare-handed open -> _Opened, zero UnknownFoodCan poison, zero sliced peaches)
+class Keybro_MiloTin_Closed_Base extends Keybro_SpreadJar_Closed_Base {};
+class Keybro_MiloTin_Opened_Base extends Keybro_SpreadJar_Opened_Base {};
+
+class Keybro_Can_MiloPowder extends Keybro_MiloTin_Closed_Base {};
+class Keybro_Can_MiloPowder_Opened extends Keybro_MiloTin_Opened_Base {};
