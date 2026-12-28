@@ -65,7 +65,14 @@ class ActionKeybroDrinkRainwaterTank : ActionContinuousBase
 			return;
 
 		tank.AddQuantity(-drinkMl);
-		action_data.m_Player.Consume(null, drinkMl, EConsumeType.ENVIRO_WELL);
+
+		PlayerConsumeData consumeData = new PlayerConsumeData();
+		consumeData.m_Type = EConsumeType.ENVIRO_WELL;
+		consumeData.m_Amount = drinkMl;
+		consumeData.m_Source = null;
+		consumeData.m_Agents = action_data.m_Player.GetBloodyHandsPenaltyAgents();
+		consumeData.m_LiquidType = LIQUID_CLEANWATER;
+		action_data.m_Player.Consume(consumeData);
 	}
 };
 

@@ -90,9 +90,9 @@ class Keybro_RainwaterTank extends Container_Base
 		return true;
 	}
 
-	override bool CanBeFilledAtPosition(vector pos)
+	override float GetLiquidThroughputCoef()
 	{
-		return false;
+		return LIQUID_THROUGHPUT_WELL;
 	}
 
 	// Server-only periodic rain collector: fills clean potable rainwater outdoors when raining
