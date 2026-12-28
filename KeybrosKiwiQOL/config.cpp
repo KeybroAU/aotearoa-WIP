@@ -1710,7 +1710,7 @@ class CfgVehicles
 		allowOwnedCargoManipulation = 1;
 		heavyItem = 0;
 		physLayer = "item_small";
-		rotationFlags = 17;
+		rotationFlags = 2;
 		absorbency = 0.0;
 		varWetMax = 0.0;
 		heatIsolation = 0.8;

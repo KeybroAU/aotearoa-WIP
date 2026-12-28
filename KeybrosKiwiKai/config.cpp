@@ -533,7 +533,7 @@ class CfgVehicles
 		model = "KeybrosKiwiKai\data\chip_bag.p3d";
 		weight = 170;
 		itemSize[] = {2, 2};
-		rotationFlags = 17;
+		rotationFlags = 2;
 		hiddenSelections[] =
 		{
 			"camoGround"
@@ -626,7 +626,7 @@ class CfgVehicles
 	{
 		scope = 0;
 		model = "\KeybrosKiwiKai\data\biscuit_packet.p3d";
-		rotationFlags = 17;
+		rotationFlags = 2;
 		// 3x1 matches the 2.82:1 long horizontal silhouette in DayZ's inventory grid
 		// (smaller than vanilla Crackers {2,2} = 4 slots; switch to {2,1} if a compact 2-slot footprint is preferred).
 		itemSize[] = {3, 1};
@@ -703,7 +703,7 @@ class CfgVehicles
 	{
 		scope = 0;
 		model = "\KeybrosKiwiKai\data\cracker_box.p3d";
-		rotationFlags = 17;
+		rotationFlags = 2;
 		itemSize[] = {2, 2};
 		weight = 200;
 		varQuantityInit = 200;
@@ -787,7 +787,7 @@ class CfgVehicles
 		model = "KeybrosKiwiKai\data\lolly_pouch.p3d";
 		weight = 180;
 		itemSize[] = {2, 2};
-		rotationFlags = 17;
+		rotationFlags = 2;
 		hiddenSelections[] =
 		{
 			"camoGround"
@@ -984,7 +984,7 @@ class CfgVehicles
 	{
 		scope = 0;
 		model = "\KeybrosKiwiKai\data\choc_block.p3d";
-		rotationFlags = 17;
+		rotationFlags = 2;
 		itemSize[] = {2, 1};
 		weight = 250;
 		varQuantityInit = 250;
@@ -1202,7 +1202,7 @@ class CfgVehicles
 		model="KeybrosKiwiKai\data\spread_jar.p3d";
 		weight=420;
 		itemSize[]={2,2};
-		rotationFlags=17;
+		rotationFlags=2;
 		quantityBar=0;
 		varQuantityInit=0;
 		varQuantityMin=0;
@@ -1281,7 +1281,7 @@ class CfgVehicles
 		model="KeybrosKiwiKai\data\spread_jar_opened.p3d";
 		weight=395;
 		itemSize[]={2,2};
-		rotationFlags=17;
+		rotationFlags=2;
 		quantityBar=1;
 		varQuantityInit=400;
 		varQuantityMin=0;
@@ -1490,7 +1490,7 @@ class CfgVehicles
 	{
 		scope = 0;
 		debug_ItemCategory = 6;
-		rotationFlags = 17;
+		rotationFlags = 2;
 		weight = 175;
 		interactionWeight = 1;
 		itemSize[] = {2, 2};
@@ -2090,7 +2090,7 @@ class CfgVehicles
 	{
 		scope=0;
 		debug_ItemCategory=6;
-		rotationFlags=17;
+		rotationFlags=2;
 		weight=170;
 		interactionWeight=1;
 		itemSize[]={2,2};
@@ -2820,7 +2820,7 @@ class CfgVehicles
 		descriptionShort = "A plump natural-casing thick beef butcher snag seasoned with cracked pepper. Sizzle it on a camp BBQ, cast-iron camp oven, frying pan, or stick over the embers - do not eat it raw.";
 		model = "KeybrosKiwiKai\data\butcher_snag.p3d";
 		debug_ItemCategory = 6;
-		rotationFlags = 17;
+		rotationFlags = 2;
 		weight = 140;
 		interactionWeight = 1;
 		itemSize[] = {2, 1};
@@ -2930,7 +2930,7 @@ class CfgVehicles
 		descriptionShort = "The weekend legend: a freshly grilled butcher snag nestled diagonally in thick soft white bread, piled high with golden caramelized onions and finished with a glossy zig-zag of tomato sauce. Pure Aotearoa comfort food.";
 		model = "KeybrosKiwiKai\data\sausage_sizzle.p3d";
 		debug_ItemCategory = 6;
-		rotationFlags = 17;
+		rotationFlags = 2;
 		weight = 220;
 		interactionWeight = 1;
 		itemSize[] = {2, 2};
@@ -2997,7 +2997,7 @@ class CfgVehicles
 		destroyOnEmpty = 1;
 		quantityBar = 1;
 		isMeleeWeapon = 1;
-		rotationFlags = 17;
+		rotationFlags = 2;
 		inventorySlot[] =
 		{
 			"Keybro_CrateBottle_01",
@@ -3130,7 +3130,7 @@ class CfgVehicles
 	{
 		scope = 0;
 		debug_ItemCategory = 6;
-		rotationFlags = 17;
+		rotationFlags = 2;
 		interactionWeight = 1;
 		itemSize[] = {2, 2};
 		quantityBar = 1;
