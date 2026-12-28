@@ -143,78 +143,50 @@ class ActionKeybroUnwrapFood : ActionContinuousBase
 
 
 class KeybroUnwrapFoodLambda : TurnItemIntoItemLambda
-
 {
+	protected PlayerBase m_UnwrapPlayer;
 
 	void KeybroUnwrapFoodLambda(EntityAI old_item, string new_item_type, PlayerBase player)
-
 	{
-
+		m_UnwrapPlayer = player;
 		SetTransferParams(true, true, true, false, -1);
-
 	}
-
-
 
 	override void CopyOldPropertiesToNew(notnull EntityAI old_item, EntityAI new_item)
-
 	{
-
 		super.CopyOldPropertiesToNew(old_item, new_item);
 
-
-
 		Edible_Base oldFood = Edible_Base.Cast(old_item);
-
 		Edible_Base newFood = Edible_Base.Cast(new_item);
-
 		if (oldFood && newFood)
-
 		{
-
 			// Explicit FoodStage transfer (MiscGameplayFunctions only auto-transfers when both CanDecay())
-
 			if (oldFood.GetFoodStage() && newFood.GetFoodStage())
-
 			{
-
 				newFood.TransferFoodStage(oldFood);
-
 			}
-
-
 
 			// Carry over exact cooking temperature using DayZ 1.26+ non-obsolete API
-
 			newFood.SetTemperatureDirect(oldFood.GetTemperature());
 
-
-
 			// Preserve full health & quantity proportion if max quantities ever differ
-
 			float maxOld = oldFood.GetQuantityMax();
-
 			float maxNew = newFood.GetQuantityMax();
-
 			if (maxOld > 0 && maxNew > 0)
-
 			{
-
 				float ratio = oldFood.GetQuantity() / maxOld;
-
 				newFood.SetQuantity(Math.Clamp(ratio * maxNew, 0, maxNew));
-
 			}
 
-
-
 			newFood.UpdateVisualsEx(true);
-
 			newFood.Synchronize();
 
+			Keybro_UnwrappedPastry_Base unwrappedPastry = Keybro_UnwrappedPastry_Base.Cast(newFood);
+			if (unwrappedPastry && m_UnwrapPlayer)
+			{
+				unwrappedPastry.Keybro_TryWarnHotPastry(m_UnwrapPlayer);
+			}
 		}
-
 	}
-
 };
 
