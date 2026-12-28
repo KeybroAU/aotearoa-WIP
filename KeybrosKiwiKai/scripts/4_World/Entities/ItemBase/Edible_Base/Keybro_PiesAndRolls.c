@@ -88,6 +88,55 @@ class KeybroHotPastryHelper
 	}
 };
 
+class KeybroMeatPieHealthHelper
+{
+	static const float FULL_PIE_HEALTH_COLD = 15.0;
+	static const float FULL_PIE_HEALTH_WARM = 18.0;
+	static const float WARM_THRESHOLD_C = 40.0;
+	static const float DEFAULT_PIE_MAX_QUANTITY = 200.0;
+
+	static bool TryApplyPieHealthBoost(Edible_Base pie, float amount, PlayerBase consumer)
+	{
+		if (!GetGame().IsServer())
+			return false;
+
+		if (!pie || !consumer || !consumer.IsAlive())
+			return false;
+
+		if (amount <= 0.0)
+			return false;
+
+		// Only properly cooked (Baked, Boiled, Dried) pies grant comfort-food health recovery
+		if (!pie.GetFoodStage())
+			return false;
+
+		if (pie.IsFoodRaw() || pie.IsFoodRotten() || pie.IsFoodBurned())
+			return false;
+
+		float maxHealth = consumer.GetMaxHealth("", "Health");
+		float curHealth = consumer.GetHealth("", "Health");
+		if (maxHealth <= 0.0 || curHealth <= 0.0 || curHealth >= maxHealth)
+			return false;
+
+		float maxQty = pie.GetQuantityMax();
+		if (maxQty <= 0.0)
+			maxQty = DEFAULT_PIE_MAX_QUANTITY;
+
+		float fullPieHeal = FULL_PIE_HEALTH_COLD;
+		if (pie.CanHaveTemperature() && pie.GetTemperature() >= WARM_THRESHOLD_C)
+			fullPieHeal = FULL_PIE_HEALTH_WARM;
+
+		float fraction = Math.Clamp(amount / maxQty, 0.0, 1.0);
+		float healAmount = fullPieHeal * fraction;
+		float actualHeal = Math.Min(healAmount, maxHealth - curHealth);
+		if (actualHeal <= 0.0)
+			return false;
+
+		consumer.AddHealth("", "Health", actualHeal);
+		return true;
+	}
+};
+
 class Keybro_WrappedFood_Base extends Edible_Base
 {
 	override bool CanBeCooked()
@@ -194,6 +243,13 @@ class Keybro_MeatPie_Wrapped_Base extends Keybro_WrappedFood_Base
 	{
 		return true;
 	}
+
+	override void OnConsume(float amount, PlayerBase consumer)
+	{
+		super.OnConsume(amount, consumer);
+
+		KeybroMeatPieHealthHelper.TryApplyPieHealthBoost(this, amount, consumer);
+	}
 };
 
 class Keybro_SausageRoll_Wrapped_Base extends Keybro_WrappedFood_Base
@@ -246,6 +302,11 @@ class Keybro_UnwrappedPastry_Base extends Edible_Base
 		return false;
 	}
 
+	bool IsMeatPieHealthBoostEnabled()
+	{
+		return false;
+	}
+
 	void Keybro_TryWarnHotPastry(PlayerBase player)
 	{
 		if (!IsHotPastryWarningEnabled())
@@ -284,10 +345,14 @@ class Keybro_UnwrappedPastry_Base extends Edible_Base
 		if (!GetGame().IsServer())
 			return;
 
-		if (!IsHotPastryWarningEnabled() || !consumer)
+		if (!consumer)
 			return;
 
-		Keybro_TryWarnHotPastry(consumer);
+		if (IsHotPastryWarningEnabled())
+			Keybro_TryWarnHotPastry(consumer);
+
+		if (IsMeatPieHealthBoostEnabled())
+			KeybroMeatPieHealthHelper.TryApplyPieHealthBoost(this, amount, consumer);
 	}
 
 	override void SetActions()
@@ -302,6 +367,11 @@ class Keybro_UnwrappedPastry_Base extends Edible_Base
 class Keybro_MeatPie_Unwrapped extends Keybro_UnwrappedPastry_Base
 {
 	override bool IsHotPastryWarningEnabled()
+	{
+		return true;
+	}
+
+	override bool IsMeatPieHealthBoostEnabled()
 	{
 		return true;
 	}
