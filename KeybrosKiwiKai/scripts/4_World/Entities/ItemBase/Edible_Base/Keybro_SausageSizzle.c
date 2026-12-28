@@ -14,14 +14,21 @@ class Keybro_SausageSizzle extends Edible_Base
 		return false;
 	}
 
+	// Flat Nutrition block (no FoodStages): keep IsMeat() false so Edible_Base.ProcessDecay()
+	// uses the non-FoodStage food-poisoning decay path instead of dereferencing null m_FoodStage.
 	override bool IsMeat()
 	{
-		return true;
+		return false;
 	}
 
 	override bool CanDecay()
 	{
 		return true;
+	}
+
+	override bool CanProcessDecay()
+	{
+		return !GetIsFrozen() && !(GetAgents() & eAgents.FOOD_POISON);
 	}
 
 	override void SetActions()
