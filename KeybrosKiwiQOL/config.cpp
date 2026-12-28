@@ -790,6 +790,7 @@ class CfgVehicles
 		displayName = "Servo Pie Warmer";
 		descriptionShort = "Classic stainless-steel dairy and servo countertop pie warmer with backlit marquee and sliding glass doors. Plugs into a generator, cable reel, or 12V car battery to bake pies and hold them piping hot at 65 C without burning.";
 		model = "\KeybrosKiwiQOL\data\servo_pie_warmer.p3d";
+		rotationFlags = 2;
 		weight = 14000;
 		itemSize[] = {6, 5};
 		itemBehaviour = 0;
@@ -896,6 +897,7 @@ class CfgVehicles
 		displayName = "Portable Gas BBQ";
 		descriptionShort = "Hooded 2-burner portable cast-aluminium camp BBQ with slotted cast-iron grill grates and fold-out prep trays. Runs off a Large or Small Gas Canister to cook up to 4 meats, snags, or pies cleanly without a campfire smoke column.";
 		model = "\KeybrosKiwiQOL\data\portable_gas_bbq.p3d";
+		rotationFlags = 2;
 		weight = 11500;
 		itemSize[] = {6, 4};
 		itemBehaviour = 0;
@@ -1047,6 +1049,7 @@ class CfgVehicles
 		displayName = "Corrugated Rainwater Tank";
 		descriptionShort = "A rural corrugated-iron farm rainwater tank on a weathered timber stand. Collects clean potable rainwater outdoors during rain (50L capacity).";
 		model = "KeybrosKiwiQOL\data\rainwater_tank.p3d";
+		rotationFlags = 2;
 		overrideDrawArea = "8.0";
 		forceFarBubble = "true";
 		slopeTolerance = 0.25;
@@ -1893,6 +1896,7 @@ class CfgVehicles
 		displayName = "Canvas Bush Swag";
 		descriptionShort = "Single-person arched hoop-pole 420gsm ripstop canvas bush swag with a heavy waterproof PVC tub floor, quilted sleeping mat, and 30-slot weatherproof stash compartment. Pack back into a bedroll when empty.";
 		model = "KeybrosKiwiQOL\data\bush_swag.p3d";
+		rotationFlags = 2;
 		overrideDrawArea = "8.0";
 		forceFarBubble = "true";
 		slopeTolerance = 0.25;
@@ -2485,6 +2489,7 @@ class CfgVehicles
 		displayName = "Folding Camp Trestle Table (1.8m)";
 		descriptionShort = "Iconic 1.8m blow-moulded HDPE sausage-sizzle and camp trestle table on powder-coated folding steel legs. Flat tabletop ideal for setting up a Gas BBQ, Servo Pie Warmer, Swappa Crate, or Chilly Bin.";
 		model = "KeybrosKiwiQOL\data\camp_table.p3d";
+		rotationFlags = 2;
 		overrideDrawArea = "8.0";
 		forceFarBubble = "true";
 		slopeTolerance = 0.25;
