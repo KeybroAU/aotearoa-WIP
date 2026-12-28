@@ -416,7 +416,6 @@ class CfgVehicles
 	class Container_Base;
 	class Box_Base;
 	class Edible_Base;
-	class KitBase;
 	class Bottle_Base;
 	class BaseRadio;
 
@@ -1157,7 +1156,7 @@ class CfgVehicles
 			};
 		};
 	};
-	class Keybro_RainwaterTank_Kit: KitBase
+	class Keybro_RainwaterTank_Kit: Inventory_Base
 	{
 		scope = 0;
 		displayName = "Rainwater Tank Kit";
@@ -1980,7 +1979,7 @@ class CfgVehicles
 			"KeybrosKiwiQOL\data\bush_swag_forest_co.paa"
 		};
 	};
-	class Keybro_BushSwag_Kit_Base: KitBase
+	class Keybro_BushSwag_Kit_Base: Inventory_Base
 	{
 		scope = 0;
 		displayName = "Rolled Canvas Bush Swag";
@@ -2548,7 +2547,7 @@ class CfgVehicles
 			};
 		};
 	};
-	class Keybro_CampTable_Kit: KitBase
+	class Keybro_CampTable_Kit: Inventory_Base
 	{
 		scope = 2;
 		displayName = "Folded Camp Trestle Table (1.8m Kit)";

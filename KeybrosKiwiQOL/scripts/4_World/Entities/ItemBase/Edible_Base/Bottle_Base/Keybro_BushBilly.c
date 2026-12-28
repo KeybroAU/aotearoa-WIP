@@ -112,10 +112,7 @@ class Keybro_BushBilly extends Pot
 		if (!item || item.IsRuined())
 			return false;
 
-		bool isFishFillet = item.IsKindOf("CarpFilletMeat")
-			|| item.IsKindOf("MackerelFilletMeat")
-			|| item.IsKindOf("SteelheadTroutFilletMeat")
-			|| item.IsKindOf("WalleyePollockFilletMeat");
+		bool isFishFillet = item.IsKindOf("CarpFilletMeat") || item.IsKindOf("MackerelFilletMeat") || item.IsKindOf("SteelheadTroutFilletMeat") || item.IsKindOf("WalleyePollockFilletMeat");
 
 		if (!isFishFillet)
 			return false;
@@ -258,7 +255,7 @@ class Keybro_BushBilly extends Pot
 		if (!spawned)
 		{
 			// Fallback: drop at player's feet if unrelated items blocked Billy cargo space
-			spawned = GetGame().CreateObjectEx(resultClass, player.GetPosition(), ECE_PLACE_ON_SURFACE);
+			spawned = EntityAI.Cast(GetGame().CreateObjectEx(resultClass, player.GetPosition(), ECE_PLACE_ON_SURFACE));
 		}
 
 		Edible_Base resultFood = Edible_Base.Cast(spawned);
