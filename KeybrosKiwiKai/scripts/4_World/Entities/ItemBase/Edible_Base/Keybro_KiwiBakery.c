@@ -29,6 +29,13 @@ class Keybro_Bakery_Base extends Edible_Base
 		return true;
 	}
 
+	// Flat Nutrition block (no FoodStages): match vanilla opened-can decay check
+	// so Edible_Base.CanProcessDecay() does not dereference null m_FoodStage.
+	override bool CanProcessDecay()
+	{
+		return !GetIsFrozen() && !(GetAgents() & eAgents.FOOD_POISON);
+	}
+
 	override void SetActions()
 	{
 		super.SetActions();
