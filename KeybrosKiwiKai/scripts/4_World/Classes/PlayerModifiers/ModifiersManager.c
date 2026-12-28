@@ -7,8 +7,9 @@ modded class ModifiersManager
 		super.Init();
 		AddModifier(new KeybrosVStaminaMdfr);
 
-		m_KeybroSugarRushMdfr = new KeybroSugarRushMdfr;
-		AddModifier(m_KeybroSugarRushMdfr);
+		KeybroSugarRushMdfr mdfr = new KeybroSugarRushMdfr;
+		AddModifier(mdfr);
+		m_KeybroSugarRushMdfr = mdfr;
 	}
 
 	KeybroSugarRushMdfr Keybro_GetSugarRushModifier()

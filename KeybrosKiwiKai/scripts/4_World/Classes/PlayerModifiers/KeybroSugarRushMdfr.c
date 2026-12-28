@@ -66,7 +66,8 @@ class KeybroSugarRushMdfr : ModifierBase
 
 	override string GetDebugText()
 	{
-		return Math.Max(0.0, m_RemainingTime).ToString();
+		float remaining = Math.Max(0.0, m_RemainingTime);
+		return remaining.ToString();
 	}
 
 	override void OnActivate(PlayerBase player)
@@ -314,7 +315,7 @@ class KeybroSugarRushHelper
 		RegisterSugarItem("Keybro_Honey_Manuka", TIER_HIGH);
 		RegisterSugarItem("Keybro_Can_MiloPowder_Opened", TIER_HIGH);
 
-		// --- Tier 1: Sweet Biscuits & Cookies (15 items — excludes savory SAO, Jatz, Shapes) ---
+		// --- Tier 1: Sweet Biscuits & Cookies (15 items -- excludes savory SAO, Jatz, Shapes) ---
 		RegisterSugarItem("Keybro_Zagorky_TimTam", TIER_LIGHT);
 		RegisterSugarItem("Keybro_Zagorky_TimTamDoubleCoat", TIER_LIGHT);
 		RegisterSugarItem("Keybro_Biscuit_IcedVoVo", TIER_LIGHT);
@@ -331,7 +332,7 @@ class KeybroSugarRushHelper
 		RegisterSugarItem("Keybro_Crackers_WagonWheels", TIER_LIGHT);
 		RegisterSugarItem("Keybro_Crackers_TinyTeddy", TIER_LIGHT);
 
-		// --- Tier 1: Sweet Cereals & Sweet Tinned Fruit (5 items — excludes Weet-Bix & Rice Bubbles) ---
+		// --- Tier 1: Sweet Cereals & Sweet Tinned Fruit (5 items -- excludes Weet-Bix & Rice Bubbles) ---
 		RegisterSugarItem("Keybro_Cereal_HoneyPuffs", TIER_LIGHT);
 		RegisterSugarItem("Keybro_Cereal_Milo", TIER_LIGHT);
 		RegisterSugarItem("Keybro_Cereal_NutriGrain", TIER_LIGHT);
