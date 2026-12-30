@@ -1,0 +1,36 @@
+[h1]Keybros NZ Wildlife[/h1]
+New Zealand animals and forest sounds for any map.
+
+Made by Kiwi DE, who did the animals, models and sounds. This is the Keybros version, with script and skin fixes by KeybroAU.
+
+[b]Don't run it with NZ Ambience & Wildlife.[/b] Both mods add the same animals, so use one or the other.
+
+[h1]Animals[/h1]
+[list]
+[*]Kiwi and possum, which come out at night
+[*]Weka
+[*]Kakapo, which steal small items from your gear
+[*]Moa, which charge if you get too close or fire an unsuppressed gun nearby
+[*]Tahr
+[*]Kunekune pigs you can pet and feed
+[*]Korora (little blue penguins) on beaches
+[/list]
+You can skin them for their own meat, and for feathers or pelts from some of them. Tui, bellbird, kea and kiwi calls play in the forests.
+
+[h1]What's different in this version[/h1]
+[list]
+[*]Kakapo, korora and possum skins load properly
+[*]Gunshots no longer search the whole area for animals
+[*]Scared kakapo and kunekune run properly instead of stopping early
+[*]Small animals only leave meat when you skin them
+[/list]
+
+[h1]Server setup[/h1]
+[list]
+[*]Add the mod to -mod= and copy Keybro.bikey from its keys folder into your server keys folder
+[*]Kiwi, possum, weka, kakapo and moa spawn by themselves
+[*]Tahr, kunekune and korora need the spawn files in Server_Files. The steps are in INSTALL_SERVER_FILES.txt
+[/list]
+Players need it too.
+
+Please don't reupload or repack this mod.
