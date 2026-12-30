@@ -1,0 +1,30 @@
+[h1]Keybros Aussie Wildlife[/h1]
+Koalas, drop bears and yowies for any map.
+
+[b]Needs Keybros Core.[/b] Your server won't start without it.
+
+[h1]Animals[/h1]
+[list]
+[*][b]Koala[/b]: mostly sits around, even if you walk right up to it. Bellows now and then, and runs off slowly if you hit it
+[*][b]Drop bear[/b]: looks like a koala. Drops from a tree if you walk past without looking, claws you and springs away
+[*][b]Yowie[/b]: over 2 metres tall and comes out at night. You'll hear it whoop in the distance before it runs you down
+[/list]
+Koalas call out and drop bears don't, so a quiet koala is a bad sign.
+
+You can skin all three with a knife for meat, bones and their own pelt. The meat cooks and the pelts tan like any other.
+
+[h1]Server setup[/h1]
+[list]
+[*]Add Keybros Core and then this mod to -mod=
+[*]Copy Keybro.bikey from the keys folder into your server keys folder
+[*]Add aussie_wildlife_types.xml from Server_Files to your mission. The steps are in INSTALL.txt
+[/list]
+Players need both mods too.
+
+The animals spawn by themselves in forest near players. After the first start you can change how many there are, how often they turn up and whether they're night only in KeybrosAussieWildlife.json, in your server profile folder.
+
+To spawn one with an admin tool: Animal_KB_Koala, Animal_KB_DropBear, Animal_KB_Yowie
+
+It's only been tested with one player so far, so try it on a test server first and leave a comment if something's off.
+
+Please don't reupload or repack this mod.

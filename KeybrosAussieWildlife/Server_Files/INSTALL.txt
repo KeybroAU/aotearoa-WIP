@@ -1,0 +1,25 @@
+Keybros Aussie Wildlife, server setup
+
+1. Get Keybros Core from the Workshop (3866229033). The server won't start without it.
+   Add @KeybrosCore and then @KeybrosAussieWildlife to -mod= and copy Keybro.bikey from the keys
+   folder into the server's keys folder. Players need both mods too.
+
+2. Put aussie_wildlife_types.xml in mpmissions\<your mission>\custom\ and add this to
+   cfgeconomycore.xml, above </economycore>:
+
+	<ce folder="custom">
+		<file name="aussie_wildlife_types.xml" type="types" />
+	</ce>
+
+3. Start the server. The animals spawn by themselves in forest near players, on any map.
+
+The first start writes KeybrosAussieWildlife.json in your server profile folder. In there:
+	MaxOnServer      how many can be alive at once. 0 turns that animal off
+	ChancePerMinute  percent chance of a new one, rolled once a minute
+	NightOnly        1 for night only
+	MinDistance      closest it can spawn to any player, in metres
+	MaxDistance      furthest it can spawn from a player, in metres
+	Spacing          distance from the next one of its kind, in metres
+Restart the server after changing it.
+
+To spawn one with an admin tool: Animal_KB_Koala, Animal_KB_DropBear, Animal_KB_Yowie
