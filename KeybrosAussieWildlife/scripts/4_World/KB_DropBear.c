@@ -6,6 +6,39 @@ enum KB_EDropBearState
 	RESTING
 }
 
+// Plays the claw swipe. The fox has no attack of its own, so the drop bear's animation set
+// (anim/dropbear.asi) has the swipe where the fox has its jump. DayZ's own jump command ends after a
+// tenth of a second when a script starts it, so this one sends the jump to the animation graph instead.
+class KB_DropBearSwipeCommand extends DayZAnimalCommandScript
+{
+	protected int m_KBJump;
+	protected int m_KBSpeed;
+	protected float m_KBTime;
+	protected bool m_KBSent;
+
+	void KB_DropBearSwipeCommand(DayZAnimal animal)
+	{
+		m_KBJump = animal.GetAnimInterface().BindCommand("CMD_JumpType");
+		m_KBSpeed = animal.GetAnimInterface().BindVariableFloat("speed");
+	}
+
+	override void PreAnimUpdate(float pDt)
+	{
+		PreAnim_SetFloat(m_KBSpeed, 0);
+		if (!m_KBSent)
+		{
+			m_KBSent = true;
+			PreAnim_CallCommand(m_KBJump, 1, 0);
+		}
+	}
+
+	override bool PostPhysUpdate(float pDt)
+	{
+		m_KBTime += pDt;
+		return m_KBTime < Animal_KB_DropBear.SWIPE_TIME;
+	}
+}
+
 // Sits still until someone walks past. If there is a tree next to them and they aren't looking, it
 // comes down out of that tree. Otherwise it runs at anyone who gets too close. It rushes in, swipes with
 // its claws and springs away to the side, then comes in again.
@@ -20,7 +53,8 @@ class Animal_KB_DropBear extends Animal_KB_Koala
 	static const float SWIPE_REACH = 2.4;
 	static const float SWIPE_HIT = 0.5;			// when the claws land, seconds into the animation
 	static const float SWIPE_TIME = 1.0;
-	static const float RETREAT_TIME = 0.75;
+	static const float SWIPE_ANGLE = 40.0;		// it has to be facing its prey this closely to swing
+	static const float RETREAT_TIME = 1.25;
 	static const float SWIPE_DELAY = 2.5;		// shortest time from one swipe to the next
 	// Measured on open ground: the fox's run is about 6.7 m/s at any speed setting from 2.5 to 4.5, and
 	// at 2.4 and under it only crawls. Stopping for half a second after every three brings a long chase
@@ -218,6 +252,13 @@ class Animal_KB_DropBear extends Animal_KB_Koala
 		}
 
 		input.OverrideHeading(true, heading * Math.DEG2RAD);
+		// Standing still it takes two seconds to turn around, so it keeps running until it faces its prey.
+		bool facing = Math.AbsFloat(Math.DiffAngle(heading, GetOrientation()[0])) <= SWIPE_ANGLE;
+		if (distance <= SWIPE_START && !facing)
+		{
+			input.OverrideMovementSpeed(true, CHASE_SPEED);
+			return;
+		}
 		if (distance <= SWIPE_START)
 		{
 			input.OverrideMovementSpeed(true, 0.0);
@@ -247,14 +288,12 @@ class Animal_KB_DropBear extends Animal_KB_Koala
 		m_KBStartSwipe = true;
 	}
 
-	// The fox has no attack of its own. The drop bear's animation set (anim/dropbear.asi) has the claw
-	// swipe where the fox has its jump, so the jump command plays it, for every player nearby.
 	override bool ModCommandHandlerInside(float pDt, int pCurrentCommandID, bool pCurrentCommandFinished)
 	{
 		if (m_KBStartSwipe && pCurrentCommandID == DayZAnimalConstants.COMMANDID_MOVE)
 		{
 			m_KBStartSwipe = false;
-			StartCommand_Jump();
+			StartCommand_Script(new KB_DropBearSwipeCommand(this));
 			return true;
 		}
 		return super.ModCommandHandlerInside(pDt, pCurrentCommandID, pCurrentCommandFinished);
