@@ -1,0 +1,22 @@
+[h1]Keybros Core[/h1]
+Shared mod the other Keybros mods need. It adds no items by itself.
+
+[b]You need this for:[/b]
+[list]
+[*]Keybros Kiwi Kai
+[*]Keybros Kiwi QOL
+[/list]
+More Keybros mods will use it later.
+
+[h1]Server setup[/h1]
+[list]
+[*]Add Keybros Core to -mod= before the other Keybros mods
+[*]Copy Keybro.bikey from the keys folder into your server keys folder
+[*]Restart the server
+[/list]
+Players need it too.
+
+[h1]What it does[/h1]
+When the server starts, it writes which Keybros mods are loaded, and their versions, to the script log. That makes it easier to help when something breaks. It doesn't send anything over the internet.
+
+We do count how many servers run our mods, using the public DZSA Launcher server list.

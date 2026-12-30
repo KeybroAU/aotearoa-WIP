@@ -2,7 +2,7 @@
 
 A small mod the other Keybros mods depend on. It adds no items. When a server starts, it writes the loaded Keybros mods and their versions to the script log. It sends nothing over the internet.
 
-Not packed, signed, published or tested in game yet.
+Not on the Workshop yet. It starts on a local DayZ 1.30 server with no script errors.
 
 ## Make a mod require it
 
@@ -12,7 +12,15 @@ Not packed, signed, published or tested in game yet.
 
 Servers then need Keybros Core in `-mod=`, before the mods that use it, and players need it too. A server that updates the mod without adding Keybros Core can fail to start, so tell server owners before changing a live mod.
 
-No mod requires it yet.
+Kiwi QOL and Kiwi Kai require it in this repository. The live Workshop versions don't yet.
+
+## Release order
+
+1. Publish Keybros Core using `workshop-description.txt`. Add its Workshop ID to `tools/keybros_workshop_ids.json`.
+2. Tell server owners to add it, and give them time. Servers known to run Kiwi Kai or Kiwi QOL are SandShack and CZ/SK FXVape (30 December 2026). Run the counter with `--list` for the current ones.
+3. Add Keybros Core as a required item on the Kiwi Kai and Kiwi QOL pages, then publish their updates together.
+
+**Don't publish a Kiwi Kai or Kiwi QOL update from this code before step 1.** Servers would need a mod they can't download.
 
 ## Count servers
 

@@ -187,7 +187,7 @@ class CfgPatches
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
-		requiredAddons[] = {"DZ_Data", "DZ_Gear_Food", "DZ_Gear_Drinks", "DZ_Scripts"};
+		requiredAddons[] = {"DZ_Data", "DZ_Gear_Food", "DZ_Gear_Drinks", "DZ_Scripts", "KeybrosCore"};
 	};
 };
 
