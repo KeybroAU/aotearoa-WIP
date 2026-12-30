@@ -10,7 +10,7 @@ Not on the Workshop yet. It starts on a local DayZ 1.30 server with no script er
 2. Repack and sign the mod with the existing Keybro key.
 3. On the mod's Workshop page, add Keybros Core as a required item.
 
-Servers then need Keybros Core in `-mod=`, before the mods that use it, and players need it too. A server that updates the mod without adding Keybros Core can fail to start, so tell server owners before changing a live mod.
+Servers then need Keybros Core in `-mod=`, before the mods that use it, and players need it too. A server that updates the mod without adding Keybros Core doesn't start: it stops at an "Addon 'KeybrosKiwiKai_Food' requires addon 'KeybrosCore'" pop-up that isn't written to the log. So tell server owners before changing a live mod.
 
 Kiwi QOL and Kiwi Kai require it in this repository. The live Workshop versions don't yet.
 
