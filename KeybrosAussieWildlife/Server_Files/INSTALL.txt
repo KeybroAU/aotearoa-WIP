@@ -11,9 +11,13 @@ Keybros Aussie Wildlife, server setup
 		<file name="aussie_wildlife_types.xml" type="types" />
 	</ce>
 
-3. Start the server. The animals spawn by themselves in forest near players, on any map.
+3. Start the server. The mod finds out which map is loaded and the animals spawn by
+   themselves in forest near players. Made for Chernarus, Livonia and Nasdara.
 
-The first start writes KeybrosAussieWildlife.json in your server profile folder. In there:
+The first start on a map makes a Keybro folder in your server profile folder, with a settings file
+for that map: KeybrosAussieWildlife_chernarusplus.json, KeybrosAussieWildlife_enoch.json (Livonia) or
+KeybrosAussieWildlife_nasdara.json. An older KeybrosAussieWildlife.json is moved in there for you.
+In the file:
 	MaxOnServer      how many can be alive at once. 0 turns that animal off
 	ChancePerMinute  percent chance of a new one, rolled once a minute
 	NightOnly        1 for night only

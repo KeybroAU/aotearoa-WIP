@@ -1,0 +1,40 @@
+Keybros NZ Wildlife, server setup
+
+1. Get Keybros Core from the Workshop (3866229033). The server won't start without it.
+   Add @KeybrosCore and then @KeybrosNZWildlife to -mod= and copy Keybro.bikey from the keys
+   folder into the server's keys folder. Players need both mods too.
+
+2. Put nz_wildlife_types.xml in mpmissions\<your mission>\custom\ and add this to
+   cfgeconomycore.xml, above </economycore>:
+
+	<ce folder="custom">
+		<file name="nz_wildlife_types.xml" type="types" />
+	</ce>
+
+3. Start the server. The mod finds out which map is loaded and all the animals spawn by
+   themselves near players. Made for Chernarus, Livonia and Nasdara.
+
+The first start on a map makes a Keybro folder in your server profile folder, with a settings file
+for that map: KeybrosNZWildlife_chernarusplus.json, KeybrosNZWildlife_enoch.json (Livonia) or
+KeybrosNZWildlife_nasdara.json. For each animal:
+	Where            forest, deepforest, rural (away from buildings and roads), open (rural with no
+	                 trees) or beach (beside the sea or a lake. Rare on Nasdara)
+	MaxOnServer      how many can be alive at once. 0 turns that animal off
+	MaxNearby        how many can be within NearbyDistance metres of a player
+	GroupMin/Max     how many turn up together
+	CheckSeconds     how often it rolls for new ones
+	DayChance        percent chance on each roll by day. 0 for night only
+	NightChance      percent chance on each roll at night
+	NightStart/End   the hours that count as night for that animal
+	MinHeight        lowest ground it spawns on, in metres above sea level
+	MinDistance      closest it can spawn to any player, in metres
+	MaxDistance      furthest it can spawn from a player, in metres
+Restart the server after changing it. To go back to the defaults, delete the file.
+
+Animals are taken away once every player is over 1 km from them, or over 100 m outside their hours
+(when the chance for that time of day is 0).
+
+Already spawning tahr, kunekune or korora with territory files in the custom folder? That keeps
+working, and the mod leaves that animal to them. Those files only fit Chernarus. To use the settings
+file instead, take the lines back out of cfgenvironment.xml, events.xml and cfgeventspawns.xml and
+delete tahr_territories.xml, kunekune_territories.xml and korora_territories.xml.

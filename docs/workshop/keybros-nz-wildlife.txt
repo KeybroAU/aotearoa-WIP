@@ -1,5 +1,5 @@
 [h1]Keybros NZ Wildlife[/h1]
-New Zealand animals and forest sounds for any map.
+New Zealand animals and forest sounds for Chernarus, Livonia and Nasdara. It works out which map you're on by itself.
 
 Made by Kiwi DE, who did the animals, models and sounds. This is the Keybros version, with script and skin fixes by KeybroAU.
 
@@ -15,7 +15,7 @@ Made by Kiwi DE, who did the animals, models and sounds. This is the Keybros ver
 [*]Moa, which charge if you get too close or fire an unsuppressed gun nearby
 [*]Tahr
 [*]Kunekune pigs you can pet and feed
-[*]Korora (little blue penguins) on beaches
+[*]Korora (little blue penguins) on beaches, or beside lakes on Livonia. You'll hardly ever see them on Nasdara, there's almost no water
 [/list]
 You can skin them for their own meat, and for feathers or pelts from some of them. Tui, bellbird, kea and kiwi calls play in the forests.
 
@@ -31,9 +31,13 @@ You can skin them for their own meat, and for feathers or pelts from some of the
 [list]
 [*]Add Keybros Core to -mod=, then this mod after it. The server won't start without the core
 [*]Copy Keybro.bikey from its keys folder into your server keys folder
-[*]Kiwi, possum, weka, kakapo and moa spawn by themselves
-[*]Tahr, kunekune and korora need the spawn files in Server_Files. The steps are in INSTALL_SERVER_FILES.txt
+[*]Add nz_wildlife_types.xml from Server_Files to your mission. The steps are in INSTALL.txt
+[*]All the animals spawn by themselves
 [/list]
 Players need both mods.
+
+After the first start there's a Keybro folder in your server profile folder with a json for your map. You can change how many of each animal there are, when they come out and how close they spawn.
+
+Already spawning tahr, kunekune or korora from the old territory files? That keeps working, and the mod won't double them up.
 
 Please don't reupload or repack this mod.

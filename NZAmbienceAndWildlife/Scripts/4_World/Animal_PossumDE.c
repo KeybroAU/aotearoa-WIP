@@ -1,7 +1,6 @@
 class Animal_PossumDE extends Animal_VulpesVulpes
 {
 	protected ref Timer m_DeathTimer;
-	protected ref Timer m_NocturnalTimer;
 	protected ref Timer m_RoamTimer;
 	protected ref Timer m_ClientSoundTimer;
 	protected EffectSound m_PossumSound;
@@ -20,9 +19,6 @@ class Animal_PossumDE extends Animal_VulpesVulpes
 
 		if (GetGame().IsServer() || !GetGame().IsMultiplayer())
 		{
-			m_NocturnalTimer = new Timer(CALL_CATEGORY_GAMEPLAY);
-			m_NocturnalTimer.Run(1.0, this, "CheckNocturnalTime", NULL, false);
-
 			m_TargetHeading = Math.RandomFloat(-180.0, 180.0);
 			m_WanderTimer = Math.RandomFloat(2.0, 5.0);
 			m_WasFleeing = false;
@@ -47,10 +43,6 @@ class Animal_PossumDE extends Animal_VulpesVulpes
 		{
 			m_DeathTimer.Stop();
 		}
-		if (m_NocturnalTimer)
-		{
-			m_NocturnalTimer.Stop();
-		}
 		if (m_RoamTimer)
 		{
 			m_RoamTimer.Stop();
@@ -65,21 +57,6 @@ class Animal_PossumDE extends Animal_VulpesVulpes
 		}
 	}
 
-	void CheckNocturnalTime()
-	{
-		if (!IsAlive())
-		{
-			return;
-		}
-
-		int year, month, day, hour, minute;
-		GetGame().GetWorld().GetDate(year, month, day, hour, minute);
-
-		if (hour >= 6 && hour < 19)
-		{
-			GetGame().ObjectDelete(this);
-		}
-	}
 	void UpdateServerMovement()
 	{
 		if (!IsAlive())

@@ -1,7 +1,6 @@
 class Animal_KiwiDE extends Animal_GallusGallusDomesticusF_Brown
 {
 	protected ref Timer m_DeathTimer;
-	protected ref Timer m_NocturnalTimer;
 	protected ref Timer m_RoamTimer;
 	protected ref Timer m_ClientSoundTimer;
 	protected EffectSound m_KiwiSound;
@@ -19,9 +18,6 @@ class Animal_KiwiDE extends Animal_GallusGallusDomesticusF_Brown
 
 		if (GetGame().IsServer() || !GetGame().IsMultiplayer())
 		{
-			m_NocturnalTimer = new Timer(CALL_CATEGORY_GAMEPLAY);
-			m_NocturnalTimer.Run(30.0, this, "CheckNocturnalTime", NULL, true);
-
 			m_TargetHeading = Math.RandomFloat(-180.0, 180.0);
 			m_WasFleeing = false;
 
@@ -45,10 +41,6 @@ class Animal_KiwiDE extends Animal_GallusGallusDomesticusF_Brown
 		{
 			m_DeathTimer.Stop();
 		}
-		if (m_NocturnalTimer)
-		{
-			m_NocturnalTimer.Stop();
-		}
 		if (m_RoamTimer)
 		{
 			m_RoamTimer.Stop();
@@ -64,22 +56,6 @@ class Animal_KiwiDE extends Animal_GallusGallusDomesticusF_Brown
 		if (m_RustleSound)
 		{
 			m_RustleSound.SoundStop();
-		}
-	}
-
-	void CheckNocturnalTime()
-	{
-		if (!IsAlive())
-		{
-			return;
-		}
-
-		int year, month, day, hour, minute;
-		GetGame().GetWorld().GetDate(year, month, day, hour, minute);
-
-		if (hour >= 5 && hour < 21)
-		{
-			GetGame().ObjectDelete(this);
 		}
 	}
 

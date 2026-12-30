@@ -5,7 +5,9 @@ NZ animals and bird calls for DayZ, made by Kiwi DE. This is the only wildlife m
 - Animals: kiwi, possum, tahr, kakapo, weka, korora, kunekune and moa.
 - Bird calls: tui, bellbird, kea, kiwi and a forest loop.
 - This folder is the source. Kiwi DE's packed and signed copy is in `@NZAmbienceAndWildlife/`.
-- Server setup is in `@NZAmbienceAndWildlife/Server_Files/INSTALL_SERVER_FILES.txt`.
+- `tools/build_wildlife_mod.py` builds the Keybros version from it. Its server setup is in `Server_Files/INSTALL.txt` here.
+- The scripts detect the map, spawn all the animals and write the settings to `Keybro` in the server profile folder.
+- Kiwi DE's own version is set up with `@NZAmbienceAndWildlife/Server_Files/INSTALL_SERVER_FILES.txt`.
 
 ## Before repacking
 
