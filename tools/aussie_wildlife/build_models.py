@@ -193,7 +193,7 @@ def visual(a, level, pose=None, skinned=True):
         w = a.weights(root)
         pp, pn = pose(pts, nor, w) if pose else (pts, nor)
         lod.add(pp, faces, pn, uvs, tex + "_fur_ca.paa", FUR_RVMAT, w if skinned else None, select=("fur",))
-    lod.props["lodnoshadow"] = "1" if level < 2 else "0"
+    lod.props["lodnoshadow"] = "1" if level < 3 else "0"   # DayZ gives up on shadows from more than about 4000 faces
     lod.props["autocenter"] = "0"
     return lod
 

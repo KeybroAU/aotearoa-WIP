@@ -1300,8 +1300,27 @@ class CfgVehicles
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
 		hiddenSelectionsMaterials[] = {};
-		weight = 9000;
+		weight = 3000;
 		itemSize[] = {4, 4};
+		inventorySlot[] = {};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 100;
+					healthLevels[] =
+					{
+						{1.0, {}},
+						{0.7, {}},
+						{0.5, {}},
+						{0.3, {}},
+						{0.0, {}}
+					};
+				};
+			};
+		};
 		class Skinning
 		{
 			class BloodInfectionSettings
@@ -1322,8 +1341,27 @@ class CfgVehicles
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
 		hiddenSelectionsMaterials[] = {};
-		weight = 30000;
+		weight = 24000;
 		itemSize[] = {6, 6};
+		inventorySlot[] = {};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 100;
+					healthLevels[] =
+					{
+						{1.0, {}},
+						{0.7, {}},
+						{0.5, {}},
+						{0.3, {}},
+						{0.0, {}}
+					};
+				};
+			};
+		};
 		class Skinning
 		{
 			class BloodInfectionSettings

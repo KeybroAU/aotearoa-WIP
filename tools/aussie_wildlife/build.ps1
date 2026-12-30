@@ -11,7 +11,7 @@ param(
 	[Parameter(Mandatory = $true)][string]$Out,
 	[string]$Key = "",
 	[string]$Tools = "",
-	[string]$DayZ = ""
+	[string]$Vanilla = ""
 )
 $ErrorActionPreference = "Stop"
 $name = "KeybrosAussieWildlife"
@@ -45,9 +45,23 @@ foreach ($png in Get-ChildItem $stage -Recurse -Filter *.png) {
 }
 
 Write-Host "Models"
+# The models use these vanilla materials, and binarize bakes them in, so it has to find them.
+# -Vanilla is the folder that holds DayZ's unpacked DZ folder. Without it: P:, then the project
+# drive folder from the DayZ Tools settings.
+if (-not $Vanilla) {
+	$settings = Get-Content "$Tools\settings.ini" -ErrorAction SilentlyContinue
+	$project = $settings | Where-Object { $_ -match '^path=' } | ForEach-Object { $_.Substring(5) }
+	$Vanilla = @("P:\") + $project | Where-Object { Test-Path "$_\DZ\data\data\penetration\meatbones.rvmat" } | Select-Object -First 1
+	if (-not $Vanilla) { throw "Can't find the unpacked DZ folder. Pass -Vanilla with the folder that holds it." }
+}
+foreach ($file in "dz\animals\sus_scrofa\data\wild_boar_fur_sh.rvmat", "dz\data\data\penetration\meatbones.rvmat", "dz\data\data\penetration\meatbones.bisurf") {
+	New-Item -ItemType Directory -Force (Split-Path "$work\$file") | Out-Null
+	Copy-Item "$Vanilla\$file" "$work\$file"
+}
 Push-Location $work
 & $binarize "-targetBonesInterval=56" "-maxProcesses=4" "-always" "-silent" "-addon=$work" "-textures=$work\tex" "-binpath=$Tools\Bin\Binarize" "$stage\data" "$bin\data" "*.p3d" | Out-File "$work\binarize.log"
 Pop-Location
+if (Select-String -Path "$work\binarize.log" -Pattern "not loaded" -Quiet) { throw "binarize could not load a material. See $work\binarize.log" }
 foreach ($p3d in Get-ChildItem "$stage\data" -Filter *.p3d) {
 	$built = Join-Path "$bin\data" $p3d.Name
 	if (-not (Test-Path $built)) { throw "$($p3d.Name) was not binarized. See $work\binarize.log" }

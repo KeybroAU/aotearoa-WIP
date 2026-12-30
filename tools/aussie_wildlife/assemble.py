@@ -155,7 +155,7 @@ def build(name):
     report(name, lods)
     if not man:
         pose = lying(a)
-        dead = [B.visual(a, i, pose, skinned=False) for i in range(3)]
+        dead = [B.visual(a, i, pose, skinned=False) for i in range(4)]
         pv, _ = pose(a.v, a.n, a.weights(a.v))
         flat = hulls(a, FOX_HIT, pv)
         dead += [solid(pv, dict(koala=9, dropbear=60)[name], {"autocenter": "0"}), item_memory(pv, (.35, .9, .35)), ground(),
