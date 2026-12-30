@@ -28,6 +28,7 @@ class CfgPatches
 			"DZ_AI",
 			"DZ_Animals",
 			"DZ_Animals_vulpes_vulpes",
+			"DZ_Animals_ursus_arctos",
 			"DZ_Animals_sus_scrofa",
 			"DZ_Characters_Zombies",
 			"DZ_Gear_Food",
@@ -64,6 +65,26 @@ class CfgMods
 			{
 				value = "";
 				files[] = {"KeybrosAussieWildlife/scripts/5_Mission"};
+			};
+		};
+	};
+};
+
+class CfgAmmo
+{
+	class MeleeDamage;
+	class MeleeBear: MeleeDamage
+	{
+		class DamageApplied;
+	};
+	// KB_Yowie.c lands every hit on the torso, so the health here is what an unarmoured player loses.
+	class MeleeKBYowie: MeleeBear
+	{
+		class DamageApplied: DamageApplied
+		{
+			class Health
+			{
+				damage = 25;
 			};
 		};
 	};
@@ -958,7 +979,7 @@ class CfgVehicles
 		spottedSounds = "";
 		chaseSounds = "";
 		idleSounds = "";
-		meleeAmmo = "MeleeBear";
+		meleeAmmo = "MeleeKBYowie";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
 		hiddenSelectionsMaterials[] = {};
@@ -967,7 +988,7 @@ class CfgVehicles
 			class AttackLong
 			{
 				attackName = "attackLong";
-				ammoType = "MeleeBear";
+				ammoType = "MeleeKBYowie";
 				stanceName = "erect";
 				moveAnimNames[] = {"run", "sprint"};
 				minDistance = 0.75;
@@ -982,7 +1003,7 @@ class CfgVehicles
 			class AttackRun
 			{
 				attackName = "attackRun";
-				ammoType = "MeleeBear";
+				ammoType = "MeleeKBYowie";
 				stanceName = "erect";
 				moveAnimNames[] = {"run", "sprint"};
 				minDistance = 0.5;
@@ -997,7 +1018,7 @@ class CfgVehicles
 			class AttackShort
 			{
 				attackName = "attackShort";
-				ammoType = "MeleeBear";
+				ammoType = "MeleeKBYowie";
 				stanceName = "erect";
 				moveAnimNames[] = {"idle", "walk"};
 				minDistance = 0.5;
@@ -1012,7 +1033,7 @@ class CfgVehicles
 			class AttackShortLow
 			{
 				attackName = "attackShortLow";
-				ammoType = "MeleeBear";
+				ammoType = "MeleeKBYowie";
 				stanceName = "erect";
 				moveAnimNames[] = {"idle", "walk", "run"};
 				minDistance = 0;

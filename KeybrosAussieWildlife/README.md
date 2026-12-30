@@ -6,7 +6,7 @@ Australian animals for DayZ. Not tested in game yet, so don't put it on a live s
 
 | Animal | What it does | What you get |
 | --- | --- | --- |
-| Koala | Mostly sits around. Bellows now and then. Runs, badly, if you get close | 2 to 3 koala legs, a pelt, bones |
+| Koala | Mostly sits around, even if you walk right up to it. Bellows now and then. Runs off, slowly, when you hit it | 2 to 3 koala legs, a pelt, bones |
 | Drop Bear | Looks like a koala. Drops on you from a tree if you walk past without looking, then chases and bites | 3 to 5 steaks, a pelt, bones |
 | Yowie | Comes out at night. Over 2 m tall, whoops in the distance, runs you down and hits like a bear | 8 steaks, a huge pelt, guts, bones |
 

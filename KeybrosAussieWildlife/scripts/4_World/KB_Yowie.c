@@ -2,6 +2,9 @@
 // attacks and the health are in config.cpp.
 class Animal_KB_Yowie extends ZombieMaleBase
 {
+	static const float STAND_OFF = 1.5;		// metres it keeps from whoever it is hitting
+
+	protected bool m_KBStandingOff;
 	protected ref Timer m_KBVoiceTimer;
 	protected EffectSound m_KBVoice;
 	protected float m_KBRoarWait;
@@ -35,6 +38,72 @@ class Animal_KB_Yowie extends ZombieMaleBase
 	override bool CanBeSkinned()
 	{
 		return !IsAlive() && !GetIsFrozen();
+	}
+
+	// The infected walk right into their target, which puts the player's view inside the fur.
+	override bool ModCommandHandlerInside(float pDt, int pCurrentCommandID, bool pCurrentCommandFinished)
+	{
+		DayZInfectedInputController input = GetInputController();
+		if (input && GetGame().IsServer())
+		{
+			bool close = false;
+			EntityAI target = input.GetTargetEntity();
+			if (target && target.IsAlive())
+			{
+				vector toTarget = target.GetPosition() - GetPosition();
+				toTarget[1] = 0;
+				close = toTarget.Length() < STAND_OFF;
+			}
+
+			if (close)
+			{
+				input.OverrideMovementSpeed(true, 0.0);
+			}
+			else if (m_KBStandingOff)
+			{
+				input.OverrideMovementSpeed(false, 0.0);
+			}
+			m_KBStandingOff = close;
+		}
+		return super.ModCommandHandlerInside(pDt, pCurrentCommandID, pCurrentCommandFinished);
+	}
+
+	// The infected hit a random body part, and an arm or a leg only passes on a small part of the damage.
+	override bool FightLogic(int pCurrentCommandID, DayZInfectedInputController pInputController, float pDt)
+	{
+		PlayerBase player = PlayerBase.Cast(m_ActualTarget);
+		if (!player || pCurrentCommandID != DayZInfectedConstants.COMMANDID_ATTACK)
+		{
+			return super.FightLogic(pCurrentCommandID, pInputController, pDt);
+		}
+
+		DayZInfectedCommandAttack attack = GetCommand_Attack();
+		if (attack && attack.WasHit() && vector.Distance(player.GetPosition(), GetPosition()) <= m_ActualAttackType.m_Distance)
+		{
+			HitPlayer(player, m_ActualAttackType.m_IsHeavy == 1);
+		}
+		return true;
+	}
+
+	// Blocking works the same way as it does against the infected.
+	void HitPlayer(PlayerBase player, bool heavy)
+	{
+		string component = "dmgZone_torso";
+		string ammo = "MeleeKBYowie";
+		if (player.GetMeleeFightLogic() && player.GetMeleeFightLogic().IsInBlock())
+		{
+			float angle = Math.RAD2DEG * Math.AbsFloat(Math3D.AngleFromPosition(player.GetPosition(), MiscGameplayFunctions.GetHeadingVector(player), GetPosition()));
+			if (angle <= GameConstants.AI_MAX_BLOCKABLE_ANGLE)
+			{
+				component = player.GetHitComponentForAI();
+				ammo = "Dummy_Light";
+				if (heavy)
+				{
+					ammo = "MeleeZombie";
+				}
+			}
+		}
+		DamageSystem.CloseCombatDamageName(this, player, component, ammo, player.ModelToWorld(player.GetDefaultHitPosition()));
 	}
 
 	// Nobody sneaks up and stabs a yowie, and it doesn't crawl with a bad leg.
