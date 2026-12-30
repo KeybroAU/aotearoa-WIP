@@ -6,6 +6,7 @@ Shared mod the other Keybros mods need. It adds no items by itself.
 [*]Keybros Kiwi Kai
 [*]Keybros Kiwi QOL
 [*]Keybros NZ Wildlife
+[*]Keybros Aussie Wildlife
 [/list]
 All new Keybros mods will need it too.
 
