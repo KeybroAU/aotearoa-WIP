@@ -218,8 +218,8 @@ def pelt(a):
         under = tri[:, ::-1]
         lod.add(bottom, under, mesh.normals(bottom, under), uv + (0, .5), tex + "_co.paa", tex + ".rvmat", select=("camo",))
         if i < 2:
-            rim(a, lod, top, flat, 260 if i == 0 else 120)
-        lod.props["lodnoshadow"] = "0"
+            rim(a, lod, top, flat, tri, 900 if i == 0 else 300)
+        lod.props["lodnoshadow"] = "0" if i == 2 else "1"       # the plain level casts the shadow
         lods.append(lod)
     top = levels[0][0]
     box = np.vstack([top, levels[0][1]])
@@ -240,51 +240,82 @@ def pelt(a):
     pelt_texture(a)
 
 
-def rim(a, lod, top, flat, count):
-    """Loose fur around the edge and over the back."""
+PELT = dict(koala=.42, dropbear=.60, yowie=.85)          # half the hide's width in metres, for the size of the hair
+
+
+def pelt_colour(a, x, z):
+    """Fur colour at a point of the hide, x and z about -1 to 1: darker spine, paler belly edges."""
+    s = PELT[a.name]
+    p = np.stack([x * s, np.zeros_like(x), z * s], 1).astype(np.float32)
+    tones = np.float32(a.spec["tones"])
+    c = np.tile(tones[0], (len(p), 1))
+    c = skins.mix(c, tones[1], skins.smooth(.34 - np.abs(x) + skins.cloud(p, .12) * .07, 0, .34) * .75)
+    c = skins.mix(c, tones[3], skins.smooth(skins.cloud(p, .15), .2, 1.6) * .55)
+    c = skins.mix(c, tones[2], skins.smooth(np.hypot(x, z) + skins.cloud(p, .08) * .06, .60, 1.0) * .75)
+    return c * (1 + .06 * skins.cloud(p + 6, .05))[:, None]
+
+
+def rim(a, lod, top, flat, tri, count):
+    """Loose fur over the back and hanging past the edge, in the hide's own colours."""
     rng = np.random.default_rng(5)
     s = a.spec
-    pick = rng.integers(1, len(top), count)
-    root = top[pick]
-    out = np.stack([flat[pick, 0], np.zeros(count), flat[pick, 1]], 1) + np.array((0, 0, -.5))
-    out += rng.normal(0, .15, out.shape) * (1, 0, 1)
+    # anywhere on the hide, by area, with a second helping around the edge
+    corner = top[tri]
+    area = np.linalg.norm(np.cross(corner[:, 1] - corner[:, 0], corner[:, 2] - corner[:, 0]), axis=1)
+    far = np.linalg.norm(flat[tri].mean(1), axis=1) > np.percentile(np.linalg.norm(flat[tri].mean(1), axis=1), 72)
+    area = area / area.sum() + far * .7 * area / (area * far).sum()
+    pick = rng.choice(len(tri), count, p=area / area.sum())
+    r = np.sort(rng.random((count, 2)), 1)
+    bary = np.stack([r[:, 0], r[:, 1] - r[:, 0], 1 - r[:, 1]], 1)
+    root, at = np.einsum("ij,ijk->ik", bary, corner[pick]), np.einsum("ij,ijk->ik", bary, flat[tri[pick]])
+    out = np.stack([at[:, 0] * .8, np.zeros(count), at[:, 1] * .6 - .55], 1)
+    out += rng.normal(0, .16, out.shape) * (1, 0, 1)
     out /= np.linalg.norm(out, axis=1, keepdims=True)
     side = np.stack([out[:, 2], np.zeros(count), -out[:, 0]], 1)
-    ln, wd = min(s["length"] * 1.3, .10), min(s["width"] * 1.5, .09)
-    row = np.where(rng.random(count) < .7, 0, 1)
+    ln = (min(s["length"] * 1.25, .085) * rng.uniform(.75, 1.25, count))[:, None]
+    wd = (min(s["width"] * 1.25, .075) * rng.uniform(.8, 1.2, count))[:, None]
+    colour = pelt_colour(a, at[:, 0], at[:, 1])
+    row = np.linalg.norm(colour[:, None] - a.rows[None], axis=2).argmin(1)
     tile = rng.integers(0, skins.TILES, count)
     pts, uvs = [], []
     for t in (0, 1):
         for x in (0, 1):
-            pts.append(root + out * ln * t + side * wd * (x - .5) + np.array((0, .004 + .010 * t * (1 - .5 * t), 0)))
-            uvs.append(np.stack(skins.card_uv(row, tile, len(s["rows"]), np.full(count, float(x)), t), 1))
+            pts.append(root + out * ln * t + side * wd * (x - .5) + np.array((0, .002 + .011 * t, 0)))
+            uvs.append(np.stack(skins.card_uv(row, tile, len(a.rows), np.full(count, float(x)), t), 1))
     pts, uvs = np.stack(pts, 1).reshape(-1, 3), np.stack(uvs, 1).reshape(-1, 2)
     pts[:, 1] = np.maximum(pts[:, 1], .006)
     faces = [t for i in range(count) for o in (i * 4,) for u in ((o, o + 2, o + 1), (o + 1, o + 2, o + 3)) for t in (u, u[::-1])]
-    lod.add(pts, faces, None, uvs, f"{B.MOD}\\data\\{a.name}\\{a.name}_fur_ca.paa", B.FUR_RVMAT, select=("zbytek",))
+    up = np.tile((0.0, 1.0, 0.0), (len(pts), 1))
+    lod.add(pts, faces, up, uvs, f"{B.MOD}\\data\\{a.name}\\{a.name}_fur_ca.paa", B.FUR_RVMAT, select=("zbytek",))
 
 
-def pelt_texture(a, size=1024):
-    y, x = np.mgrid[0:size // 2, 0:size]
-    fx, fz = (x / size - .5) * 2.3, (y / (size // 2) - .5) * 2.3
-    s = dict(koala=.42, dropbear=.6, yowie=.85)[a.name]
-    p = np.stack([fx * s, np.zeros_like(fx), fz * s], -1).reshape(-1, 3).astype(np.float32)
-    f = np.stack([fx * .8, np.zeros_like(fx), np.full_like(fx, -1.0)], -1).reshape(-1, 3)
-    f = (f / np.linalg.norm(f, axis=1, keepdims=True)).astype(np.float32)
-    rows = np.float32(a.spec["rows"])
-    r = np.hypot(p[:, 0] / s, p[:, 2] / s)
-    c = np.tile(rows[0] * .95, (len(p), 1))
-    c = skins.mix(c, rows[1], skins.smooth(.30 - np.abs(p[:, 0] / s) + skins.cloud(p, .12) * .06, 0, .3) * .7)
-    c = skins.mix(c, rows[3], skins.smooth(skins.cloud(p, .15), .2, 1.5) * .6)
-    c = skins.mix(c, rows[2], skins.smooth(r + skins.cloud(p, .08) * .05, .62, .95) * .7)
-    k = 2.0 if a.name == "yowie" else 1.0
-    h = skins.strands(p, f, .0024 * k, .03 * k) * .62 + skins.strands(p + 5, f, .006 * k, .06 * k) * .55
-    fur = c * (.98 + .20 * np.clip(h, -1.8, 1.8))[:, None]
-    vein = np.exp(-(skins.cloud(p + 7, .10) / .05) ** 2)
-    hide = np.float32([176, 142, 116]) * (1 + .07 * skins.cloud(p, .05) + .05 * skins.noise(p, .004))[:, None]
-    hide = skins.mix(hide, [138, 78, 66], np.clip(vein * .35 + skins.smooth(skins.cloud(p + 2, .16), .5, 1.6) * .5, 0, 1))
-    img = np.vstack([fur.reshape(size // 2, size, 3), hide.reshape(size // 2, size, 3)])
-    hh = np.vstack([h.reshape(size // 2, size), (skins.noise(p, .006) * .4).reshape(size // 2, size)])
+def pelt_texture(a, size=2048):
+    half = size // 2
+    y, x = np.mgrid[0:half, 0:size]
+    fx, fz = ((x / size - .5) * 2.3).ravel(), ((y / half - .5) * 2.3).ravel()
+    s = PELT[a.name]
+    p = np.stack([fx * s, np.zeros_like(fx), fz * s], 1).astype(np.float32)
+    d = np.stack([fx * .8, fz * .6 - .55], 1)
+    d /= np.linalg.norm(d, axis=1, keepdims=True)
+    texel = size / 2.3 / s                                  # texels in a metre
+    step, where = np.zeros((size, size, 2), np.float32), np.zeros((size, size, 3), np.float32)
+    area = np.zeros((size, size), bool)
+    step[:half], where[:half], area[:half] = (d * texel * (1, .5)).reshape(half, size, 2), p.reshape(half, size, 3), True
+    length, width = a.spec["hair"][0], 2.0
+    img = skins.comb(step, area, where, length, width, int(6 * half * size / (length * texel * .8 * width)))[:half]
+    fur, _, rise = skins.furred(pelt_colour(a, fx, fz), img.reshape(-1, 3).astype(np.float32))
+    # leather: creamy, blotched where fat and flesh were scraped, thin veins, darker dried edge
+    r = np.hypot(fx, fz)
+    grain = skins.noise(p, .0035) * .5 + skins.noise(p + 1, .008) * .5
+    fold = np.exp(-(skins.cloud(p * [1, 1, .5] + 3, .09) / .06) ** 2)
+    hide = np.float32([184, 150, 122]) * (1 + .08 * skins.cloud(p, .06) + .06 * grain - .10 * fold)[:, None]
+    hide = skins.mix(hide, [206, 184, 156], skins.smooth(skins.cloud(p + 12, .10), .2, 1.4) * .55)
+    hide = skins.mix(hide, [146, 84, 68], skins.smooth(skins.cloud(p + 2, .13), .4, 1.7) * .55)
+    vein = np.exp(-(skins.cloud(p + 7, .16) / .022) ** 2) * skins.smooth(skins.cloud(p + 9, .2), -.3, .8)
+    hide = skins.mix(hide, [128, 70, 62], vein * .40)
+    hide = skins.mix(hide, [122, 84, 58], skins.smooth(r + skins.cloud(p, .05) * .05, .62, 1.0) * .6)
+    img = np.vstack([fur.reshape(half, size, 3), hide.reshape(half, size, 3)])
+    hh = np.vstack([rise.reshape(half, size), (grain * .5 - fold * 1.2 - vein * .3).reshape(half, size)])
     out = B.DATA / a.name
     skins.Image.fromarray(np.uint8(np.clip(img, 0, 255))).save(out / f"{a.name}_pelt_co.png")
-    skins.normal_map(hh, np.ones((size, size), bool), 1.4).resize((512, 512)).save(out / f"{a.name}_pelt_nohq.png")
+    skins.normal_map(hh, np.ones((size, size), bool), 1.6).resize((half, half), skins.Image.LANCZOS).save(out / f"{a.name}_pelt_nohq.png")

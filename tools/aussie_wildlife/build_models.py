@@ -1,6 +1,6 @@
 """Build the koala, drop bear and yowie: models, textures and dead bodies.
 
-    pip install bpy numpy scipy scikit-image xatlas fast-simplification pillow
+    pip install bpy numpy scipy scikit-image xatlas fast-simplification pillow opencv-python-headless
     python build_models.py [koala dropbear yowie]
 
 Writes .p3d sources and .png textures into KeybrosAussieWildlife/data. The .png files become .paa,
@@ -25,13 +25,13 @@ FUR_RVMAT = "dz\\animals\\sus_scrofa\\data\\wild_boar_fur_sh.rvmat"   # what Kiw
 SPEC = dict(
     koala=dict(make=lambda: animals.koala(), base=skins.koala_base, skin=skins.koala_skin, faces=(9000, 4600, 2200, 1000),
                cards=(2600, 1300, 500, 0), length=.034, width=.034, lift=.42, segments=1, tau=.013,
-               rows=[[146, 141, 138], [118, 112, 108], [226, 221, 212], [168, 156, 144]], strength=1.5, droop=.0, curl=.5),
+               tones=[[108, 104, 101], [82, 78, 76], [176, 170, 160], [122, 110, 100]], strength=1.5, hair=(.024, 2.4), droop=.0, curl=.5),
     dropbear=dict(make=lambda: animals.koala(True), base=skins.koala_base, skin=skins.koala_skin, faces=(10500, 5200, 2500, 1100),
                   cards=(2900, 1400, 500, 0), length=.050, width=.042, lift=.45, segments=1, tau=.016,
-                  rows=[[88, 76, 68], [56, 48, 45], [150, 134, 116], [112, 78, 54]], strength=1.7, droop=.1, curl=.6),
+                  tones=[[88, 76, 68], [56, 48, 45], [150, 134, 116], [112, 78, 54]], strength=1.7, hair=(.032, 2.6), droop=.1, curl=.6),
     yowie=dict(make=animals.yowie, base=skins.yowie_base, skin=skins.yowie_skin, faces=(11000, 5400, 2600, 1200),
                cards=(3400, 1700, 600, 0), length=.150, width=.085, lift=.30, segments=2, tau=.022,
-               rows=[[98, 62, 38], [58, 39, 29], [132, 92, 62], [122, 108, 96]], strength=1.9, droop=.35, curl=1.0))
+               tones=[[84, 59, 43], [52, 38, 30], [118, 93, 70], [104, 75, 53]], strength=1.9, hair=(.080, 2.6), droop=.35, curl=1.0))
 
 
 def decimate(v, f, uv, target):
@@ -78,6 +78,9 @@ class Animal:
         vmap, f, uv = mesh.unwrap(v, f, 2048)
         self.v, self.f, self.uv = v[vmap], f, uv
         self.n = self.smooth_normals(self.v, self.f)
+        corner = self.v[self.f]
+        area = np.linalg.norm(np.cross(corner[:, 1] - corner[:, 0], corner[:, 2] - corner[:, 0]), axis=1)
+        self.rows = skins.palette(self.spec["base"](corner.mean(1), self.n[self.f].mean(1), self.shape), area)
 
     @staticmethod
     def smooth_normals(v, f):
@@ -86,29 +89,28 @@ class Animal:
         inv = inv.ravel()
         return mesh.normals(v[first], inv[f])[inv]
 
-    def textures(self, size=2048):
+    def textures(self, size=4096):
         kinds = sorted({p.skin for p in self.parts})
 
         def unpack(t):
             p = t[:, :3].astype(np.float32)
             n = t[:, 3:6] / np.maximum(np.linalg.norm(t[:, 3:6], axis=1, keepdims=True), 1e-6)
-            d = np.empty_like(p)
             s = {k: np.empty(len(p), np.float32) for k in kinds}
             for i in range(0, len(p), 200000):
                 j = slice(i, i + 200000)
-                d[j] = mesh.flow(self.parts, p[j], n[j])
                 for k, w in mesh.skin_weights(self.parts, p[j]).items():
                     s[k][j] = w
-            return p, n, d, s, self.shape
+            return p, n, s, self.shape
 
-        attrs = np.hstack([self.v, self.n]).astype(np.float32)
-        co, nohq, smdi, _ = skins.bake(self.uv, self.f, size, attrs, unpack, self.spec["skin"], self.spec["strength"])
+        attrs = np.hstack([self.v, self.n, mesh.flow(self.parts, self.v, self.n)]).astype(np.float32)
+        co, nohq, smdi, _ = skins.bake(self.v, self.uv, self.f, size, attrs, unpack, self.spec["skin"], self.spec["strength"],
+                                         *self.spec["hair"])
         out = DATA / self.name
         out.mkdir(parents=True, exist_ok=True)
         co.save(out / f"{self.name}_co.png")
-        nohq.resize((1024, 1024)).save(out / f"{self.name}_nohq.png")
+        nohq.resize((size // 2, size // 2), skins.Image.LANCZOS).save(out / f"{self.name}_nohq.png")
         smdi.resize((512, 512)).save(out / f"{self.name}_smdi.png")
-        fur = skins.fur_atlas(self.spec["rows"], curl=self.spec["curl"])
+        fur = skins.fur_atlas(self.rows, curl=self.spec["curl"])
         fur.save(out / f"{self.name}_fur_ca.png")
         return co, nohq, smdi, fur
 
@@ -142,8 +144,9 @@ class Animal:
         root, nn, rows, tri, bary, rng = mesh.cards(
             v, f, n, d, cover, length * s["length"], width * s["width"], count, lift * s["lift"], s["segments"], seed, s["droop"])
         colour = s["base"](root, nn, self.shape)
-        palette = np.float32(s["rows"])
-        row = np.linalg.norm((colour * 1.08)[:, None] - palette[None], axis=2).argmin(1)
+        palette = self.rows
+        colour = colour + rng.normal(0, 5, (count, 1))          # neighbours differ a little
+        row = np.linalg.norm(colour[:, None] - palette[None], axis=2).argmin(1)
         tile = rng.integers(0, skins.TILES, count)
         flip = rng.integers(0, 2, count)
         pts, uvs, nor = [], [], []

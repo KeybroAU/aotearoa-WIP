@@ -71,6 +71,14 @@ foreach ($p3d in Get-ChildItem "$stage\data" -Filter *.p3d) {
 }
 Remove-Item "$stage\data\model.cfg"
 
+Write-Host "Animations"
+# The drop bear moves like the fox, with its claw swipe (made by swipe.py) in place of the fox's jump.
+$fox = Get-Content -Raw "$Vanilla\DZ\animals\animations\!graph_files\AmbientLife\VulpesVulpes_Skeleton.asi"
+$jump = '(Line "Default\.Normal\.jump_run_H110_L350" \{\s*Resource )"[^"]*"'
+if ([regex]::Matches($fox, $jump).Count -ne 1) { throw "The fox's animation list has changed: can't find its jump" }
+$fox = [regex]::Replace($fox, $jump, '$1"KeybrosAussieWildlife/anim/dropbear_swipe.anm"')
+[IO.File]::WriteAllText("$stage\anim\dropbear.asi", $fox)
+
 Write-Host "Config"
 & $cfgConvert -bin -dst "$stage\config.bin" "$stage\config.cpp" | Out-Null
 if (-not (Test-Path "$stage\config.bin")) { throw "config.cpp has an error" }

@@ -1,1 +1,1 @@
-*.paa;*.rvmat;*.c;*.ogg
+*.paa;*.rvmat;*.c;*.ogg;*.anm;*.asi

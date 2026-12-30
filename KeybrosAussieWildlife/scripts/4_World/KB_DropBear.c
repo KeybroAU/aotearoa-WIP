@@ -7,7 +7,8 @@ enum KB_EDropBearState
 }
 
 // Sits still until someone walks past. If there is a tree next to them and they aren't looking, it
-// comes down out of that tree. Otherwise it runs at anyone who gets too close.
+// comes down out of that tree. Otherwise it runs at anyone who gets too close. It rushes in, swipes with
+// its claws and springs away to the side, then comes in again.
 class Animal_KB_DropBear extends Animal_KB_Koala
 {
 	static const float NOTICE_RANGE = 30.0;
@@ -15,9 +16,18 @@ class Animal_KB_DropBear extends Animal_KB_Koala
 	static const float TREE_RANGE = 8.0;
 	static const float DROP_HEIGHT = 6.0;
 	static const float LANDING_RANGE = 2.5;
-	static const float BITE_RANGE = 1.8;
-	static const float BITE_DELAY = 1.6;
-	static const float CHASE_SPEED = 4.5;		// a sprinting survivor can still get away
+	static const float SWIPE_START = 2.6;		// how close it gets before it swings
+	static const float SWIPE_REACH = 2.4;
+	static const float SWIPE_HIT = 0.5;			// when the claws land, seconds into the animation
+	static const float SWIPE_TIME = 1.0;
+	static const float RETREAT_TIME = 0.75;
+	static const float SWIPE_DELAY = 2.5;		// shortest time from one swipe to the next
+	// Measured on open ground: the fox's run is about 6.7 m/s at any speed setting from 2.5 to 4.5, and
+	// at 2.4 and under it only crawls. Stopping for half a second after every three brings a long chase
+	// to about 5 m/s, so a sprinting survivor can get away. Keep the times multiples of THINK_STEP.
+	static const float CHASE_SPEED = 4.5;
+	static const float RUN_TIME = 3.0;
+	static const float PAUSE_TIME = 0.5;
 	static const float CHASE_TIME = 40.0;
 	static const float GIVE_UP_RANGE = 55.0;
 	static const float REST_TIME = 60.0;
@@ -29,7 +39,11 @@ class Animal_KB_DropBear extends Animal_KB_Koala
 	protected ref Timer m_KBBrain;
 	protected PlayerBase m_KBPrey;
 	protected float m_KBStateTime;
-	protected float m_KBBiteTime;
+	protected float m_KBSwipeWait;
+	protected float m_KBSwipeTime = -1;			// seconds since the swipe began, -1 when not swiping
+	protected float m_KBRetreatTime;
+	protected float m_KBRetreatSide = 1;
+	protected bool m_KBStartSwipe;
 	protected float m_KBFallSpeed;
 
 	void Animal_KB_DropBear()
@@ -105,9 +119,9 @@ class Animal_KB_DropBear extends Animal_KB_Koala
 		}
 
 		m_KBStateTime += THINK_STEP;
-		if (m_KBBiteTime > 0)
+		if (m_KBSwipeWait > 0)
 		{
-			m_KBBiteTime -= THINK_STEP;
+			m_KBSwipeWait -= THINK_STEP;
 		}
 
 		switch (m_KBState)
@@ -161,6 +175,8 @@ class Animal_KB_DropBear extends Animal_KB_Koala
 		if (!IsPrey(m_KBPrey) || m_KBStateTime > CHASE_TIME || vector.Distance(GetPosition(), m_KBPrey.GetPosition()) > GIVE_UP_RANGE)
 		{
 			m_KBPrey = null;
+			m_KBSwipeTime = -1;
+			m_KBRetreatTime = 0;
 			ReleaseControl(input);
 			SetState(KB_EDropBearState.RESTING);
 			return;
@@ -173,21 +189,75 @@ class Animal_KB_DropBear extends Animal_KB_Koala
 
 		input.OverrideAlertLevel(true, true, 4, 1.0);
 		input.OverrideTurnSpeed(true, Math.PI2 * 2.0);
-		input.OverrideHeading(true, toPrey.VectorToAngles()[0] * Math.DEG2RAD);
+		float heading = toPrey.VectorToAngles()[0];
 
-		if (distance > BITE_RANGE * 0.7)
+		if (m_KBSwipeTime >= 0)
 		{
-			input.OverrideMovementSpeed(true, CHASE_SPEED);
+			m_KBSwipeTime += THINK_STEP;
+			input.OverrideHeading(true, heading * Math.DEG2RAD);
+			input.OverrideMovementSpeed(true, 0.0);
+			if (m_KBSwipeTime == SWIPE_HIT && distance <= SWIPE_REACH && height < 1.5)
+			{
+				Claw(m_KBPrey);
+			}
+			if (m_KBSwipeTime >= SWIPE_TIME)
+			{
+				m_KBSwipeTime = -1;
+				m_KBRetreatTime = RETREAT_TIME;
+				m_KBRetreatSide = -m_KBRetreatSide;
+			}
+			return;
 		}
-		else
+
+		if (m_KBRetreatTime > 0)
+		{
+			m_KBRetreatTime -= THINK_STEP;
+			input.OverrideHeading(true, (heading + 125.0 * m_KBRetreatSide) * Math.DEG2RAD);
+			input.OverrideMovementSpeed(true, CHASE_SPEED);
+			return;
+		}
+
+		input.OverrideHeading(true, heading * Math.DEG2RAD);
+		if (distance <= SWIPE_START)
+		{
+			input.OverrideMovementSpeed(true, 0.0);
+			if (height < 1.5 && m_KBSwipeWait <= 0)
+			{
+				Swipe();
+			}
+			return;
+		}
+
+		float stride = RUN_TIME + PAUSE_TIME;
+		bool pausing = m_KBStateTime - Math.Floor(m_KBStateTime / stride) * stride >= RUN_TIME;
+		if (pausing)
 		{
 			input.OverrideMovementSpeed(true, 0.0);
 		}
-
-		if (distance <= BITE_RANGE && height < 1.5 && m_KBBiteTime <= 0)
+		else
 		{
-			Bite(m_KBPrey);
+			input.OverrideMovementSpeed(true, CHASE_SPEED);
 		}
+	}
+
+	protected void Swipe()
+	{
+		m_KBSwipeTime = 0;
+		m_KBSwipeWait = SWIPE_DELAY;
+		m_KBStartSwipe = true;
+	}
+
+	// The fox has no attack of its own. The drop bear's animation set (anim/dropbear.asi) has the claw
+	// swipe where the fox has its jump, so the jump command plays it, for every player nearby.
+	override bool ModCommandHandlerInside(float pDt, int pCurrentCommandID, bool pCurrentCommandFinished)
+	{
+		if (m_KBStartSwipe && pCurrentCommandID == DayZAnimalConstants.COMMANDID_MOVE)
+		{
+			m_KBStartSwipe = false;
+			StartCommand_Jump();
+			return true;
+		}
+		return super.ModCommandHandlerInside(pDt, pCurrentCommandID, pCurrentCommandFinished);
 	}
 
 	protected void StartChase(PlayerBase prey)
@@ -328,26 +398,28 @@ class Animal_KB_DropBear extends Animal_KB_Koala
 
 		if (IsPrey(m_KBPrey) && vector.Distance(pos, m_KBPrey.GetPosition()) <= LANDING_RANGE)
 		{
-			Bite(m_KBPrey);
+			Claw(m_KBPrey);
+			m_KBSwipeWait = 1.0;
+			m_KBRetreatTime = RETREAT_TIME;
 		}
 		StartChase(m_KBPrey);
 	}
 
-	protected void Bite(PlayerBase prey)
+	protected void Claw(PlayerBase prey)
 	{
-		m_KBBiteTime = BITE_DELAY;
-
 		// Blocking works the same way as it does against the infected.
+		string component = "dmgZone_torso";
 		string ammo = "MeleeWolf";
 		if (prey.GetMeleeFightLogic() && prey.GetMeleeFightLogic().IsInBlock())
 		{
 			float angle = Math.RAD2DEG * Math.AbsFloat(Math3D.AngleFromPosition(prey.GetPosition(), MiscGameplayFunctions.GetHeadingVector(prey), GetPosition()));
 			if (angle <= GameConstants.AI_MAX_BLOCKABLE_ANGLE)
 			{
+				component = prey.GetHitComponentForAI();
 				ammo = "Dummy_Light";
 			}
 		}
-		DamageSystem.CloseCombatDamageName(this, prey, prey.GetHitComponentForAI(), ammo, prey.ModelToWorld(prey.GetDefaultHitPosition()));
+		DamageSystem.CloseCombatDamageName(this, prey, component, ammo, prey.ModelToWorld(prey.GetDefaultHitPosition()));
 	}
 
 	override void EEHitBy(TotalDamageResult damageResult, int damageType, EntityAI source, int component, string dmgZone, string ammo, vector modelPos, float speedCoef)

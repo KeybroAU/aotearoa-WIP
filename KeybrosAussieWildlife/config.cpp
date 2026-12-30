@@ -733,6 +733,16 @@ class CfgVehicles
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
 		hiddenSelectionsMaterials[] = {};
+		// The fox's own setup, but dropbear.asi has a claw swipe in place of the fox's jump. build.ps1
+		// makes that file from the fox's.
+		class enfanimsys
+		{
+			meshObject = "dz\animals\vulpes_vulpes\data\vulpes_vulpes_skeleton.xob";
+			graphname = "dz\animals\animations\!graph_files\AmbientLife\AmbientLife_Graph.agr";
+			defaultinstance = "KeybrosAussieWildlife\anim\dropbear.asi";
+			startnode = "Master_SM";
+			skeletonName = "vulpes_vulpes_skeleton.xob";
+		};
 		class DamageSystem
 		{
 			class GlobalHealth

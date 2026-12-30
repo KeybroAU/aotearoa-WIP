@@ -2,14 +2,17 @@
 
     python anm.py some.anm            lists the bones and checks that the file is understood
 
-A file holds, for every bone, up to three sets of keys (position, rotation, scale). Each number is
-stored as 16 bits between a low and a high value. A set with fewer keys than frames is followed by
-the frame number of every key. Rotations are x, y, z, w and relative to the parent bone.
+A file holds, for every bone, up to three sets of keys, stored in the order position, scale, rotation.
+A set is the frame number of every key, then the keys, each number as 16 bits between a low and a high
+value. Rotations are x, y, z, w and relative to the parent bone. Bones point along their own x axis,
+and the animal faces +z with its left side at -x. EntityPosition is what moves the animal along: it is
+turned half around, so forward is -z there.
 """
 import struct
 import sys
 
 SIZES = (3, 4, 3)          # numbers per position, rotation and scale key
+ORDER = (0, 2, 1)          # how the sets follow each other in the file
 
 
 class Bone:
@@ -44,14 +47,14 @@ def read(path):
         *scale, frames, a, b, c, flags, n = struct.unpack("<6f4HBB", head[i:i + 34])
         bone = Bone(head[i + 34:i + 34 + n].decode("ascii"), flags)
         i += 34 + n
-        for kind, count in enumerate((a, b, c)):
+        for kind in ORDER:
+            count = (a, b, c)[kind]
             low, span, k = scale[kind * 2], scale[kind * 2 + 1], SIZES[kind]
+            bone.times[kind] = struct.unpack(f"<{count}H", body[o:o + count * 2])
+            o += count * 2
             raw = struct.unpack(f"<{count * k}H", body[o:o + count * k * 2])
             o += count * k * 2
             bone.keys[kind] = [tuple(low + span * v / 65535 for v in raw[j:j + k]) for j in range(0, len(raw), k)]
-            if 1 < count < frames:
-                bone.times[kind] = struct.unpack(f"<{count}H", body[o:o + count * 2])
-                o += count * 2
         bones.append(bone)
     if o != len(body):
         raise ValueError(f"{path}: read {o} of {len(body)} bytes of keys")
@@ -61,15 +64,17 @@ def read(path):
 def write(path, fps, frames, bones, events=b""):
     head, body = b"", b""
     for bone in bones:
-        ranges, counts = [], []
-        for keys, k in zip(bone.keys, SIZES):
+        ranges, counts, sets = [], [], []
+        for kind in range(3):
+            keys = bone.keys[kind]
+            times = bone.times[kind] if bone.times[kind] is not None else range(len(keys))
             values = [v for key in keys for v in key]
             low, span = (min(values), max(values) - min(values)) if values else (0.0, 0.0)
             ranges += [low, span]
             counts.append(len(keys))
-            if len(keys) not in (0, 1, frames):
-                raise ValueError(f"{bone.name}: {len(keys)} keys for {frames} frames")
-            body += struct.pack(f"<{len(values)}H", *(round((v - low) / span * 65535) if span else 0 for v in values))
+            sets.append(struct.pack(f"<{len(keys)}H", *times)
+                        + struct.pack(f"<{len(values)}H", *(round((v - low) / span * 65535) if span else 0 for v in values)))
+        body += b"".join(sets[kind] for kind in ORDER)
         name = bone.name.encode("ascii")
         head += struct.pack("<6f4HBB", *ranges, frames, *counts, bone.flags, len(name)) + name
 

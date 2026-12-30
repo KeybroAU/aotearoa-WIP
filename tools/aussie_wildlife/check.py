@@ -48,6 +48,7 @@ for p in MOD.glob("data/*.p3d"):
         problems.append(f"{p.name}: points at a drive")
     if f"class {p.stem}: Default" not in (MOD / "data/model.cfg").read_text():
         problems.append(f"{p.name}: not in model.cfg")
+paths.discard("KeybrosAussieWildlife\\anim\\dropbear.asi")       # build.ps1 makes it from the fox's
 for path in paths:
     f = REPO / path.replace("\\", "/")
     options = [f.with_suffix(".png")] if f.suffix == ".paa" else [f.with_suffix(".ogg")] if not f.suffix else [f]
