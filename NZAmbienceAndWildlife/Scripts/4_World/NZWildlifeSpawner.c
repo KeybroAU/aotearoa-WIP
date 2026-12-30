@@ -32,6 +32,7 @@ class NZWildlifeSpawner
 	static const float TICK = 5.0;
 	static const float MIN_CHECK_SECONDS = 10.0;
 	static const float REMOVE_DISTANCE = 1000.0;
+	static const float REMOVE_DISTANCE_OFF_HOURS = 100.0;	// far enough that nobody sees it vanish
 	static const int TRIES = 20;
 
 	protected ref NZWildlifeSettings m_Settings;
@@ -216,17 +217,23 @@ class NZWildlifeSpawner
 				continue;
 			}
 			m_Waits.Set(i, Math.Max(rule.CheckSeconds, MIN_CHECK_SECONDS));
-			CleanUp(m_Alive.Get(i), players);
+			CleanUp(rule, m_Alive.Get(i), players);
 			TrySpawn(rule, m_Alive.Get(i), players);
 		}
 	}
 
-	protected void CleanUp(array<EntityAI> alive, array<Man> players)
+	protected void CleanUp(NZWildlifeRule rule, array<EntityAI> alive, array<Man> players)
 	{
+		float removeDistance = REMOVE_DISTANCE;
+		if (ChanceNow(rule) <= 0)
+		{
+			removeDistance = REMOVE_DISTANCE_OFF_HOURS;
+		}
+
 		for (int i = alive.Count() - 1; i >= 0; i--)
 		{
 			EntityAI entity = alive.Get(i);
-			if (entity && entity.IsAlive() && ClosestPlayer(entity.GetPosition(), players) > REMOVE_DISTANCE)
+			if (entity && entity.IsAlive() && ClosestPlayer(entity.GetPosition(), players) > removeDistance)
 			{
 				Animal_KakapoDE kakapo = Animal_KakapoDE.Cast(entity);
 				if (kakapo)

@@ -18,7 +18,7 @@ The first start on a map makes a Keybro folder in your server profile folder, wi
 for that map: KeybrosNZWildlife_chernarusplus.json, KeybrosNZWildlife_enoch.json (Livonia) or
 KeybrosNZWildlife_nasdara.json. For each animal:
 	Where            forest, deepforest, rural (away from buildings and roads), open (rural with no
-	                 trees) or beach (beside the sea or a lake)
+	                 trees) or beach (beside the sea or a lake. Rare on Nasdara)
 	MaxOnServer      how many can be alive at once. 0 turns that animal off
 	MaxNearby        how many can be within NearbyDistance metres of a player
 	GroupMin/Max     how many turn up together
@@ -31,7 +31,8 @@ KeybrosNZWildlife_nasdara.json. For each animal:
 	MaxDistance      furthest it can spawn from a player, in metres
 Restart the server after changing it. To go back to the defaults, delete the file.
 
-Animals are taken away once every player is over 1 km from them.
+Animals are taken away once every player is over 1 km from them, or over 100 m outside their hours
+(when the chance for that time of day is 0).
 
 Already spawning tahr, kunekune or korora with territory files in the custom folder? That keeps
 working, and the mod leaves that animal to them. Those files only fit Chernarus. To use the settings
