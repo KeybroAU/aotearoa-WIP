@@ -9,12 +9,13 @@ modded class PrepareChicken
 {
 	override void Do(ItemBase ingredients[], PlayerBase player, array<ItemBase> results, float specialty_weight)
 	{
-		super.Do(ingredients, player, results, specialty_weight);
-
+		// Mark the body before calling super: ingredients can't be read reliably afterwards.
 		DeadChicken_ColorBase body = DeadChicken_ColorBase.Cast(ingredients[0]);
 		if (body)
 		{
 			body.m_NZSkinned = true;
 		}
+
+		super.Do(ingredients, player, results, specialty_weight);
 	}
 }
