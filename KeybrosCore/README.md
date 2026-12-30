@@ -12,19 +12,11 @@ It is on the Workshop as [3866229033](https://steamcommunity.com/sharedfiles/fil
 
 Servers then need Keybros Core in `-mod=`, before the mods that use it, and players need it too. A server that updates the mod without adding Keybros Core doesn't start: it stops at an "Addon 'KeybrosKiwiKai_Food' requires addon 'KeybrosCore'" pop-up that isn't written to the log. So tell server owners before changing a live mod.
 
-Kiwi QOL and Kiwi Kai require it in this repository. The live Workshop versions don't yet.
-
-## Release order
-
-1. Done: Keybros Core is published and its ID is in `tools/keybros_workshop_ids.json`.
-2. Send `update-notice.txt` to server owners. Tell them to add it, and give them time. Servers known to run Kiwi Kai or Kiwi QOL are SandShack and CZ/SK FXVape (30 December 2026). Run the counter with `--list` for the current ones.
-3. Add Keybros Core as a required item on the Kiwi Kai and Kiwi QOL pages, then publish their updates together.
-
-**Don't publish a Kiwi Kai or Kiwi QOL update from this code before step 2.** Servers without the core won't start.
+The live Kiwi QOL and Kiwi Kai have required it since 30 December 2026.
 
 ## Count servers
 
-`python tools/count_servers.py` reads the public DZSA Launcher server list and counts servers and players for each ID in `tools/keybros_workshop_ids.json`. After every mod requires it, that one line is the total.
+`python tools/count_servers.py` reads the public DZSA Launcher server list and counts servers and players for each ID in `tools/keybros_workshop_ids.json`. Servers running Keybros Core will be the total once every mod requires it.
 
 - `--list` also prints the server names.
 - `--csv counts.csv` adds a dated row per mod, so you can see it change over time.
