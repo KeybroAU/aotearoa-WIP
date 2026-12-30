@@ -8,7 +8,9 @@ class Animal_KB_Yowie extends ZombieMaleBase
 	static const float STEP_BACK_SPEED = 2.0;
 
 	protected bool m_KBStandingOff;
-	protected float m_KBSpeed;
+	protected float m_KBSpeed;					// its own speed
+	protected float m_KBClosing;				// how fast it is gaining on its target
+	protected float m_KBLastDistance = -1;
 	protected vector m_KBLastPos;
 	protected ref Timer m_KBVoiceTimer;
 	protected EffectSound m_KBVoice;
@@ -66,7 +68,13 @@ class Animal_KB_Yowie extends ZombieMaleBase
 				vector away = pos - target.GetPosition();
 				away[1] = 0;
 				float distance = away.Length();
-				float limit = STAND_OFF + m_KBSpeed * BRAKE_TIME;
+				if (m_KBLastDistance >= 0)
+				{
+					m_KBClosing = Math.Lerp(m_KBClosing, (m_KBLastDistance - distance) / pDt, 0.5);
+				}
+				m_KBLastDistance = distance;
+
+				float limit = STAND_OFF + Math.Max(m_KBClosing, 0) * BRAKE_TIME;
 				if (m_KBStandingOff)
 				{
 					limit = Math.Max(limit, STAND_OFF + 0.5);
@@ -77,6 +85,11 @@ class Animal_KB_Yowie extends ZombieMaleBase
 				{
 					StepBack(away * (1.0 / distance), Math.Min(STAND_OFF - 0.2 - distance, STEP_BACK_SPEED * pDt));
 				}
+			}
+			else
+			{
+				m_KBLastDistance = -1;
+				m_KBClosing = 0;
 			}
 
 			if (close)
@@ -113,12 +126,17 @@ class Animal_KB_Yowie extends ZombieMaleBase
 		m_KBLastPos = pos;
 	}
 
-	// The running attacks leap forward a couple of metres. It pulls up first and swings standing instead.
+	// The running attacks leap forward a couple of metres, which suits someone running away. Anyone standing
+	// their ground gets the standing attacks, once it has pulled up.
 	override bool ChaseAttackLogic(int pCurrentCommandID, DayZInfectedInputController pInputController, float pDt)
 	{
-		if (m_KBSpeed > 1.5)
+		if (m_KBClosing > 1.5)
 		{
 			return false;
+		}
+		if (m_KBSpeed > 1.5)
+		{
+			return super.ChaseAttackLogic(pCurrentCommandID, pInputController, pDt);
 		}
 		return FightAttackLogic(pCurrentCommandID, pInputController, pDt);
 	}
