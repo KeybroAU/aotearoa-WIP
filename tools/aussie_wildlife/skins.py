@@ -228,7 +228,7 @@ def yowie_base(p, n, info):
     fur = mix(fur, [50, 33, 25], smooth(n[:, 2], .1, .9) * smooth(p[:, 1], .7, 1.2) * .6)
     fur = mix(fur, [46, 32, 25], smooth(.75 - p[:, 1], 0, .5) * .5)
     fur = mix(fur, [116, 95, 76], smooth(-n[:, 2], .3, .9) * smooth(.17 - np.abs(p[:, 0]), 0, .1) * smooth(p[:, 1], 1.0, 1.25) * smooth(1.6 - p[:, 1], 0, .12) * .45)
-    fur = mix(fur, [112, 101, 92], smooth(cloud(p + 4, .12), .5, 1.6) * smooth(p[:, 1], 1.45, 1.7) * .5)
+    fur = mix(fur, [112, 101, 92], smooth(cloud(p + 4, .12), .5, 1.6) * smooth(p[:, 1], 1.45, 1.7) * .15)
     return fur
 
 
@@ -291,6 +291,7 @@ def bake(v, uv, faces, size, attrs, unpack, colour, strength, length, width, cov
 
 TILES = 4
 ROWS = 8
+TILE_TOP = .06
 
 
 def palette(colour, weight, rows=ROWS):
@@ -333,7 +334,7 @@ def fur_atlas(rows, size=2048, hairs=150, curl=.10, seed=3):
                 last = None
                 for s in np.linspace(0, 1, 20):
                     x = (x0 + lean * s ** 1.5 + amp * np.sin(phase + s * 7) * s) * tw
-                    y = s * ln * th
+                    y = (TILE_TOP + s * ln * (1 - TILE_TOP)) * th      # clear of the row above when seen from afar
                     if last:
                         w = max(1, int(w0 * tw * (1 - s) ** .6 + 1))
                         da.line([last, (x, y)], fill=255, width=w)
@@ -341,7 +342,7 @@ def fur_atlas(rows, size=2048, hairs=150, curl=.10, seed=3):
                         dw.line([last, (x, y)], fill=hue, width=w)
                     last = (x, y)
             am, sm, wm = (np.asarray(z.resize(tile, Image.LANCZOS), np.float32) for z in (a, shade, warm))
-            fade = np.clip(np.linspace(0, 1, tile[1]) / .10, 0, 1)[:, None]
+            fade = np.clip((np.linspace(0, 1, tile[1]) - TILE_TOP) / .08, 0, 1)[:, None]
             y0, x0 = r * tile[1], t * tile[0]
             c = np.float32(colour) * (sm / 122)[..., None] * (1 + (wm / 128 - 1)[..., None] * np.float32([.07, 0, -.08]))
             # hair colour runs out past each hair, or distant fur would pick up the empty background
@@ -356,5 +357,5 @@ def fur_atlas(rows, size=2048, hairs=150, curl=.10, seed=3):
 def card_uv(row, tile, rows, x, t):
     pad = .012
     u = (tile + pad + (1 - 2 * pad) * x) / TILES
-    v = (row + .01 + .97 * t) / rows
+    v = (row + TILE_TOP + (.985 - TILE_TOP) * t) / rows
     return u, v

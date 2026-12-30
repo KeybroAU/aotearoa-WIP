@@ -165,8 +165,8 @@ def yowie():
     nape = ramp(1, [(1.55, "Spine3"), (1.64, "Neck"), (1.72, "Neck1"), (1.78, "Head")])
     down = (0, -1, .15)
     P = [
-        Ellipsoid((0, .985, .02), (.225, .140, .180), spine, flow=down),
-        Ellipsoid((0, 1.14, -.015), (.245, .20, .205), spine, flow=down),
+        Ellipsoid((0, .985, .018), (.232, .170, .196), spine, flow=down),
+        Ellipsoid((0, 1.15, 0), (.262, .24, .212), spine, flow=down),
         Ellipsoid((0, 1.38, .015), (.300, .240, .220), spine, flow=down),
         Ellipsoid((0, 1.57, .070), (.260, .165, .170), spine, flow=down),
         Ellipsoid((0, 1.675, .0), (.150, .135, .140), nape, flow=down),

@@ -49,7 +49,7 @@ class Animal_KB_DropBear extends Animal_KB_Koala
 	static const float TREE_RANGE = 8.0;
 	static const float DROP_HEIGHT = 6.0;
 	static const float LANDING_RANGE = 2.5;
-	static const float SWIPE_START = 2.6;		// how close it gets before it swings
+	static const float SWIPE_START = 2.1;		// how close it gets before it swings
 	static const float SWIPE_REACH = 2.4;
 	static const float SWIPE_HIT = 0.5;			// when the claws land, seconds into the animation
 	static const float SWIPE_TIME = 1.0;

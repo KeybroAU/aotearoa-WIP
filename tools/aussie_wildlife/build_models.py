@@ -124,10 +124,11 @@ class Animal:
         lift = np.ones(len(v))
         if self.name == "yowie":
             q = v - self.shape["head"]
-            length *= np.interp(v[:, 1], [.15, .5, 1.0, 1.5, 1.7, 1.85, 2.05], [.75, .95, 1.0, 1.15, .95, .55, .45])
+            length *= np.interp(v[:, 1], [.15, .5, .95, 1.1, 1.3, 1.5, 1.7, 1.85, 2.05], [.75, .95, .95, .72, .80, 1.1, .95, .55, .45])
             chin = (q[:, 1] < -.06) & (q[:, 1] > -.2) & (q[:, 2] < -.02)
             length[chin] *= 1.0
-            cover = cover * np.interp(v[:, 1], [.1, .3, 1.2, 1.7, 1.9], [.9, 1, 1.15, 1.6, 2.4])
+            lift *= np.interp(v[:, 1], [.9, 1.1, 1.35, 1.5], [1, .6, .7, 1])       # lies flat round the waist
+            cover = cover * np.interp(v[:, 1], [.1, .3, .9, 1.15, 1.35, 1.7, 1.9], [.9, 1, 1.15, 1.6, 1.25, 1.6, 2.4])
             width *= np.interp(v[:, 1], [1.6, 1.85], [1, .55])
         else:
             q = (v - self.shape["head"]) / self.shape["hs"]
@@ -137,6 +138,9 @@ class Animal:
             width = np.where(face, .45, np.where(ear, .8, 1.0))
             lift = np.where(ear, 1.7, np.where(face, .6, 1.0))
             cover = cover * np.where(ear, 3.2, np.where(face, .9, 1.0))
+            # a ruff, so no gap opens at the neck when the head turns
+            ruff = np.exp(-((np.linalg.norm(q, axis=1) - .135) / .03) ** 2) * (q[:, 2] < .02) * ~ear
+            cover, length = cover * (1 + .9 * ruff), length * (1 + .35 * ruff)
             paw = v[:, 1] < .06
             length = np.where(paw, length * .4, length)
             cover = np.where(paw, cover * .4, cover)

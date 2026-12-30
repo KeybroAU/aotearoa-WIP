@@ -87,7 +87,7 @@ if len(sys.argv) > 1:
             ours[m[2]] = (m[2] if m[1] else m[3], m[4])
             if not m[1]:
                 vanilla[m[2]] = [m[3], m[4]]
-    call = r"[\w<>]+\s+{}\s*\(([^)]*)\)"
+    call = r"(?!return\b)\b[\w<>]+\s+{}\s*\(([^)]*)\)"
     types = lambda s: [re.sub(r"=.*", "", a).split()[:-1] + ["[]"] * a.count("[]") for a in s.split(",") if a.strip()]
     for name, (parent, body) in ours.items():
         for fn, args in re.findall(r"override (?:protected )?\w+ (\w+)\(([^)]*)\)", body):

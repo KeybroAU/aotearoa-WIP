@@ -4,7 +4,12 @@ class Animal_KB_Yowie extends ZombieMaleBase
 {
 	static const float STAND_OFF = 1.5;		// metres it keeps from whoever it is hitting
 
+	static const float BRAKE_TIME = 0.18;		// seconds it needs to pull up from a run
+	static const float STEP_BACK_SPEED = 2.0;
+
 	protected bool m_KBStandingOff;
+	protected float m_KBSpeed;
+	protected vector m_KBLastPos;
 	protected ref Timer m_KBVoiceTimer;
 	protected EffectSound m_KBVoice;
 	protected float m_KBRoarWait;
@@ -40,19 +45,38 @@ class Animal_KB_Yowie extends ZombieMaleBase
 		return !IsAlive() && !GetIsFrozen();
 	}
 
-	// The infected walk right into their target, which puts the player's view inside the fur.
+	// The infected run right into their target, which puts the player's view inside the fur. It starts to
+	// brake sooner the faster it runs, and steps back out if it still ends up too close.
 	override bool ModCommandHandlerInside(float pDt, int pCurrentCommandID, bool pCurrentCommandFinished)
 	{
 		DayZInfectedInputController input = GetInputController();
-		if (input && GetGame().IsServer())
+		if (input && GetGame().IsServer() && pDt > 0)
 		{
+			vector pos = GetPosition();
+			if (m_KBLastPos != vector.Zero)
+			{
+				m_KBSpeed = Math.Lerp(m_KBSpeed, vector.Distance(pos, m_KBLastPos) / pDt, 0.5);
+			}
+			m_KBLastPos = pos;
+
 			bool close = false;
 			EntityAI target = input.GetTargetEntity();
 			if (target && target.IsAlive())
 			{
-				vector toTarget = target.GetPosition() - GetPosition();
-				toTarget[1] = 0;
-				close = toTarget.Length() < STAND_OFF;
+				vector away = pos - target.GetPosition();
+				away[1] = 0;
+				float distance = away.Length();
+				float limit = STAND_OFF + m_KBSpeed * BRAKE_TIME;
+				if (m_KBStandingOff)
+				{
+					limit = Math.Max(limit, STAND_OFF + 0.5);
+				}
+				close = distance < limit;
+
+				if (distance < STAND_OFF - 0.2 && distance > 0.05 && PlayerBase.Cast(target))
+				{
+					StepBack(away * (1.0 / distance), Math.Min(STAND_OFF - 0.2 - distance, STEP_BACK_SPEED * pDt));
+				}
 			}
 
 			if (close)
@@ -66,6 +90,37 @@ class Animal_KB_Yowie extends ZombieMaleBase
 			m_KBStandingOff = close;
 		}
 		return super.ModCommandHandlerInside(pDt, pCurrentCommandID, pCurrentCommandFinished);
+	}
+
+	protected void StepBack(vector direction, float metres)
+	{
+		// Not through a wall or a tree.
+		vector chest = GetPosition() + "0 1 0";
+		vector hitPos;
+		vector hitNormal;
+		int component;
+		if (DayZPhysics.RaycastRV(chest, chest + direction * 0.8, hitPos, hitNormal, component, null, null, this))
+		{
+			return;
+		}
+		vector pos = GetPosition() + direction * metres;
+		float ground = GetGame().SurfaceRoadY(pos[0], pos[2]);
+		if (ground > pos[1] && ground < pos[1] + 0.3)		// uphill, but not up onto the roof overhead
+		{
+			pos[1] = ground;
+		}
+		SetPosition(pos);
+		m_KBLastPos = pos;
+	}
+
+	// The running attacks leap forward a couple of metres. It pulls up first and swings standing instead.
+	override bool ChaseAttackLogic(int pCurrentCommandID, DayZInfectedInputController pInputController, float pDt)
+	{
+		if (m_KBSpeed > 1.5)
+		{
+			return false;
+		}
+		return FightAttackLogic(pCurrentCommandID, pInputController, pDt);
 	}
 
 	// The infected hit a random body part, and an arm or a leg only passes on a small part of the damage.
