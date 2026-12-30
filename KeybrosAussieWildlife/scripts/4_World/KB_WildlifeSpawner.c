@@ -1,6 +1,6 @@
 class KB_WildlifeRule
 {
-	string Animal;
+	string ClassName;
 	int MaxOnServer;		// 0 turns this animal off
 	int ChancePerMinute;	// percent, rolled once a minute
 	bool NightOnly;
@@ -66,7 +66,7 @@ class KB_WildlifeSpawner
 	protected void AddRule(string animal, int maxOnServer, int chance, bool nightOnly, float minDistance, float maxDistance, float spacing)
 	{
 		KB_WildlifeRule rule = new KB_WildlifeRule();
-		rule.Animal = animal;
+		rule.ClassName = animal;
 		rule.MaxOnServer = maxOnServer;
 		rule.ChancePerMinute = chance;
 		rule.NightOnly = nightOnly;
@@ -94,7 +94,7 @@ class KB_WildlifeSpawner
 			{
 				continue;
 			}
-			array<EntityAI> alive = CleanUp(rule.Animal, players);
+			array<EntityAI> alive = CleanUp(rule.ClassName, players);
 			if (players.Count() == 0 || alive.Count() >= rule.MaxOnServer || Math.RandomInt(0, 100) >= rule.ChancePerMinute)
 			{
 				continue;
@@ -153,7 +153,7 @@ class KB_WildlifeSpawner
 				continue;
 			}
 
-			EntityAI animal = EntityAI.Cast(GetGame().CreateObjectEx(rule.Animal, pos, ECE_PLACE_ON_SURFACE | ECE_INITAI));
+			EntityAI animal = EntityAI.Cast(GetGame().CreateObjectEx(rule.ClassName, pos, ECE_PLACE_ON_SURFACE | ECE_INITAI));
 			if (animal)
 			{
 				animal.SetOrientation(Vector(Math.RandomFloat(0, 360), 0, 0));

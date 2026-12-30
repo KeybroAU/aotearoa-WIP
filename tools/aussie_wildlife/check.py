@@ -110,6 +110,10 @@ if len(sys.argv) > 1:
         for fn in set(re.findall(r"\.([A-Z]\w+)\(", text)):
             if not re.search(rf"\b{fn}\s*\(", every):
                 problems.append(f"{fn}() does not exist in the vanilla scripts")
+    for p, text in scripts.items():
+        for var in set(re.findall(r"^\s*(?:(?:protected|private|static|const|ref) )*[\w<>]+(?: [\w<>]+>)? (\w+)(?: = [^;]+)?;", text, re.M)):
+            if var in vanilla:
+                problems.append(f"{p.name}: variable {var} has the name of a class")
     print(f"checked against {len(vanilla)} script classes")
 
 print("\n".join(problems) or f"OK: {len(paths)} files, {len(classes)} config classes, {len(scripts)} scripts")
