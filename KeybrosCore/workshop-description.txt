@@ -1,7 +1,7 @@
 [h1]Keybros Core[/h1]
 Shared mod the other Keybros mods need. It adds no items by itself.
 
-[b]You need this for:[/b]
+[b]You'll need this from the next update of:[/b]
 [list]
 [*]Keybros Kiwi Kai
 [*]Keybros Kiwi QOL
