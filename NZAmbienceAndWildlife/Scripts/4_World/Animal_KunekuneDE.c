@@ -190,7 +190,8 @@ class Animal_KunekuneDE_Base extends Animal_SusScrofa
 		}
 
 		m_ThreatOrigin = threatPos;
-		m_FleeDistanceGoal = fleeDistance;
+		// Run this far from where it stands now, however far away the threat is.
+		m_FleeDistanceGoal = vector.Distance(GetPosition(), threatPos) + fleeDistance;
 		m_IsFleeing = true;
 		m_IsApproaching = false;
 		m_IsEatingDroppedFood = false;
@@ -322,7 +323,7 @@ class Animal_KunekuneDE_Base extends Animal_SusScrofa
 			}
 		}
 
-		// Handle fleeing (30m from threat)
+		// Handle fleeing (30m from where it was startled)
 		if (m_IsFleeing)
 		{
 			float distFromThreat = vector.Distance(myPos, m_ThreatOrigin);

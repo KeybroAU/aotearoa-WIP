@@ -100,7 +100,8 @@ class Animal_KakapoDE extends Animal_GallusGallusDomesticusF_Brown
 		}
 
 		m_ThreatOrigin = threatPos;
-		m_FleeDistanceGoal = fleeDistance;
+		// Run this far from where it stands now, however far away the threat is.
+		m_FleeDistanceGoal = vector.Distance(GetPosition(), threatPos) + fleeDistance;
 		m_IsFleeing = true;
 		m_IsApproaching = false;
 		SetSynchDirty();
