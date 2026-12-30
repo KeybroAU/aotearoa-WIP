@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
-<!-- KeybrosKiwiKai Central Economy types.xml (161 total: 158 spawnable + 3 crafted) -->
+<!-- KeybrosKiwiKai Central Economy types.xml (177 total: 158 spawnable + 19 crafted) -->
 <types>
     <type name="Keybro_SodaCan_LiftPlus">
         <nominal>20</nominal>
@@ -1151,6 +1151,17 @@
         <value name="Tier1" />
         <value name="Tier2" />
     </type>
+    <type name="Keybro_Can_Whiskers_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
+    </type>
     <type name="Keybro_Can_HellersBacon">
         <nominal>5</nominal>
         <lifetime>14400</lifetime>
@@ -1167,6 +1178,17 @@
         <usage name="Farm" />
         <value name="Tier1" />
         <value name="Tier2" />
+    </type>
+    <type name="Keybro_Can_HellersBacon_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
     </type>
     <type name="Keybro_Can_SealordTuna">
         <nominal>6</nominal>
@@ -1185,6 +1207,17 @@
         <value name="Tier1" />
         <value name="Tier2" />
     </type>
+    <type name="Keybro_Can_SealordTuna_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
+    </type>
     <type name="Keybro_Can_PamsSardines">
         <nominal>6</nominal>
         <lifetime>14400</lifetime>
@@ -1201,6 +1234,17 @@
         <usage name="Coast" />
         <value name="Tier1" />
         <value name="Tier2" />
+    </type>
+    <type name="Keybro_Can_PamsSardines_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
     </type>
     <type name="Keybro_Can_WattiesPeaches">
         <nominal>6</nominal>
@@ -1219,6 +1263,17 @@
         <value name="Tier1" />
         <value name="Tier2" />
     </type>
+    <type name="Keybro_Can_WattiesPeaches_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
+    </type>
     <type name="Keybro_Can_PamsFruitSalad">
         <nominal>6</nominal>
         <lifetime>14400</lifetime>
@@ -1235,6 +1290,17 @@
         <usage name="Farm" />
         <value name="Tier1" />
         <value name="Tier2" />
+    </type>
+    <type name="Keybro_Can_PamsFruitSalad_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
     </type>
     <type name="Keybro_Can_WattiesBeans">
         <nominal>6</nominal>
@@ -1253,6 +1319,17 @@
         <value name="Tier1" />
         <value name="Tier2" />
     </type>
+    <type name="Keybro_Can_WattiesBeans_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
+    </type>
     <type name="Keybro_Can_WattiesSpaghetti">
         <nominal>6</nominal>
         <lifetime>14400</lifetime>
@@ -1269,6 +1346,17 @@
         <usage name="Farm" />
         <value name="Tier1" />
         <value name="Tier2" />
+    </type>
+    <type name="Keybro_Can_WattiesSpaghetti_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
     </type>
     <type name="Keybro_Can_PB">
         <nominal>5</nominal>
@@ -1287,6 +1375,17 @@
         <value name="Tier1" />
         <value name="Tier2" />
     </type>
+    <type name="Keybro_Can_PB_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
+    </type>
     <type name="Keybro_Can_Tux">
         <nominal>5</nominal>
         <lifetime>14400</lifetime>
@@ -1303,6 +1402,17 @@
         <usage name="Farm" />
         <value name="Tier1" />
         <value name="Tier2" />
+    </type>
+    <type name="Keybro_Can_Tux_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
     </type>
     <type name="Keybro_Chips_Cheezels">
         <nominal>7</nominal>
@@ -2273,6 +2383,17 @@
         <value name="Tier1" />
         <value name="Tier2" />
     </type>
+    <type name="Keybro_Can_MiloPowder_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
+    </type>
     <type name="Keybro_Can_BegaPeanutButter">
         <nominal>5</nominal>
         <lifetime>14400</lifetime>
@@ -2289,6 +2410,17 @@
         <usage name="Farm" />
         <value name="Tier1" />
         <value name="Tier2" />
+    </type>
+    <type name="Keybro_Can_BegaPeanutButter_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
     </type>
     <type name="Keybro_SodaCan_TooheysNew">
         <nominal>20</nominal>
@@ -2380,6 +2512,17 @@
         <value name="Tier1" />
         <value name="Tier2" />
     </type>
+    <type name="Keybro_Jar_Vegemite_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
+    </type>
     <type name="Keybro_Jar_MarmiteNZ">
         <nominal>6</nominal>
         <lifetime>14400</lifetime>
@@ -2396,6 +2539,17 @@
         <usage name="Farm" />
         <value name="Tier1" />
         <value name="Tier2" />
+    </type>
+    <type name="Keybro_Jar_MarmiteNZ_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
     </type>
     <type name="Keybro_Jar_Promite">
         <nominal>4</nominal>
@@ -2414,6 +2568,17 @@
         <value name="Tier1" />
         <value name="Tier2" />
     </type>
+    <type name="Keybro_Jar_Promite_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
+    </type>
     <type name="Keybro_Jar_Bonox">
         <nominal>4</nominal>
         <lifetime>14400</lifetime>
@@ -2430,6 +2595,17 @@
         <usage name="Farm" />
         <value name="Tier1" />
         <value name="Tier2" />
+    </type>
+    <type name="Keybro_Jar_Bonox_Opened">
+        <nominal>0</nominal>
+        <lifetime>9000</lifetime>
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+        <category name="food" />
     </type>
     <type name="Keybro_FishAndChips_Wrapped">
         <nominal>8</nominal>

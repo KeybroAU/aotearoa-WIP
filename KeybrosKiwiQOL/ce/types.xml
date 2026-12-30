@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <!-- KeybrosKiwiQOL Central Economy types.xml (39 entries) -->
+<!-- Every entry uses a 45-day lifetime so it outlasts the 5-day TerritoryFlag refresh. -->
 <types>
     <type name="Keybro_BushBilly">
         <nominal>12</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
@@ -166,7 +167,7 @@
     </type>
     <type name="Keybro_RainwaterTank_Kit_Galv">
         <nominal>6</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>1800</restock>
         <min>3</min>
         <quantmin>-1</quantmin>
@@ -183,7 +184,7 @@
     </type>
     <type name="Keybro_RainwaterTank_Kit_HeritageGreen">
         <nominal>5</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>1800</restock>
         <min>2</min>
         <quantmin>-1</quantmin>
@@ -304,7 +305,7 @@
     </type>
     <type name="Keybro_UtilityBucket_Green">
         <nominal>12</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>1200</restock>
         <min>6</min>
         <quantmin>0</quantmin>
@@ -321,7 +322,7 @@
     </type>
     <type name="Keybro_UtilityBucket_Keybrobi">
         <nominal>8</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>1200</restock>
         <min>4</min>
         <quantmin>0</quantmin>
@@ -338,7 +339,7 @@
     </type>
     <type name="Keybro_CampOven">
         <nominal>10</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>0</restock>
         <min>6</min>
         <quantmin>-1</quantmin>
@@ -356,7 +357,7 @@
     </type>
     <type name="Keybro_TradieDrybox_Yellow">
         <nominal>14</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>0</restock>
         <min>9</min>
         <quantmin>-1</quantmin>
@@ -374,7 +375,7 @@
     </type>
     <type name="Keybro_TradieDrybox_Olive">
         <nominal>10</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>0</restock>
         <min>6</min>
         <quantmin>-1</quantmin>
@@ -426,7 +427,7 @@
     </type>
     <type name="Keybro_BushSwag_Kit_Khaki">
         <nominal>8</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>1800</restock>
         <min>4</min>
         <quantmin>-1</quantmin>
@@ -442,7 +443,7 @@
     </type>
     <type name="Keybro_BushSwag_Kit_Forest">
         <nominal>7</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>1800</restock>
         <min>4</min>
         <quantmin>-1</quantmin>
@@ -493,7 +494,7 @@
     </type>
     <type name="Keybro_WaterJug_Red">
         <nominal>20</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>0</restock>
         <min>12</min>
         <quantmin>20</quantmin>
@@ -508,7 +509,7 @@
     </type>
     <type name="Keybro_WaterJug_Keybrobi">
         <nominal>18</nominal>
-        <lifetime>14400</lifetime>
+        <lifetime>3888000</lifetime>
         <restock>0</restock>
         <min>10</min>
         <quantmin>20</quantmin>

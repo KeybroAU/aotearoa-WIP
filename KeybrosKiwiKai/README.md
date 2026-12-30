@@ -30,7 +30,7 @@ Use the file from `KeybrosKiwiKai/ce/types.xml` (77 spawnable classes). In that 
 
 Restart the server. Existing persistence may keep old loot until restock / wipe — admin-spawn the classname to confirm the mod itself is fine.
 
-Opened tin variants (`*_Opened`) are intentional **not** in CE (vanilla pattern); only closed cans spawn.
+Opened tin and jar variants (`*_Opened`) are in CE with `nominal` 0, `crafted="1"` and a 9000 second lifetime, matching vanilla opened cans. Only closed cans spawn.
 
 ### Clean pack folder (Desktop)
 
