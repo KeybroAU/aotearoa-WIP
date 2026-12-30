@@ -2,8 +2,9 @@
 """Build @KeybrosNZWildlife: Kiwi DE's packed wildlife mod with the scripts from this repository.
 
 The models, textures, sounds and config come straight out of Kiwi DE's released PBO, so no
-model.cfg is needed and the animals keep their bones. Two things change: the Scripts folder is
-replaced, and three models get their texture paths fixed (see SKIN_FIXES).
+model.cfg is needed and the animals keep their bones. Three things change: the Scripts folder is
+replaced, three models get their texture paths fixed (see SKIN_FIXES), and the config requires
+Keybros Core.
 
     python tools/build_wildlife_mod.py            writes dist/@KeybrosNZWildlife and a zip
 """
@@ -49,8 +50,10 @@ The animals, models and sounds are Kiwi DE's work.
    verifySignatures = 0.
 2. Copy @KeybrosNZWildlife into your DayZ folder, or add it as a local mod in the
    DayZ Launcher.
-3. On a server, add @KeybrosNZWildlife to -mod= and copy Keybro.bikey into the
+3. On a server, add Keybros Core and then @KeybrosNZWildlife to -mod=, and copy Keybro.bikey into the
    server's keys folder. The spawn files are in Server_Files, with Kiwi DE's steps.
+
+It needs Keybros Core: https://steamcommunity.com/sharedfiles/filedetails/?id=3866229033
 
 Take Kiwi DE's @NZAmbienceAndWildlife out first. Both mods add the same animals, so
 they can't run together.
@@ -125,6 +128,77 @@ def read_pbo(path):
     return properties, files
 
 
+def require_addon(config, addon):
+    """Add an addon to requiredAddons[] in a binarised config, and move every offset after it."""
+    offsets, arrays = [12], []
+
+    def text(pos):
+        end = config.index(b"\0", pos)
+        return config[pos:end].decode("latin1"), end + 1
+
+    def number(pos):
+        value = shift = 0
+        while True:
+            byte = config[pos]
+            pos += 1
+            value |= (byte & 127) << shift
+            shift += 7
+            if byte < 128:
+                return value, pos
+
+    def skip_value(kind, pos):
+        if kind in (0, 4):
+            return text(pos)[1]
+        if kind in (1, 2):
+            return pos + 4
+        if kind == 3:
+            return skip_array(pos)
+        raise SystemExit(f"config.bin has a value this script can't read at {pos}")
+
+    def skip_array(pos):
+        count, pos = number(pos)
+        for _ in range(count):
+            pos = skip_value(config[pos], pos + 1)
+        return pos
+
+    def read_class(pos, path):
+        count, pos = number(text(pos)[1])
+        for _ in range(count):
+            entry = config[pos]
+            pos += 1
+            if entry == 0:
+                name, pos = text(pos)
+                offsets.append(pos)
+                read_class(struct.unpack_from("<I", config, pos)[0], path + (name,))
+                pos += 4
+            elif entry == 1:
+                pos = skip_value(config[pos], text(pos + 1)[1])
+            elif entry in (2, 5):
+                name, start = text(pos + 4 if entry == 5 else pos)
+                pos = skip_array(start)
+                if path[:1] == ("CfgPatches",) and name == "requiredAddons":
+                    arrays.append((start, pos))
+            elif entry in (3, 4):
+                pos = text(pos)[1]
+            else:
+                raise SystemExit(f"config.bin has an entry this script can't read at {pos}")
+        offsets.append(pos)
+
+    read_class(16, ())
+    if len(arrays) != 1 or config[arrays[0][0]] >= 127:
+        raise SystemExit("config.bin does not have the one requiredAddons list this script expects")
+    start, end = arrays[0]
+    added = b"\0" + addon.encode() + b"\0"
+    result = bytearray(config)
+    for pos in offsets:
+        target = struct.unpack_from("<I", config, pos)[0]
+        if target >= end:
+            struct.pack_into("<I", result, pos, target + len(added))
+    result[start] += 1
+    result[end:end] = added
+    return bytes(result)
+
+
 def fix_skins(files):
     for model, (old, new) in SKIN_FIXES.items():
         folder = model.rsplit("\\", 1)[0] + "\\"
@@ -168,6 +242,8 @@ def main():
     properties, files = read_pbo(SOURCE_PBO)
     files = {name: entry for name, entry in files.items() if not name.lower().startswith("scripts\\")}
     fix_skins(files)
+    stamp, config = files["config.bin"]
+    files["config.bin"] = (stamp, require_addon(config, "KeybrosCore"))
     now = int(time.time())
     for script in sorted(SCRIPTS.rglob("*.c")):
         name = "Scripts\\" + "\\".join(script.relative_to(SCRIPTS).parts)

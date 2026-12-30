@@ -5,6 +5,8 @@ Made by Kiwi DE, who did the animals, models and sounds. This is the Keybros ver
 
 [b]Don't run it with NZ Ambience & Wildlife.[/b] Both mods add the same animals, so use one or the other.
 
+[b]You need Keybros Core too:[/b] https://steamcommunity.com/sharedfiles/filedetails/?id=3866229033
+
 [h1]Animals[/h1]
 [list]
 [*]Kiwi and possum, which come out at night
@@ -27,10 +29,11 @@ You can skin them for their own meat, and for feathers or pelts from some of the
 
 [h1]Server setup[/h1]
 [list]
-[*]Add the mod to -mod= and copy Keybro.bikey from its keys folder into your server keys folder
+[*]Add Keybros Core to -mod=, then this mod after it. The server won't start without the core
+[*]Copy Keybro.bikey from its keys folder into your server keys folder
 [*]Kiwi, possum, weka, kakapo and moa spawn by themselves
 [*]Tahr, kunekune and korora need the spawn files in Server_Files. The steps are in INSTALL_SERVER_FILES.txt
 [/list]
-Players need it too.
+Players need both mods.
 
 Please don't reupload or repack this mod.
