@@ -1,5 +1,5 @@
 [h1]Keybros Aussie Wildlife[/h1]
-Koalas, drop bears and yowies for any map.
+Koalas, drop bears and yowies for Chernarus, Livonia and Nasdara. It works out which map you're on by itself.
 
 [b]Needs Keybros Core.[/b] Your server won't start without it.
 
@@ -21,7 +21,7 @@ You can skin all three with a knife for meat, bones and their own pelt. The meat
 [/list]
 Players need both mods too.
 
-The animals spawn by themselves in forest near players. After the first start you can change how many there are, how often they turn up and whether they're night only in KeybrosAussieWildlife.json, in your server profile folder.
+The animals spawn by themselves in forest near players. After the first start you can change how many there are, how often they turn up and whether they're night only in the Keybro folder, in your server profile folder. Each map gets its own json.
 
 To spawn one with an admin tool: Animal_KB_Koala, Animal_KB_DropBear, Animal_KB_Yowie
 

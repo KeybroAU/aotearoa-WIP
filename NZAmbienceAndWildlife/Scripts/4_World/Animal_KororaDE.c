@@ -11,6 +11,7 @@ class Animal_KororaDE extends Animal_GallusGallusDomesticus
 	protected vector m_SeaTargetPos;
 	protected float m_TargetHeading;
 	protected float m_WanderTimer;
+	protected float m_MaxHeight;	// how far up from the water it wanders
 	protected float m_ClientFrightCooldown;
 	protected float m_ClientCallCooldown;
 	protected bool m_IsFleeingToSea;
@@ -97,7 +98,7 @@ class Animal_KororaDE extends Animal_GallusGallusDomesticus
 			{
 				float sx = startPos[0] + dirX * d;
 				float sz = startPos[2] + dirZ * d;
-				if (GetGame().SurfaceIsSea(sx, sz))
+				if (NZWildlifePlaces.IsWater(sx, sz))
 				{
 					if (d < bestDist)
 					{
@@ -295,6 +296,15 @@ class Animal_KororaDE extends Animal_GallusGallusDomesticus
 		}
 
 		vector myPos = GetPosition();
+		if (m_MaxHeight == 0)
+		{
+			// By a lake the shore can be hundreds of metres up, so go by where it started.
+			m_MaxHeight = NZWildlifePlaces.SEA_BEACH_HEIGHT;
+			if (myPos[1] > m_MaxHeight)
+			{
+				m_MaxHeight = myPos[1] + 1.5;
+			}
+		}
 		float closestPlayerDist = 9999.0;
 		array<Man> players = new array<Man>();
 		GetGame().GetPlayers(players);
@@ -333,7 +343,7 @@ class Animal_KororaDE extends Animal_GallusGallusDomesticus
 			float seaYaw = toSea.VectorToAngles()[0];
 
 			vector aheadPos = myPos + (toSea * 2.5);
-			if (GetGame().SurfaceIsSea(myPos[0], myPos[2]) || GetGame().SurfaceIsSea(aheadPos[0], aheadPos[2]))
+			if (NZWildlifePlaces.IsWater(myPos[0], myPos[2]) || NZWildlifePlaces.IsWater(aheadPos[0], aheadPos[2]))
 			{
 				m_IsInWaterGlide = true;
 				if (!m_WaterGlideTimer)
@@ -413,7 +423,7 @@ class Animal_KororaDE extends Animal_GallusGallusDomesticus
 				GetGame().SurfaceGetType(testX, testZ, surfType);
 				surfType.ToLower();
 
-				if (GetGame().SurfaceIsSea(testX, testZ) || testY > 3.2 || surfType.Contains("asphalt") || surfType.Contains("road") || surfType.Contains("rail") || surfType.Contains("forest"))
+				if (NZWildlifePlaces.IsWater(testX, testZ) || testY > m_MaxHeight || surfType.Contains("asphalt") || surfType.Contains("road") || surfType.Contains("rail") || surfType.Contains("forest"))
 				{
 					candHeading = Math.NormalizeAngle(candHeading + 180.0);
 				}

@@ -11,21 +11,26 @@ class KB_WildlifeRule
 
 class KB_WildlifeSettings
 {
+	string MapName;
 	ref array<ref KB_WildlifeRule> Animals = new array<ref KB_WildlifeRule>();
 }
 
-// Puts the animals in forest near players and takes them away again once everyone has left, so it
-// works on any map without territory files. Server only.
+// Puts the animals in forest near players and takes them away again once everyone has left. It finds
+// out which map is loaded and keeps a settings file for each, with no territory files. Server only.
 class KB_WildlifeSpawner
 {
-	static const string SETTINGS_FILE = "$profile:KeybrosAussieWildlife.json";
+	static const string FOLDER = "$profile:Keybro";
+	static const string OLD_SETTINGS_FILE = "$profile:KeybrosAussieWildlife.json";
 	static const float CHECK_TIME = 60.0;
 	static const float REMOVE_DISTANCE = 600.0;
 	static const int TRIES = 16;
+	static const float TREE_RADIUS = 20.0;
+	static const int TREES_IN_FOREST = 4;
 
 	protected ref KB_WildlifeSettings m_Settings;
 	protected ref map<string, ref array<EntityAI>> m_Alive = new map<string, ref array<EntityAI>>();
 	protected float m_Wait = CHECK_TIME;
+	protected string m_MapName;
 
 	void KB_WildlifeSpawner()
 	{
@@ -34,12 +39,27 @@ class KB_WildlifeSpawner
 
 	protected void LoadSettings()
 	{
+		GetGame().GetWorldName(m_MapName);
+		m_MapName.ToLower();
+		string file = FOLDER + "/KeybrosAussieWildlife_" + m_MapName + ".json";
+		Print("[KeybrosAussieWildlife] Map: " + m_MapName + ". Settings: " + file);
+
+		if (!FileExist(FOLDER))
+		{
+			MakeDirectory(FOLDER);
+		}
+		// Settings from before the Keybro folder move into it.
+		if (!FileExist(file) && FileExist(OLD_SETTINGS_FILE) && CopyFile(OLD_SETTINGS_FILE, file) && FileExist(file))
+		{
+			DeleteFile(OLD_SETTINGS_FILE);
+		}
+
 		string error;
 		m_Settings = new KB_WildlifeSettings();
 
-		if (FileExist(SETTINGS_FILE))
+		if (FileExist(file))
 		{
-			if (JsonFileLoader<KB_WildlifeSettings>.LoadFile(SETTINGS_FILE, m_Settings, error) && m_Settings && m_Settings.Animals)
+			if (JsonFileLoader<KB_WildlifeSettings>.LoadFile(file, m_Settings, error) && m_Settings && m_Settings.Animals)
 			{
 				return;
 			}
@@ -50,7 +70,7 @@ class KB_WildlifeSpawner
 		}
 
 		AddDefaults();
-		if (!JsonFileLoader<KB_WildlifeSettings>.SaveFile(SETTINGS_FILE, m_Settings, error))
+		if (!JsonFileLoader<KB_WildlifeSettings>.SaveFile(file, m_Settings, error))
 		{
 			Print("[KeybrosAussieWildlife] Can't write the settings file. " + error);
 		}
@@ -58,6 +78,7 @@ class KB_WildlifeSpawner
 
 	protected void AddDefaults()
 	{
+		m_Settings.MapName = m_MapName;
 		AddRule("Animal_KB_Koala", 12, 40, false, 60, 160, 60);
 		AddRule("Animal_KB_DropBear", 4, 12, false, 60, 140, 300);
 		AddRule("Animal_KB_Yowie", 2, 8, true, 120, 220, 800);
@@ -172,7 +193,28 @@ class KB_WildlifeSpawner
 		string surface;
 		GetGame().SurfaceGetType(pos[0], pos[2], surface);
 		surface.ToLower();
-		return surface.Contains("forest") || surface.Contains("conifer") || surface.Contains("broadleaf") || surface.Contains("leaves");
+		if (surface.Contains("forest") || surface.Contains("conifer") || surface.Contains("broadleaf") || surface.Contains("leaves"))
+		{
+			return true;
+		}
+		// Chernarus and Livonia name their forest floor. Nasdara and other maps may not, so trees are counted there too.
+		return m_MapName != "chernarusplus" && m_MapName != "enoch" && HasTrees(pos);
+	}
+
+	protected bool HasTrees(vector pos)
+	{
+		array<Object> nearby = new array<Object>();
+		GetGame().GetObjectsAtPosition(pos, TREE_RADIUS, nearby, NULL);
+
+		int trees = 0;
+		foreach (Object obj : nearby)
+		{
+			if (obj && obj.IsTree())
+			{
+				trees++;
+			}
+		}
+		return trees >= TREES_IN_FOREST;
 	}
 
 	protected bool IsCrowded(vector pos, array<EntityAI> alive, float spacing)

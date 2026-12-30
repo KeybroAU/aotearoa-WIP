@@ -51,7 +51,7 @@ The animals, models and sounds are Kiwi DE's work.
 2. Copy @KeybrosNZWildlife into your DayZ folder, or add it as a local mod in the
    DayZ Launcher.
 3. On a server, add Keybros Core and then @KeybrosNZWildlife to -mod=, and copy Keybro.bikey into the
-   server's keys folder. The spawn files are in Server_Files, with Kiwi DE's steps.
+   server's keys folder. The setup steps are in Server_Files\\INSTALL.txt.
 
 It needs Keybros Core: https://steamcommunity.com/sharedfiles/filedetails/?id=3866229033
 
@@ -257,9 +257,10 @@ def main():
     (mod / "addons").mkdir(parents=True)
     write_pbo(mod / "addons" / PBO_NAME, properties, files)
     (mod / "mod.cpp").write_text(MOD_CPP, newline="\r\n")
-    shutil.copytree(RELEASE / "Server_Files", mod / "Server_Files")
-    guide = mod / "Server_Files" / "INSTALL_SERVER_FILES.txt"
-    guide.write_bytes(guide.read_bytes().replace(b"@NZAmbienceAndWildlife", MOD.encode()))
+    (mod / "Server_Files").mkdir()
+    shutil.copy(RELEASE / "Server_Files" / "custom" / "nz_wildlife_types.xml", mod / "Server_Files")
+    guide = (SCRIPTS.parent / "Server_Files" / "INSTALL.txt").read_text()
+    (mod / "Server_Files" / "INSTALL.txt").write_text(guide, newline="\r\n")
     (package / "README.txt").write_text(README, newline="\r\n")
     (package / "sign.bat").write_text(SIGN_BAT, newline="\r\n")
     archive = shutil.make_archive(str(package), "zip", package)
