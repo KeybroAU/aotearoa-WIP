@@ -182,6 +182,8 @@ def main():
     write_pbo(mod / "addons" / PBO_NAME, properties, files)
     (mod / "mod.cpp").write_text(MOD_CPP, newline="\r\n")
     shutil.copytree(RELEASE / "Server_Files", mod / "Server_Files")
+    guide = mod / "Server_Files" / "INSTALL_SERVER_FILES.txt"
+    guide.write_bytes(guide.read_bytes().replace(b"@NZAmbienceAndWildlife", MOD.encode()))
     (package / "README.txt").write_text(README, newline="\r\n")
     (package / "sign.bat").write_text(SIGN_BAT, newline="\r\n")
     archive = shutil.make_archive(str(package), "zip", package)
