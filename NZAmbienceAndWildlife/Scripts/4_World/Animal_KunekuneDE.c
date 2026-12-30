@@ -573,7 +573,7 @@ class Animal_KunekuneDE_Base extends Animal_SusScrofa
 	// Bonus steaks (+2 per completed 2-min feeding, up to +10) when skinned
 	override void EEDelete(EntityAI parent)
 	{
-		if ((GetGame().IsServer() || !GetGame().IsMultiplayer()) && !IsAlive() && m_FedCount > 0)
+		if ((GetGame().IsServer() || !GetGame().IsMultiplayer()) && !IsAlive() && IsSkinned() && m_FedCount > 0)
 		{
 			vector dropPos = GetPosition();
 			int bonusSteaks = m_FedCount * 2;
