@@ -1,6 +1,7 @@
 # Keybros Aussie Wildlife
 
-Australian animals for DayZ. Tested on a private server with one player, so try it on a test server before a live one.
+Australian animals for DayZ. Needs [Keybros Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3866229033).
+Tested on a private server with one player, so try it on a test server before a live one.
 
 ## In the mod now
 
@@ -27,5 +28,4 @@ The models have to go through DayZ Tools or the animals won't move.
 
 Server setup is in `Server_Files/INSTALL.txt`.
 
-Keybros Core isn't required yet because it isn't on the Workshop. There's a note in `config.cpp`
-where to add it.
+Keybros Core (Workshop 3866229033) is required. A server without it stops at a pop-up on start.

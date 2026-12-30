@@ -18,8 +18,6 @@ class CfgPatches
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
-		// Add "KeybrosCore" here once Keybros Core is on the Workshop. A server won't start while a
-		// required mod is missing.
 		requiredAddons[] =
 		{
 			"DZ_Data",
@@ -32,7 +30,8 @@ class CfgPatches
 			"DZ_Animals_sus_scrofa",
 			"DZ_Characters_Zombies",
 			"DZ_Gear_Food",
-			"DZ_Gear_Consumables"
+			"DZ_Gear_Consumables",
+			"KeybrosCore"
 		};
 	};
 };

@@ -1,7 +1,8 @@
 Keybros Aussie Wildlife, server setup
 
-1. Add @KeybrosAussieWildlife to -mod= and copy the key from its keys folder into the server's
-   keys folder. Players need the mod too.
+1. Get Keybros Core from the Workshop (3866229033). The server won't start without it.
+   Add @KeybrosCore and then @KeybrosAussieWildlife to -mod= and copy Keybro.bikey from the keys
+   folder into the server's keys folder. Players need both mods too.
 
 2. Put aussie_wildlife_types.xml in mpmissions\<your mission>\custom\ and add this to
    cfgeconomycore.xml, above </economycore>:
