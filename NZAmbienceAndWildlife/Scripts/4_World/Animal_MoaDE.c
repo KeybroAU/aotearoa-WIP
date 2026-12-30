@@ -30,6 +30,7 @@ class Animal_MoaDE extends ZombieMaleBase
 
 		if (GetGame().IsServer() || !GetGame().IsMultiplayer())
 		{
+			NZWildlifeGunshots.s_Moas.Insert(this);
 			m_HomePos = GetPosition();
 			m_TargetHeading = Math.RandomFloat(-180.0, 180.0);
 			m_WanderTimer = Math.RandomFloat(2.0, 6.0);
@@ -56,6 +57,10 @@ class Animal_MoaDE extends ZombieMaleBase
 
 	void ~Animal_MoaDE()
 	{
+		if (NZWildlifeGunshots.s_Moas)
+		{
+			NZWildlifeGunshots.s_Moas.RemoveItem(this);
+		}
 		if (m_BrainTimer)
 		{
 			m_BrainTimer.Stop();
@@ -138,12 +143,10 @@ class Animal_MoaDE extends ZombieMaleBase
 
 		if (alertPartner)
 		{
-			array<Object> nearbyObjs = new array<Object>();
-			GetGame().GetObjectsAtPosition3D(GetPosition(), 60.0, nearbyObjs, NULL);
-			for (int i = 0; i < nearbyObjs.Count(); i++)
+			for (int i = 0; i < NZWildlifeGunshots.s_Moas.Count(); i++)
 			{
-				Animal_MoaDE mate = Animal_MoaDE.Cast(nearbyObjs.Get(i));
-				if (mate && mate != this && mate.IsAlive())
+				Animal_MoaDE mate = NZWildlifeGunshots.s_Moas.Get(i);
+				if (mate && mate != this && mate.IsAlive() && vector.Distance(GetPosition(), mate.GetPosition()) <= 60.0)
 				{
 					mate.TriggerMoaAggro(target, false);
 				}

@@ -635,7 +635,7 @@ class DeadKorora_DE extends DeadChicken_Brown
 
 	override void EEDelete(EntityAI parent)
 	{
-		if (GetGame().IsServer() || !GetGame().IsMultiplayer())
+		if (m_NZSkinned && (GetGame().IsServer() || !GetGame().IsMultiplayer()))
 		{
 			vector dropPos = GetPosition();
 			GetGame().GetCallQueue(CALL_CATEGORY_GAMEPLAY).CallLater(SwapSkinnedDrops, 50, false, dropPos);

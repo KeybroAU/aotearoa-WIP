@@ -63,7 +63,8 @@ class CfgPatches
 			"DZ_Gear_Drinks",
 			"DZ_Vehicles_Parts",
 			"DZ_Weapons_Melee_Blade",
-			"KeybrosKiwiKai_Food"
+			"KeybrosKiwiKai_Food",
+			"KeybrosCore"
 		};
 	};
 };

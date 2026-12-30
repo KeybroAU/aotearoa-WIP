@@ -1,0 +1,6 @@
+Heads up for server owners: the next Kiwi Kai and Kiwi QOL updates will need a small new mod called Keybros Core:
+https://steamcommunity.com/sharedfiles/filedetails/?id=3866229033
+
+Please add it to your server before the update: put Keybros Core in -mod= before the other Keybros mods, and copy Keybro.bikey into your keys folder. Your server won't start after the update without it. It stops at a pop-up saying KeybrosKiwiKai_Food requires addon KeybrosCore, and that message doesn't show in the server log.
+
+It adds no items and doesn't send anything over the internet.
