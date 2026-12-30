@@ -135,6 +135,19 @@ class Keybro_BushSwag_Kit_Base extends KitBase
 		return false;
 	}
 
+	// These kit models have no Inventory/Placing proxy parts and take no rope,
+	// so skip the vanilla KitBase setup for them.
+	override void UpdateVisuals() {}
+
+	override void UpdatePhysics() {}
+
+	override void AssembleKit() {}
+
+	override bool DisassembleOnLastDetach()
+	{
+		return false;
+	}
+
 	override void OnPlacementComplete(Man player, vector position = "0 0 0", vector orientation = "0 0 0")
 	{
 		super.OnPlacementComplete(player, position, orientation);
