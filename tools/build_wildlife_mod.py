@@ -2,7 +2,8 @@
 """Build @KeybrosNZWildlife: Kiwi DE's packed wildlife mod with the scripts from this repository.
 
 The models, textures, sounds and config come straight out of Kiwi DE's released PBO, so no
-model.cfg is needed and the animals keep their bones. Only the Scripts folder is replaced.
+model.cfg is needed and the animals keep their bones. Two things change: the Scripts folder is
+replaced, and three models get their texture paths fixed (see SKIN_FIXES).
 
     python tools/build_wildlife_mod.py            writes dist/@KeybrosNZWildlife and a zip
 """
@@ -19,6 +20,17 @@ SOURCE_PBO = RELEASE / "addons" / "NZAmbienceAndWildlife.pbo"
 SCRIPTS = REPO / "NZAmbienceAndWildlife" / "Scripts"
 MOD = "@KeybrosNZWildlife"
 PBO_NAME = "keybros_nz_wildlife.pbo"
+PREFIX = b"nzambienceandwildlife\\"
+
+# These models were packed with "p:\nzambienceandwildlife\..." as the texture path, which only
+# exists on the PC they were made on, and their config has no texture to fall back on. Dropping
+# "p:\" makes the path 3 characters shorter, so each texture is renamed to be 3 longer. The path
+# keeps its length and nothing else inside the packed model moves.
+SKIN_FIXES = {
+    "Animals\\Kakapo\\Data\\kakapo.p3d": ("kakapo_co.paa", "kakapo_de_co.paa"),
+    "Animals\\Korora\\Data\\korora.p3d": ("korora.paa", "korora_co.paa"),
+    "Animals\\Possum\\Data\\possum.p3d": ("possum_fur_co.paa", "possum_fur_de_co.paa"),
+}
 ENTRY = "<4sIIII"  # packing method, original size, reserved, timestamp, stored size
 
 MOD_CPP = '''name = "Keybros NZ Wildlife";
@@ -28,7 +40,8 @@ overview = "Kiwi DE's NZ Ambience and Wildlife, built by KeybroAU with script fi
 
 README = '''Keybros NZ Wildlife
 
-Kiwi DE's NZ Ambience and Wildlife, packed as your own mod with the gunshot fix.
+Kiwi DE's NZ Ambience and Wildlife, packed as your own mod with the gunshot fix
+and the kakapo, korora and possum skins fixed.
 The animals, models and sounds are Kiwi DE's work.
 
 1. Drag Keybro.biprivatekey onto sign.bat. It signs the mod and copies Keybro.bikey
@@ -112,6 +125,26 @@ def read_pbo(path):
     return properties, files
 
 
+def fix_skins(files):
+    for model, (old, new) in SKIN_FIXES.items():
+        folder = model.rsplit("\\", 1)[0] + "\\"
+        before = b"p:\\" + PREFIX + (folder + old).lower().encode()
+        after = PREFIX + (folder + new).lower().encode()
+        stamp, data = files[model]
+        if len(before) != len(after) or before not in data:
+            raise SystemExit(f"{model}: the texture path is not the one this script expects")
+        files[model] = (stamp, data.replace(before, after))
+        files[folder + new] = files.pop(folder + old)
+        # texHeaders.bin lists every texture by path, one after another, so names can change length.
+        stamp, headers = files["texHeaders.bin"]
+        listed = (folder + old).lower().encode() + b"\0"
+        if headers.lower().count(listed) != 1:
+            raise SystemExit(f"{old} is not listed once in texHeaders.bin")
+        start = headers.lower().index(listed)
+        renamed = headers[start:start + len(folder)] + new.encode() + b"\0"
+        files["texHeaders.bin"] = (stamp, headers[:start] + renamed + headers[start + len(listed):])
+
+
 def write_pbo(path, properties, files):
     out = bytearray(b"\0" + struct.pack(ENTRY, b"sreV", 0, 0, 0, 0))
     for key, value in properties:
@@ -134,6 +167,7 @@ def main():
 
     properties, files = read_pbo(SOURCE_PBO)
     files = {name: entry for name, entry in files.items() if not name.lower().startswith("scripts\\")}
+    fix_skins(files)
     now = int(time.time())
     for script in sorted(SCRIPTS.rglob("*.c")):
         name = "Scripts\\" + "\\".join(script.relative_to(SCRIPTS).parts)
