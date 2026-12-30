@@ -1,12 +1,14 @@
 [h1]Keybros Core[/h1]
 Shared mod the other Keybros mods need. It adds no items by itself.
 
-[b]You'll need this from the next update of:[/b]
+[b]You need this for:[/b]
 [list]
 [*]Keybros Kiwi Kai
 [*]Keybros Kiwi QOL
+[*]Keybros NZ Wildlife
+[*]Keybros Aussie Wildlife
 [/list]
-More Keybros mods will use it later.
+All new Keybros mods will need it too.
 
 [h1]Server setup[/h1]
 [list]

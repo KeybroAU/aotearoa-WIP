@@ -12,7 +12,7 @@ It is on the Workshop as [3866229033](https://steamcommunity.com/sharedfiles/fil
 
 Servers then need Keybros Core in `-mod=`, before the mods that use it, and players need it too. A server that updates the mod without adding Keybros Core doesn't start: it stops at an "Addon 'KeybrosKiwiKai_Food' requires addon 'KeybrosCore'" pop-up that isn't written to the log. So tell server owners before changing a live mod.
 
-The live Kiwi QOL and Kiwi Kai have required it since 30 December 2026.
+The live Kiwi QOL and Kiwi Kai have required it since 30 December 2026. Keybros NZ Wildlife requires it from the build script (`tools/build_wildlife_mod.py`). Every new Keybros mod should require it from its first release.
 
 ## Count servers
 
