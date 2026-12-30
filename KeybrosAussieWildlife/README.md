@@ -1,6 +1,6 @@
 # Keybros Aussie Wildlife
 
-Australian animals for DayZ. Not tested in game yet, so don't put it on a live server.
+Australian animals for DayZ. Tested on a private server with one player, so try it on a test server before a live one.
 
 ## In the mod now
 

@@ -81,7 +81,7 @@ def furred(base, strand):
     tone, tint = strand[:, 0:1] / 128, strand[:, 1:2] / 128 - 1
     rgb = base * (.22 + .78 * tone) * (1 + tint * np.float32([.05, 0, -.055]))
     pale = smooth(tone[:, 0], 1.25, 1.75)
-    gloss = np.clip(.05 + .06 * tone[:, 0], .02, .3)
+    gloss = np.clip(.015 + .02 * tone[:, 0], .01, .06)      # any more and bare patches mirror the sky
     return mix(rgb, rgb * 1.06 + 8, pale), gloss, (strand[:, 2] - 110) / 38
 
 
