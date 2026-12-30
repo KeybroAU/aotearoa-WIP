@@ -33,6 +33,7 @@ class Animal_KakapoDE extends Animal_GallusGallusDomesticusF_Brown
 
 		if (GetGame().IsServer() || !GetGame().IsMultiplayer())
 		{
+			NZWildlifeGunshots.s_Kakapos.Insert(this);
 			m_TargetHeading = Math.RandomFloat(-180.0, 180.0);
 			m_IsFleeing = false;
 			m_IsApproaching = false;
@@ -61,6 +62,10 @@ class Animal_KakapoDE extends Animal_GallusGallusDomesticusF_Brown
 
 	void ~Animal_KakapoDE()
 	{
+		if (NZWildlifeGunshots.s_Kakapos)
+		{
+			NZWildlifeGunshots.s_Kakapos.RemoveItem(this);
+		}
 		if (m_DeathTimer)
 		{
 			m_DeathTimer.Stop();
@@ -673,63 +678,6 @@ class DeadKakapo_DE extends DeadChicken_Brown
 		if (feathers)
 		{
 			feathers.SetQuantity(10);
-		}
-	}
-}
-
-modded class Weapon_Base
-{
-	override void EEFired(int muzzleType, int mode, string ammoType)
-	{
-		super.EEFired(muzzleType, mode, ammoType);
-
-		if (GetGame().IsServer() || !GetGame().IsMultiplayer())
-		{
-			vector shotPos = GetPosition();
-			array<Object> nearbyKakapos = new array<Object>();
-			GetGame().GetObjectsAtPosition3D(shotPos, 90.0, nearbyKakapos, NULL);
-
-			for (int i = 0; i < nearbyKakapos.Count(); i++)
-			{
-				Animal_KakapoDE kakapo = Animal_KakapoDE.Cast(nearbyKakapos.Get(i));
-				if (kakapo && kakapo.IsAlive())
-				{
-					kakapo.DropStolenItemOnGround(false);
-					kakapo.TriggerKakapoFlee(shotPos, 45.0);
-				}
-			}
-
-			bool hasSuppressor = false;
-			if (GetInventory())
-			{
-				for (int a = 0; a < GetInventory().AttachmentCount(); a++)
-				{
-					EntityAI att = GetInventory().GetAttachmentFromIndex(a);
-					if (att && att.IsInherited(ItemSuppressor))
-					{
-						hasSuppressor = true;
-						break;
-					}
-				}
-			}
-
-			if (!hasSuppressor)
-			{
-				PlayerBase shooter = PlayerBase.Cast(GetHierarchyRootPlayer());
-				if (shooter && shooter.IsAlive())
-				{
-					array<Object> nearbyMoas = new array<Object>();
-					GetGame().GetObjectsAtPosition3D(shotPos, 400.0, nearbyMoas, NULL);
-					for (int m = 0; m < nearbyMoas.Count(); m++)
-					{
-						Animal_MoaDE moa = Animal_MoaDE.Cast(nearbyMoas.Get(m));
-						if (moa && moa.IsAlive())
-						{
-							moa.TriggerMoaAggro(shooter, true);
-						}
-					}
-				}
-			}
 		}
 	}
 }

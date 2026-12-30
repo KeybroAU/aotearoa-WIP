@@ -35,6 +35,7 @@ class Animal_KunekuneDE_Base extends Animal_SusScrofa
 
 		if (GetGame().IsServer() || !GetGame().IsMultiplayer())
 		{
+			NZWildlifeGunshots.s_Kunekunes.Insert(this);
 			m_TargetHeading = Math.RandomFloat(-180.0, 180.0);
 			m_IsFleeing = false;
 			m_IsApproaching = false;
@@ -64,6 +65,10 @@ class Animal_KunekuneDE_Base extends Animal_SusScrofa
 	}
 	void ~Animal_KunekuneDE_Base()
 	{
+		if (NZWildlifeGunshots.s_Kunekunes)
+		{
+			NZWildlifeGunshots.s_Kunekunes.RemoveItem(this);
+		}
 		if (m_RoamTimer)
 		{
 			m_RoamTimer.Stop();
@@ -215,12 +220,10 @@ class Animal_KunekuneDE_Base extends Animal_SusScrofa
 
 		if (alertPack)
 		{
-			array<Object> nearby = new array<Object>();
-			GetGame().GetObjectsAtPosition3D(GetPosition(), 35.0, nearby, NULL);
-			for (int i = 0; i < nearby.Count(); i++)
+			for (int i = 0; i < NZWildlifeGunshots.s_Kunekunes.Count(); i++)
 			{
-				Animal_KunekuneDE_Base buddy = Animal_KunekuneDE_Base.Cast(nearby.Get(i));
-				if (buddy && buddy != this && buddy.IsAlive())
+				Animal_KunekuneDE_Base buddy = NZWildlifeGunshots.s_Kunekunes.Get(i);
+				if (buddy && buddy != this && buddy.IsAlive() && vector.Distance(GetPosition(), buddy.GetPosition()) <= 35.0)
 				{
 					buddy.TriggerKunekuneFlee(threatPos, fleeDistance, fromPlayer, false);
 				}
@@ -723,28 +726,3 @@ modded class PlayerBase
 		AddAction(ActionPetKunekuneDE, InputActionMap);
 	}
 }
-
-modded class Weapon_Base
-{
-	override void EEFired(int muzzleType, int mode, string ammoType)
-	{
-		super.EEFired(muzzleType, mode, ammoType);
-
-		if (GetGame().IsServer() || !GetGame().IsMultiplayer())
-		{
-			vector shotPos = GetPosition();
-			array<Object> nearbyObjs = new array<Object>();
-			GetGame().GetObjectsAtPosition3D(shotPos, 90.0, nearbyObjs, NULL);
-
-			for (int i = 0; i < nearbyObjs.Count(); i++)
-			{
-				Animal_KunekuneDE_Base pig = Animal_KunekuneDE_Base.Cast(nearbyObjs.Get(i));
-				if (pig && pig.IsAlive())
-				{
-					pig.TriggerKunekuneFlee(shotPos, 30.0, true, true);
-				}
-			}
-		}
-	}
-}
-
