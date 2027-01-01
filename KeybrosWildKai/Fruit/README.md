@@ -20,7 +20,7 @@ Each plant stands on y = 0 and its name matches its model, so it can go on the m
 or be added with the object spawner on any map. The vine covers 4.9 by 5 m. Put them 5 m apart along
 their length to make a row.
 
-Every model has four levels of detail. The last is three flat pictures (12 triangles), so orchards
+Every model has four levels of detail. The last is two or three flat pictures (8 to 12 triangles), so orchards
 stay cheap from far away.
 
 Add `Server_Files/wild_kai_fruit_types.xml` to the server's types.

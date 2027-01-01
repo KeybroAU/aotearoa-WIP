@@ -85,7 +85,8 @@ def berry(size, detail, rng):
     if detail < 2:
         v, f, uv = globe("plain", size, 5, 3)
         return [(v, f, uv * (1, .05) + (0, .01) if rng.random() < .35 else uv * (1, .8) + (0, .12))]
-    out = [globe("plain", (size[0] * .8, size[1] * .9), 6, 4)]
+    v, f, uv = globe("plain", (size[0] * .8, size[1] * .9), 6, 4)
+    out = [(v, f, uv * (1, .8) + (0, .12))]
     rows = (5, 7, 7, 6, 3)
     for i, n in enumerate(rows):
         y = -size[1] * 2 * (.12 + .78 * i / (len(rows) - 1))
@@ -93,7 +94,7 @@ def berry(size, detail, rng):
         for k in range(n):
             a = 2 * np.pi * (k + .5 * (i % 2)) / n + rng.normal(0, .06)
             b = size[0] * rng.uniform(.34, .41)
-            v, f, uv = globe("plain", (b, b), 5 if detail > 2 else 4, 3 if detail > 2 else 2)
+            v, f, uv = globe("plain", (b, b), 6 if detail > 2 else 4, 3 if detail > 2 else 2)
             out.append((v + (np.cos(a) * c, y + b, np.sin(a) * c), f, uv * (1, .8) + (0, .12)))
     return out
 
@@ -223,7 +224,7 @@ class Plant:
         while len(self.fruit) < h["count"]:
             p = pick()
             for _ in range(h.get("bunch", 1)):
-                q = p + rng.normal(0, h["size"][0] * (1.5 if h.get("bunch") else 0) + 1e-6, 3) * (1, .6, 1)
+                q = p + rng.normal(0, h["size"][0] * (2.2 if h.get("show") else 1.5 if h.get("bunch") else 0) + 1e-6, 3) * (1, .6, 1)
                 if all(np.linalg.norm(q - o) > h["size"][0] * 1.75 for o, _, _ in self.fruit[-4:]):
                     self.fruit.append((q, unit(-UP + rng.normal(0, .18, 3)), rng.uniform(.85, 1.12)))
 
@@ -279,7 +280,7 @@ class Plant:
                 size = self.c["card"] * rng.uniform(.75, 1.05)
                 self.cards.append((pts[k - 1], along, unit(out + UP * .6), size, int(rng.integers(0, 3)), unit(out + UP * .5), 1.0))
         self.leaves(self.c["cards"], .5)
-        self.hang(self.low_outside((1.0, 1.10), (-.1, .85)))
+        self.hang(self.low_outside((1.03, 1.12), (-.1, .85)))
 
     def pergola(self):
         rng, (w, _, l), top = self.rng, self.size, self.centre[1]
@@ -343,7 +344,7 @@ class Plant:
         some = self.fruit if level < 2 else self.fruit[::2]
         detail = (2, 1, 1)[level]
         for at, down, scale in some:
-            size = np.array(h["size"]) * scale * (1, 1.05, 1.35)[level]
+            size = np.array(h["size"]) * scale * (1, 1.05, 1.35)[level] * h.get("show", 1)     # show: drawn bigger on the plant, so you can spot it
             if h["shape"] == "blackberry" and level == 2:
                 break
             hang_fruit(fruit, stalk, h["shape"], size, at, down, detail if h["shape"] != "blackberry" else 1, rng, h["drop"] if level == 0 else 0)

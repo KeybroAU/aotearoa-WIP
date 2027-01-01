@@ -93,6 +93,8 @@ def show(name, parts):
     """Put meshes in the studio with their real textures."""
     for p in parts:
         v, f, n, uv = p.done()
+        if p.skin == "far":
+            f = f[::2]             # the back sides would shade the front ones black here; DayZ hides them
         tex = SKINS[p.skin][0].format(name)
         nrm = SKINS[p.skin][1].format(name) + "_nohq"
         img = studio.image(tex, np.asarray(Image.open(DATA / f"{tex}.png")))
@@ -102,12 +104,12 @@ def show(name, parts):
             b = np.asarray(Image.open(bump)).copy()
             b[..., 1] = 255 - b[..., 1]          # Blender wants green up
             normal = studio.image(nrm, b)
-        studio.mesh(v, f, uv * (1, -1) + (0, 1), normals=None if p.skin == "leaf" else n, image=img, normal=normal, cutout=p.skin in ("leaf", "far"),
+        studio.mesh(v, f, uv * (1, -1) + (0, 1), normals=None if p.skin in ("leaf", "far") else n, image=img, normal=normal, cutout=p.skin in ("leaf", "far"),
                     gloss=.45 if p.skin == "fruit" else .3, name=p.skin)
 
 
 def far(name, plant, parts):
-    """The last level: the finished plant photographed from the front, the side and above, on three flat cards."""
+    """The last level: the finished plant photographed from the front, the side and above, on two or three flat cards."""
     pts = np.vstack([p.done()[0] for p in parts])
     lo, hi = pts.min(0), pts.max(0)
     size = float(max(hi[1], *(hi - lo)[[0, 2]])) * 1.02
@@ -115,11 +117,13 @@ def far(name, plant, parts):
     studio.clear()
     show(name, parts)
     views = [((0, 0, 1), (0, 1, 0)), ((1, 0, 0), (0, 1, 0)), ((0, 1, 0), (0, 0, -1))]
-    sheet = np.zeros((PIXELS * 2, PIXELS * 2, 4), np.float32)
     part = shapes.Part("far")
     pergola = plant.c["kind"] == "pergola"
-    for i, (towards, up) in enumerate(views):
+    low = pergola or plant.c["kind"] == "bramble"           # the view from above only helps plants you look down on
+    sheet = np.zeros((PIXELS * (2 if low else 1), PIXELS * 2, 4), np.float32)
+    for i, (towards, up) in enumerate(views[:3 if low else 2]):
         shot = studio.flat(mid, towards, size, PIXELS, "far", up)
+        shot[..., :3] *= .78                                # the near levels shade themselves
         y, x = (i // 2) * PIXELS, (i % 2) * PIXELS
         sheet[y:y + PIXELS, x:x + PIXELS] = shot
         up, towards = np.array(up, float), np.array(towards, float)
@@ -129,8 +133,8 @@ def far(name, plant, parts):
         if i == 2:
             c[1] = plant.centre[1] + (.02 if pergola else plant.size[1] * .1)
         v = np.array([c - right - top, c + right - top, c + right + top, c - right + top])
-        u0, v0, g = (i % 2) * .5, (i // 2) * .5, .002
-        uv = np.array([(u0 + g, v0 + .5 - g), (u0 + .5 - g, v0 + .5 - g), (u0 + .5 - g, v0 + g), (u0 + g, v0 + g)])
+        u0, v0, h, g = (i % 2) * .5, (i // 2) * .5, .5 if low else 1, .002
+        uv = np.array([(u0 + g, v0 + h - g), (u0 + .5 - g, v0 + h - g), (u0 + .5 - g, v0 + g), (u0 + g, v0 + g)])
         out = shapes.unit(np.array([(0, .6, 0), (0, .6, 0), (0, 1, 0), (0, 1, 0)]) + .4 * (v - c) / size)
         for face, side in (((0, 1, 2, 3), 1), ((3, 2, 1, 0), -1)):
             part.add(v, [face], shapes.unit(out + towards * side * .6), uv)

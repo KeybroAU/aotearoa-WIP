@@ -37,5 +37,5 @@ PLANTS = {
         sprig=dict(card=.50, twigs=6, twig=.13, gap=.045, pairs=False, angle=48, flip=.10, bark=(124, 66, 62), threes=True),
         bark=dict(colour=(122, 74, 66), dark=(78, 48, 42), flake=.1, tile=.3),
         crown=dict(kind="bramble", centre=(0, .55, 0), size=(1.55, .95, 1.25), stems=22, stem=.009, cards=480, card=.55, lumps=.22, low=.0),
-        hang=dict(count=150, size=(.0125, .014), drop=.015, shape="blackberry", bunch=3)),
+        hang=dict(count=170, size=(.0125, .014), drop=.015, shape="blackberry", bunch=5, show=1.45)),
 }
