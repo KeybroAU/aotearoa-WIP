@@ -1,6 +1,7 @@
 # Handover: NZ fruit trees (Keybros Wild Kai)
 
-1 January 2027. Built in the cloud, packed and tested in DayZ on 2 January 2027. Not placed on the map or published yet.
+1 January 2027. Built in the cloud, packed and tested in DayZ on 2 January 2027. On the Workshop with the fish as Keybros Wild Kai
+(3868688810, needs Keybros Core). Not placed on the map yet.
 
 ## What's there
 
@@ -32,10 +33,16 @@ DayZ 1.30, own server on Chernarus, fruit and fish packed together, unsigned. No
 - Trunks and posts stop you, and you can walk under the vine. The blackberry bush lets you push past its side.
 - All ten fish from pull request 99 (with commit d79b012) can be caught, gutted and cooked.
 
-Actions were started by a test script, because BattlEye ignores made-up key presses. Nobody has played it by hand yet. The Aotearoa map wasn't tested.
+Actions were started by a test script, because BattlEye ignores made-up key presses. Nobody has played it by hand yet.
+
+Later the same night, on Aotearoa: all ten fish bite in the right water, with no mackerel or carp in 160 casts.
+The release packs loaded with no script errors, and a feijoa tree placed with the object spawner could be picked.
+The test server had signature checking turned off.
 
 ## Still to do
 
-1. Place them: backyards (feijoa, lemon, tamarillo), Te Puke (rows of vines, 5 m apart along their length), roadsides and farm edges (blackberry).
-2. Catch a fish on the Aotearoa map, where mackerel and carp are taken off the list.
-3. Put the plants in a copy of Kiwide's pack with `tools/wild_kai/fruit/for_kiwide.py`.
+1. Place the plants on Aotearoa. A draft list of 180 spots is on the PC: `E:\keybros_test\wild_kai_grok\placement\fruit_spots.csv`.
+   Some backyards need a look in game first.
+2. Join a server with signature checking on.
+3. Give Kiwide the copy of their pack with the plants added: `E:\keybros_test\kiwide_fruit2`, made with
+   `tools/wild_kai/fruit/for_kiwide.py` and tested on its own. They need to sign it with their own key.
