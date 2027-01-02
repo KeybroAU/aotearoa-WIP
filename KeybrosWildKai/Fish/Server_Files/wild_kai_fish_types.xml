@@ -9,6 +9,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_BlueCod">
 		<nominal>0</nominal>
@@ -19,6 +20,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_Hoki">
 		<nominal>0</nominal>
@@ -29,6 +31,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_Kahawai">
 		<nominal>0</nominal>
@@ -39,6 +42,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_Kingfish">
 		<nominal>0</nominal>
@@ -49,6 +53,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_Tarakihi">
 		<nominal>0</nominal>
@@ -59,6 +64,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_RedGurnard">
 		<nominal>0</nominal>
@@ -69,6 +75,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_BrownTrout">
 		<nominal>0</nominal>
@@ -79,6 +86,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_RainbowTrout">
 		<nominal>0</nominal>
@@ -89,6 +97,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_LongfinEel">
 		<nominal>0</nominal>
@@ -99,6 +108,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_SnapperFillet">
 		<nominal>0</nominal>
@@ -109,6 +119,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_BlueCodFillet">
 		<nominal>0</nominal>
@@ -119,6 +130,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_HokiFillet">
 		<nominal>0</nominal>
@@ -129,6 +141,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_KahawaiFillet">
 		<nominal>0</nominal>
@@ -139,6 +152,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_KingfishFillet">
 		<nominal>0</nominal>
@@ -149,6 +163,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_TarakihiFillet">
 		<nominal>0</nominal>
@@ -159,6 +174,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_RedGurnardFillet">
 		<nominal>0</nominal>
@@ -169,6 +185,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_BrownTroutFillet">
 		<nominal>0</nominal>
@@ -179,6 +196,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_RainbowTroutFillet">
 		<nominal>0</nominal>
@@ -189,6 +207,7 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 	<type name="KB_LongfinEelFillet">
 		<nominal>0</nominal>
@@ -199,5 +218,6 @@
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="food"/>
 	</type>
 </types>

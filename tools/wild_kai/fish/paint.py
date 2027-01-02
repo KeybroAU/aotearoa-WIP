@@ -364,7 +364,7 @@ def texture(name, f, outline, folder):
 # --- fillets ---------------------------------------------------------------------------------------
 
 STAGES = ("raw", "baked", "boiled", "dried", "burned", "rotten")
-FLESH = dict(white=((226, 206, 194), (244, 236, 226)), pink=((224, 122, 88), (246, 186, 156)), dark=((176, 98, 86), (214, 156, 140)))
+FLESH = dict(white=((188, 166, 152), (210, 197, 182)), pink=((224, 122, 88), (246, 186, 156)), dark=((176, 98, 86), (214, 156, 140)))
 
 
 def fillet(kind, stage, folder, w=1024, h=512):
@@ -388,7 +388,7 @@ def fillet(kind, stage, folder, w=1024, h=512):
     c = np.concatenate([c, under], 1)
     rise = np.concatenate([-band * .5, -smooth(edge, .8, 1) * .3], 1)
     big, fine = cloud(rng, (h, w), 46), cloud(rng, (h, w), 7)
-    gloss = .62
+    gloss = .45
     if stage == "baked":
         c = mix(c * .45 + 128 * np.float32((1.0, .93, .82)), (190, 126, 58), smooth(big * .8 + fine * .5, -1.6, 1.3) * .74)
         c = mix(c, (112, 64, 30), smooth(big + fine * .8, 1.1, 2.3) * .65)

@@ -82,6 +82,6 @@ def write(root):
 
     # same numbers as the game's own mackerel: nothing lies around as loot, and a catch stays for four hours
     entry = ('\t<type name="{}">\n\t\t<nominal>0</nominal>\n\t\t<lifetime>14400</lifetime>\n\t\t<restock>0</restock>\n\t\t<min>0</min>\n\t\t<quantmin>-1</quantmin>\n\t\t<quantmax>-1</quantmax>\n\t\t<cost>100</cost>\n'
-             '\t\t<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>\n\t</type>\n')
+             '\t\t<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>\n\t\t<category name="food"/>\n\t</type>\n')
     (root / "Server_Files").mkdir(exist_ok=True)
     (root / "Server_Files" / "wild_kai_fish_types.xml").write_text('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<types>\n' + "".join(entry.format(n) for n in names) + "</types>\n", newline="\n")
