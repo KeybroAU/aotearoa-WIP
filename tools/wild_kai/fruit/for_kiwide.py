@@ -79,7 +79,7 @@ def main():
     if not n:
         raise SystemExit("config.cpp has no requiredAddons")
     # admin tools find things through units[]
-    units = [*PLANTS.values(), *dict.fromkeys(re.findall(r"class (NZ_\w+): NZ_(?:Fruit|Berries)_Base", add))]
+    units = [*PLANTS.values(), *dict.fromkeys(re.findall(r"class (NZ_\w+(?<!_Base)): NZ_(?:Fruit|Berries)_Base", add))]
     listed = ", ".join(f'"{u}"' for u in units)
     theirs, n = re.subn(r"(units\[\]\s*=\s*\{)([^}]*?)(\s*\})",
                         lambda m: m[1] + m[2] + (", " if m[2].strip() else "") + listed + m[3], theirs, count=1)
