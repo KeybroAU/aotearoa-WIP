@@ -1376,6 +1376,7 @@ class CfgVehicles
 			hasIcon = 1;
 			autoSwitchOffWhenInCargo = 1;
 			energyUsagePerSecond = 0.015;
+			// Generator and cable reel sockets accept plug type 2. Script switches to the battery plug while a 9V or car battery is attached.
 			plugType = 2;
 			attachmentAction = 1;
 			updateInterval = 25;

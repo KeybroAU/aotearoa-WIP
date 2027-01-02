@@ -2,6 +2,8 @@
 // DayZ 1.26+ Enforce Script:
 //   - Runs off attached Battery9V (BatteryD slot), CarBattery (CarBattery slot),
 //     or external power plugged into PowerGenerator / CableReel via EnergyManager.
+//   - Config plugType 2 is the generator cord. A 9V battery only accepts plug type 1,
+//     and a car battery only accepts 5, 8 or 6, so the plug type is switched when a battery is attached.
 //   - Switches crisp cool-white wide-angle SpotLightBase floodlight on/off at "light_pos" -> "light_dir".
 //   - Swaps frosted LED lens material between site_worklight_glass_on.rvmat and site_worklight_glass_off.rvmat.
 
@@ -73,6 +75,95 @@ class Keybro_SiteWorklight_Base extends ItemBase
 			return false;
 
 		return (attachment.IsKindOf("Battery9V") || attachment.IsKindOf("CarBattery"));
+	}
+
+	override void EEItemAttached(EntityAI item, string slot_name)
+	{
+		// Must run before super: the energy manager plugs into the attachment during EEItemAttached.
+		ApplyBatteryPlugType(item);
+		super.EEItemAttached(item, slot_name);
+		ConnectAttachedPower();
+	}
+
+	override void EEItemDetached(EntityAI item, string slot_name)
+	{
+		super.EEItemDetached(item, slot_name);
+		RestorePlugAfterBatteryRemoved();
+	}
+
+	override void AfterStoreLoad()
+	{
+		super.AfterStoreLoad();
+		ConnectAttachedPower();
+	}
+
+	protected EntityAI FindAttachedPowerBattery()
+	{
+		EntityAI carBattery = FindAttachmentBySlotName("CarBattery");
+		if (carBattery && carBattery.IsKindOf("CarBattery"))
+			return carBattery;
+
+		EntityAI battery9v = FindAttachmentBySlotName("BatteryD");
+		if (battery9v && battery9v.IsKindOf("Battery9V"))
+			return battery9v;
+
+		return null;
+	}
+
+	protected void ApplyBatteryPlugType(EntityAI item)
+	{
+		ComponentEnergyManager em = GetCompEM();
+		if (!em || !item)
+			return;
+
+		if (item.IsKindOf("Battery9V"))
+			em.SetPlugType(PLUG_BATTERY_SLOT);
+		else if (item.IsKindOf("CarBattery"))
+			em.SetPlugType(PLUG_VEHICLE_BATTERY_PINS);
+	}
+
+	protected void ConnectAttachedPower()
+	{
+		ComponentEnergyManager em = GetCompEM();
+		EntityAI battery = FindAttachedPowerBattery();
+		if (!em || !battery)
+			return;
+
+		ApplyBatteryPlugType(battery);
+
+		if (em.GetEnergySource() != battery && battery.GetCompEM() && battery.GetCompEM().CanReceivePlugFrom(this))
+			em.PlugThisInto(battery);
+
+		if (!GetGame().IsServer())
+			return;
+
+		if (em.CanWork() && !em.IsSwitchedOn() && !WorklightIsInCargo())
+			em.SwitchOn();
+	}
+
+	protected bool WorklightIsInCargo()
+	{
+		if (!GetInventory())
+			return false;
+
+		return GetInventory().IsInCargo();
+	}
+
+	protected void RestorePlugAfterBatteryRemoved()
+	{
+		ComponentEnergyManager em = GetCompEM();
+		if (!em)
+			return;
+
+		EntityAI battery = FindAttachedPowerBattery();
+		if (battery)
+		{
+			ConnectAttachedPower();
+			return;
+		}
+
+		if (!em.IsPlugged())
+			em.SetPlugType(PLUG_COMMON_APPLIANCE);
 	}
 
 	override void OnWorkStart()
