@@ -1,0 +1,38 @@
+Keybros Wild Kai, server setup
+
+1. Get Keybros Core from the Workshop (3866229033). The server won't start without it.
+   Add @KeybrosCore and then @KeybrosWildKai to -mod= and copy Keybro.bikey from the keys
+   folder into the server's keys folder. Players need both mods too.
+
+2. Put wild_kai_fish_types.xml and wild_kai_fruit_types.xml in mpmissions\<your mission>\custom\
+   and add this to cfgeconomycore.xml, above </economycore>:
+
+	<ce folder="custom">
+		<file name="wild_kai_fish_types.xml" type="types" />
+		<file name="wild_kai_fruit_types.xml" type="types" />
+	</ce>
+
+   Without these the game may clear the fish and fruit away.
+
+3. Start the server. The fish can be caught straight away.
+
+4. The plants don't place themselves. Put them where you want with your map editor or the
+   game's object spawner. For the object spawner, make custom\wild_kai_plants.json:
+
+	{
+		"Objects": [
+			{ "name": "Land_KB_feijoa_tree", "pos": [7500.0, 210.0, 7500.0], "ypr": [0.0, 0.0, 0.0] }
+		]
+	}
+
+   Change pos to your own spot (the middle number is the ground height) and add a line for each
+   plant. Then add "custom/wild_kai_plants.json" to objectSpawnersArr in cfggameplay.json, and set
+   enableCfgGameplayFile = 1; in serverDZ.cfg.
+
+Plants: Land_KB_feijoa_tree, Land_KB_tamarillo_tree, Land_KB_lemon_tree, Land_KB_kiwifruit_vine,
+Land_KB_blackberry_bush. Put vines 5 m apart along their length to make a row.
+
+To spawn one with an admin tool:
+	KB_Feijoa, KB_Tamarillo, KB_Lemon, KB_Kiwifruit, KB_Blackberries
+	KB_Snapper, KB_BlueCod, KB_Hoki, KB_Kahawai, KB_Kingfish, KB_Tarakihi, KB_RedGurnard,
+	KB_BrownTrout, KB_RainbowTrout, KB_LongfinEel, and each fish with Fillet on the end

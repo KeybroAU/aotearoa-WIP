@@ -1,0 +1,36 @@
+[h1]Keybros Wild Kai[/h1]
+New Zealand fish to catch and fruit to pick.
+
+[b]Needs Keybros Core:[/b] https://steamcommunity.com/sharedfiles/filedetails/?id=3866229033
+Your server won't start without it.
+
+[h1]Fish[/h1]
+[list]
+[*][b]Sea:[/b] snapper, kahawai, blue cod, tarakihi, red gurnard, hoki and kingfish
+[*][b]Lakes and ponds:[/b] rainbow trout, brown trout and longfin eel
+[/list]
+Use any rod with a hook and a worm, or the big fish net trap. Kingfish only come up on a rod. Hoki and eels bite a lot better at night.
+
+Gut them with a knife, then bake, boil or dry the fillets. Your map keeps its own fish and gets these too.
+
+[h1]Fruit[/h1]
+[list]
+[*]Feijoa, tamarillo and lemon trees
+[*]Kiwifruit vine on a pergola you can walk under
+[*]Blackberry bush
+[/list]
+Look at the leaves and hold the action key to pick. Eat it, cook it or dry it before it goes off. Plants run out, and grow one back every 5 minutes.
+
+[b]The plants don't place themselves.[/b] Server owners put them where they want. INSTALL.txt shows how.
+
+[h1]Server setup[/h1]
+[list]
+[*]Add Keybros Core and then this mod to -mod=
+[*]Copy Keybro.bikey from the keys folder into your server keys folder
+[*]Add the two types files from Server_Files to your mission. The steps are in INSTALL.txt
+[/list]
+Players need both mods too.
+
+It's only been tested with one player so far, so try it on a test server first and leave a comment if something's off.
+
+Please don't reupload or repack this mod.
