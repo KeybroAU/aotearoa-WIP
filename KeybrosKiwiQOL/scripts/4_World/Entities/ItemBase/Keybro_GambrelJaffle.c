@@ -4,17 +4,29 @@
 
 class Keybro_GambrelRail extends ItemBase
 {
+	static const int SAVE_VERSION = 1;
 	static const float HANG_LIFETIME = 7200.0;
 	static const float TICK_SECONDS = 2.0;
 	static ref map<EntityAI, ref Keybro_GambrelRail> s_HungCarcasses;
 
 	protected EntityAI m_Hung;
 	protected bool m_HasHung;
+	protected bool m_RestorePending;
+	protected int m_RestoreTries;
+	protected int m_HungId1;
+	protected int m_HungId2;
+	protected int m_HungId3;
+	protected int m_HungId4;
+	protected string m_HungType;
+	protected vector m_HungPos;
 	protected ref Timer m_HangTimer;
 
 	void Keybro_GambrelRail()
 	{
 		m_HasHung = false;
+		m_RestorePending = false;
+		m_RestoreTries = 0;
+		ClearHungIds();
 		RegisterNetSyncVariableBool("m_HasHung");
 		if (!s_HungCarcasses)
 			s_HungCarcasses = new map<EntityAI, ref Keybro_GambrelRail>;
@@ -144,6 +156,8 @@ class Keybro_GambrelRail extends ItemBase
 
 		m_Hung = carcass;
 		m_HasHung = true;
+		m_RestorePending = false;
+		RememberHungCarcass(carcass);
 		if (!s_HungCarcasses)
 			s_HungCarcasses = new map<EntityAI, ref Keybro_GambrelRail>;
 		s_HungCarcasses.Set(carcass, this);
@@ -169,6 +183,8 @@ class Keybro_GambrelRail extends ItemBase
 		}
 		m_Hung = null;
 		m_HasHung = false;
+		m_RestorePending = false;
+		ClearHungIds();
 		SetSynchDirty();
 	}
 
@@ -183,10 +199,152 @@ class Keybro_GambrelRail extends ItemBase
 		m_Hung.SetPosition(pos);
 	}
 
+	void ClearHungIds()
+	{
+		m_HungId1 = 0;
+		m_HungId2 = 0;
+		m_HungId3 = 0;
+		m_HungId4 = 0;
+		m_HungType = "";
+		m_HungPos = "0 0 0";
+	}
+
+	void RememberHungCarcass(EntityAI carcass)
+	{
+		if (!carcass)
+		{
+			ClearHungIds();
+			return;
+		}
+		carcass.GetPersistentID(m_HungId1, m_HungId2, m_HungId3, m_HungId4);
+		m_HungType = carcass.GetType();
+		m_HungPos = carcass.GetPosition();
+	}
+
+	bool HasSavedHungId()
+	{
+		if (m_HungId1 != 0 || m_HungId2 != 0 || m_HungId3 != 0 || m_HungId4 != 0)
+			return true;
+		return m_HungType != "";
+	}
+
+	EntityAI FindSavedCarcassNearby()
+	{
+		if (m_HungType == "")
+			return null;
+		array<Object> objects = new array<Object>;
+		array<CargoBase> proxy = new array<CargoBase>;
+		GetGame().GetObjectsAtPosition3D(m_HungPos, 2.5, objects, proxy);
+		int i = 0;
+		for (i = 0; i < objects.Count(); i++)
+		{
+			EntityAI ent = EntityAI.Cast(objects.Get(i));
+			if (!ent || ent.GetType() != m_HungType)
+				continue;
+			if (!CanHangEntity(ent) || IsCarcassHung(ent))
+				continue;
+			if (ent.GetHierarchyParent())
+				continue;
+			return ent;
+		}
+		return null;
+	}
+
+	void TryRestoreHung()
+	{
+		if (!GetGame().IsServer() || !m_RestorePending)
+			return;
+		if (m_Hung)
+		{
+			m_RestorePending = false;
+			return;
+		}
+
+		EntityAI carcass;
+		if (m_HungId1 != 0 || m_HungId2 != 0 || m_HungId3 != 0 || m_HungId4 != 0)
+			carcass = GetGame().GetEntityByPersitentID(m_HungId1, m_HungId2, m_HungId3, m_HungId4);
+		if (!carcass)
+			carcass = FindSavedCarcassNearby();
+		if (carcass && CanHangEntity(carcass) && !IsCarcassHung(carcass))
+		{
+			HangCarcass(carcass);
+			if (m_Hung)
+			{
+				m_RestorePending = false;
+				return;
+			}
+		}
+
+		m_RestoreTries = m_RestoreTries + 1;
+		if (m_RestoreTries < 8)
+			return;
+
+		m_RestorePending = false;
+		m_HasHung = false;
+		ClearHungIds();
+		SetSynchDirty();
+	}
+
+	override void OnStoreSave(ParamsWriteContext ctx)
+	{
+		super.OnStoreSave(ctx);
+		if (m_Hung)
+			RememberHungCarcass(m_Hung);
+		ctx.Write(SAVE_VERSION);
+		ctx.Write(m_HungId1);
+		ctx.Write(m_HungId2);
+		ctx.Write(m_HungId3);
+		ctx.Write(m_HungId4);
+		ctx.Write(m_HungType);
+		ctx.Write(m_HungPos);
+	}
+
+	override bool OnStoreLoad(ParamsReadContext ctx, int version)
+	{
+		if (!super.OnStoreLoad(ctx, version))
+			return false;
+		int saved = 0;
+		if (!ctx.Read(saved))
+			return false;
+		if (saved >= 1)
+		{
+			if (!ctx.Read(m_HungId1))
+				return false;
+			if (!ctx.Read(m_HungId2))
+				return false;
+			if (!ctx.Read(m_HungId3))
+				return false;
+			if (!ctx.Read(m_HungId4))
+				return false;
+			if (!ctx.Read(m_HungType))
+				return false;
+			if (!ctx.Read(m_HungPos))
+				return false;
+			if (HasSavedHungId())
+			{
+				m_RestorePending = true;
+				m_RestoreTries = 0;
+				m_HasHung = true;
+			}
+		}
+		return true;
+	}
+
+	override void EEOnAfterLoad()
+	{
+		super.EEOnAfterLoad();
+		TryRestoreHung();
+	}
+
 	void TickHang()
 	{
 		if (!GetGame().IsServer())
 			return;
+		if (m_RestorePending)
+		{
+			TryRestoreHung();
+			return;
+		}
 		if (!m_Hung)
 		{
 			if (m_HasHung)
