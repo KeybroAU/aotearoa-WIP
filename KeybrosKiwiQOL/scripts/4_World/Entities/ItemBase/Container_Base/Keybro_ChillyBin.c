@@ -251,6 +251,25 @@ modded class Edible_Base
 
 	override void ProcessDecay(float delta, bool hasRootAsPlayer)
 	{
+		EntityAI parent = GetHierarchyParent();
+		int depth = 0;
+		while (parent && depth < 4)
+		{
+			Keybro_CarFridge fridge = Keybro_CarFridge.Cast(parent);
+			if (fridge && fridge.IsCooling())
+				return;
+
+			Keybro_GameBag bag = Keybro_GameBag.Cast(parent);
+			if (bag && !bag.IsRuined())
+				delta = delta * 0.40;
+
+			parent = parent.GetHierarchyParent();
+			depth++;
+		}
+
+		if (Keybro_GambrelRail.IsCarcassHung(this))
+			delta = delta * 0.35;
+
 		Keybro_ChillyBin_Base chillyBin = Keybro_FindParentChillyBin();
 		if (chillyBin && !chillyBin.IsRuined())
 		{

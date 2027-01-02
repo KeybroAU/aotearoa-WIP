@@ -183,7 +183,9 @@ class CfgPatches
 			"Keybro_Bakery_Pavlova",
 			"Keybro_Bakery_Afghan",
 			"Keybro_Bakery_CustardSquare_Passionfruit",
-			"Keybro_Bakery_CustardSquare_Pink"
+			"Keybro_Bakery_CustardSquare_Pink",
+			"Keybro_Bread",
+			"Keybro_Jaffle"
 		};
 		weapons[] = {};
 		requiredVersion = 0.1;
@@ -3524,6 +3526,94 @@ class CfgVehicles
 			fullnessIndex = 1.9;
 			energy = 535;
 			water = 45;
+			nutritionalIndex = 1;
+			toxicity = 0;
+		};
+	};
+	class Keybro_Bread: Edible_Base
+	{
+		scope = 2;
+		displayName = "White Bread";
+		descriptionShort = "A plain loaf of white bread. Eat it, or cook it with a filling in a jaffle iron.";
+		model = "KeybrosKiwiKai\data\bread.p3d";
+		weight = 220;
+		itemSize[] = {2, 2};
+		rotationFlags = 2;
+		varQuantityInit = 220;
+		varQuantityMin = 0;
+		varQuantityMax = 220;
+		quantityBar = 1;
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\bread_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiKai\data\bread.rvmat"};
+		soundImpactType = "organic";
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\bread.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\bread.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\bread.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\bread.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\bread.rvmat"}}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex = 1.5;
+			energy = 420;
+			water = 40;
+			nutritionalIndex = 1;
+			toxicity = 0;
+		};
+	};
+	class Keybro_Jaffle: Edible_Base
+	{
+		scope = 2;
+		displayName = "Jaffle";
+		descriptionShort = "A toasted jaffle cooked in a jaffle iron from bread and a filling.";
+		model = "KeybrosKiwiKai\data\jaffle.p3d";
+		weight = 240;
+		itemSize[] = {2, 2};
+		rotationFlags = 2;
+		varQuantityInit = 240;
+		varQuantityMin = 0;
+		varQuantityMax = 240;
+		quantityBar = 1;
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiKai\data\jaffle_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiKai\data\jaffle.rvmat"};
+		soundImpactType = "organic";
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 40;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiKai\data\jaffle.rvmat"}},
+						{0.7, {"KeybrosKiwiKai\data\jaffle.rvmat"}},
+						{0.5, {"KeybrosKiwiKai\data\jaffle.rvmat"}},
+						{0.3, {"KeybrosKiwiKai\data\jaffle.rvmat"}},
+						{0.0, {"KeybrosKiwiKai\data\jaffle.rvmat"}}
+					};
+				};
+			};
+		};
+		class Nutrition
+		{
+			fullnessIndex = 2.2;
+			energy = 680;
+			water = 55;
 			nutritionalIndex = 1;
 			toxicity = 0;
 		};

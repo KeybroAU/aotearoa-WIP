@@ -18,5 +18,14 @@ modded class ActionConstructor
 		actions.Insert(ActionKeybroOpenTradieToolbox);
 		actions.Insert(ActionKeybroCloseTradieToolbox);
 		actions.Insert(ActionKeybroFoldCampTable);
+		actions.Insert(ActionKeybroJumpStart);
+		actions.Insert(ActionKeybroSiphonFuel);
+		actions.Insert(ActionKeybroFitSpareWheel);
+		actions.Insert(ActionKeybroFilterWater);
+		actions.Insert(ActionKeybroSetCrayPot);
+		actions.Insert(ActionKeybroLightSmoker);
+		actions.Insert(ActionKeybroHangCarcass);
+		actions.Insert(ActionKeybroTakeDownCarcass);
+		actions.Insert(ActionKeybroCookJaffle);
 	}
 };
