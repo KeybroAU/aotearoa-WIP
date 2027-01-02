@@ -267,6 +267,9 @@ modded class Edible_Base
 			depth++;
 		}
 
+		if (Keybro_GambrelRail.IsCarcassHung(this))
+			delta = delta * 0.35;
+
 		Keybro_ChillyBin_Base chillyBin = Keybro_FindParentChillyBin();
 		if (chillyBin && !chillyBin.IsRuined())
 		{

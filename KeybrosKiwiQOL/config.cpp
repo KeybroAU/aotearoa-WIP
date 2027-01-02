@@ -35,6 +35,8 @@ class CfgPatches
 			"Keybro_GameBag",
 			"Keybro_MeatSmoker",
 			"Keybro_GunRodRack",
+			"Keybro_GambrelRail",
+			"Keybro_JaffleIron",
 			"Keybro_MilkCrate_Blue",
 			"Keybro_MilkCrate_Red",
 			"Keybro_MilkCrate_Green",
@@ -3098,6 +3100,73 @@ class CfgVehicles
 						{0.5, {"KeybrosKiwiQOL\data\gun_rod_rack.rvmat"}},
 						{0.3, {"KeybrosKiwiQOL\data\gun_rod_rack.rvmat"}},
 						{0.0, {"KeybrosKiwiQOL\data\gun_rod_rack.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+
+	class Keybro_GambrelRail: Inventory_Base
+	{
+		scope = 2;
+		displayName = "Gambrel and Hanging Rail";
+		descriptionShort = "Placeable hunting station. Hang a nearby carcass so it keeps longer than on the ground, then skin it on the rail.";
+		model = "KeybrosKiwiQOL\data\gambrel_rail.p3d";
+		rotationFlags = 2;
+		weight = 4500;
+		itemSize[] = {5, 8};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\gambrel_rail_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\gambrel_rail.rvmat"};
+		itemBehaviour = 2;
+		heavyItem = 1;
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\gambrel_rail.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\gambrel_rail.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\gambrel_rail.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\gambrel_rail.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\gambrel_rail.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_JaffleIron: Inventory_Base
+	{
+		scope = 2;
+		displayName = "Jaffle Iron";
+		descriptionShort = "Handheld iron. Hold it at a lit fireplace, gas stove, or BBQ with bread and a filling to cook a jaffle.";
+		model = "KeybrosKiwiQOL\data\jaffle_iron.p3d";
+		rotationFlags = 2;
+		weight = 900;
+		itemSize[] = {3, 2};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\jaffle_iron_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\jaffle_iron.rvmat"};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 120;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\jaffle_iron.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\jaffle_iron.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\jaffle_iron.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\jaffle_iron.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\jaffle_iron.rvmat"}}
 					};
 				};
 			};

@@ -24,5 +24,8 @@ modded class ActionConstructor
 		actions.Insert(ActionKeybroFilterWater);
 		actions.Insert(ActionKeybroSetCrayPot);
 		actions.Insert(ActionKeybroLightSmoker);
+		actions.Insert(ActionKeybroHangCarcass);
+		actions.Insert(ActionKeybroTakeDownCarcass);
+		actions.Insert(ActionKeybroCookJaffle);
 	}
 };
