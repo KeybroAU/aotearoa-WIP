@@ -23,6 +23,7 @@ class CfgPatches
 			"Keybro_RainwaterTank_Kit_HeritageGreen",
 			"Keybro_SolarCharger",
 			"Keybro_SiteWorklight_Keybrobi",
+			"Keybro_LithiumBattery9V",
 			"Keybro_MilkCrate_Blue",
 			"Keybro_MilkCrate_Red",
 			"Keybro_MilkCrate_Green",
@@ -1429,6 +1430,37 @@ class CfgVehicles
 		scope = 2;
 		displayName = "Keybrobi 18V LED Site Worklight";
 		descriptionShort = "Weathered hyper-lime Keybrobi 18V+ hybrid LED worklight on a black tubular roll-cage stand. Casts a crisp wide-angle cool-white floodlight without flicker using a 9V Battery, Car Battery, or generator power.";
+	};
+	class Keybro_LithiumBattery9V: Battery9V
+	{
+		scope = 2;
+		displayName = "Lithium 9V Battery";
+		descriptionShort = "Rechargeable lithium 9V cell with four times the charge of a standard 9V battery. Fits any device that takes a 9V, and recharges in the Keybrobi solar charger.";
+		hiddenSelections[] = {"zbytek"};
+		hiddenSelectionsTextures[] =
+		{
+			"KeybrosKiwiQOL\data\lithium_9v_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"KeybrosKiwiQOL\data\lithium_9v.rvmat"
+		};
+		varQuantityInit = 200;
+		varQuantityMin = 0;
+		varQuantityMax = 200;
+		varQuantityDestroyOnMin = 0;
+		class EnergyManager
+		{
+			hasIcon = 1;
+			switchOnAtSpawn = 1;
+			isPassiveDevice = 1;
+			energyStorageMax = 200;
+			energyAtSpawn = 200;
+			convertEnergyToQuantity = 1;
+			reduceMaxEnergyByDamageCoef = 0;
+			powerSocketsCount = 1;
+			compatiblePlugTypes[] = {1};
+		};
 	};
 	class Keybro_MilkCrate_ColorBase: Container_Base
 	{
