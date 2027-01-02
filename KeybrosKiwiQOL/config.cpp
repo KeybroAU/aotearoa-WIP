@@ -24,6 +24,17 @@ class CfgPatches
 			"Keybro_SolarCharger",
 			"Keybro_SiteWorklight_Keybrobi",
 			"Keybro_LithiumBattery9V",
+			"Keybro_CarFridge",
+			"Keybro_JumpLeads",
+			"Keybro_FuelSiphon",
+			"Keybro_SpareWheel",
+			"Keybro_WaterFilter",
+			"Keybro_Wheelbarrow",
+			"Keybro_TackleBox",
+			"Keybro_CrayPot",
+			"Keybro_GameBag",
+			"Keybro_MeatSmoker",
+			"Keybro_GunRodRack",
 			"Keybro_MilkCrate_Blue",
 			"Keybro_MilkCrate_Red",
 			"Keybro_MilkCrate_Green",
@@ -61,6 +72,7 @@ class CfgPatches
 			"DZ_Gear_Consumables",
 			"DZ_Gear_Tools",
 			"DZ_Gear_Food",
+			"DZ_Weapons_Firearms",
 			"DZ_Gear_Drinks",
 			"DZ_Vehicles_Parts",
 			"DZ_Weapons_Melee_Blade",
@@ -260,6 +272,20 @@ class CfgSlots
 		displayName = "Swappa Bottle 12";
 		ghostIcon = "set:dayz_inventory image:canteen";
 	};
+	class Slot_Keybro_TackleHook1 { name = "Keybro_TackleHook1"; displayName = "Hook"; ghostIcon = "set:dayz_inventory image:hook"; };
+	class Slot_Keybro_TackleHook2 { name = "Keybro_TackleHook2"; displayName = "Hook"; ghostIcon = "set:dayz_inventory image:hook"; };
+	class Slot_Keybro_TackleHook3 { name = "Keybro_TackleHook3"; displayName = "Hook"; ghostIcon = "set:dayz_inventory image:hook"; };
+	class Slot_Keybro_TackleHook4 { name = "Keybro_TackleHook4"; displayName = "Hook"; ghostIcon = "set:dayz_inventory image:hook"; };
+	class Slot_Keybro_TackleLine1 { name = "Keybro_TackleLine1"; displayName = "Line"; ghostIcon = "set:dayz_inventory image:rope"; };
+	class Slot_Keybro_TackleLine2 { name = "Keybro_TackleLine2"; displayName = "Line"; ghostIcon = "set:dayz_inventory image:rope"; };
+	class Slot_Keybro_TackleBait1 { name = "Keybro_TackleBait1"; displayName = "Bait"; ghostIcon = "set:dayz_inventory image:bait"; };
+	class Slot_Keybro_TackleBait2 { name = "Keybro_TackleBait2"; displayName = "Bait"; ghostIcon = "set:dayz_inventory image:bait"; };
+	class Slot_Keybro_RackRifle1 { name = "Keybro_RackRifle1"; displayName = "Rifle"; ghostIcon = "set:dayz_inventory image:shoulderleft"; };
+	class Slot_Keybro_RackRifle2 { name = "Keybro_RackRifle2"; displayName = "Rifle"; ghostIcon = "set:dayz_inventory image:shoulderleft"; };
+	class Slot_Keybro_RackRifle3 { name = "Keybro_RackRifle3"; displayName = "Rifle"; ghostIcon = "set:dayz_inventory image:shoulderleft"; };
+	class Slot_Keybro_RackShotgun { name = "Keybro_RackShotgun"; displayName = "Shotgun"; ghostIcon = "set:dayz_inventory image:shoulderleft"; };
+	class Slot_Keybro_RackRod1 { name = "Keybro_RackRod1"; displayName = "Fishing Rod"; ghostIcon = "set:dayz_inventory image:missing"; };
+	class Slot_Keybro_RackRod2 { name = "Keybro_RackRod2"; displayName = "Fishing Rod"; ghostIcon = "set:dayz_inventory image:missing"; };
 };
 
 class CfgNonAIVehicles
@@ -415,6 +441,7 @@ class CfgNonAIVehicles
 class CfgVehicles
 {
 	class Inventory_Base;
+	class Battery9V;
 	class Pot;
 	class Container_Base;
 	class Box_Base;
@@ -2630,5 +2657,488 @@ class CfgVehicles
 				};
 			};
 		};
+	};
+
+	class Keybro_CarFridge: Container_Base
+	{
+		scope = 2;
+		displayName = "12V Car Fridge";
+		descriptionShort = "Powered fridge. Attach a car battery. While the battery has charge, food inside does not decay. A flat battery leaves food to rot normally.";
+		model = "KeybrosKiwiQOL\data\car_fridge.p3d";
+		rotationFlags = 2;
+		weight = 8500;
+		itemSize[] = {5, 5};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\car_fridge_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\car_fridge.rvmat"};
+		itemsCargoSize[] = {6, 5};
+		itemBehaviour = 2;
+		attachments[] = {"CarBattery"};
+		class GUIInventoryAttachmentsProps
+		{
+			class PowerSupply
+			{
+				name = "Car Battery";
+				description = "Insert a car battery. The fridge only holds food while that battery has charge.";
+				attachmentSlots[] = {"CarBattery"};
+				icon = "set:dayz_inventory image:electricity";
+			};
+		};
+		class Cargo
+		{
+			itemsCargoSize[] = {6, 5};
+			openable = 0;
+			allowOwnedCargoManipulation = 1;
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\car_fridge.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\car_fridge.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\car_fridge.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\car_fridge.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\car_fridge.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_JumpLeads: Inventory_Base
+	{
+		scope = 2;
+		displayName = "Jump Leads";
+		descriptionShort = "Handheld leads. Move charge from a charged car or truck battery in your gear into a flat battery, including a battery still in a vehicle.";
+		model = "KeybrosKiwiQOL\data\jump_leads.p3d";
+		rotationFlags = 2;
+		weight = 1800;
+		itemSize[] = {3, 2};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\jump_leads_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\jump_leads.rvmat"};
+
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\jump_leads.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\jump_leads.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\jump_leads.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\jump_leads.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\jump_leads.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_FuelSiphon: Inventory_Base
+	{
+		scope = 2;
+		displayName = "Fuel Siphon";
+		descriptionShort = "Handheld siphon. Pull petrol from a vehicle tank into a fuel can that still has room.";
+		model = "KeybrosKiwiQOL\data\fuel_siphon.p3d";
+		rotationFlags = 2;
+		weight = 600;
+		itemSize[] = {3, 2};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\fuel_siphon_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\fuel_siphon.rvmat"};
+
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\fuel_siphon.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\fuel_siphon.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\fuel_siphon.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\fuel_siphon.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\fuel_siphon.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_SpareWheel: Inventory_Base
+	{
+		scope = 2;
+		displayName = "Spare Wheel";
+		descriptionShort = "Repair spare. With a lug wrench, fit it in place of one ruined wheel on a vehicle.";
+		model = "KeybrosKiwiQOL\data\spare_wheel.p3d";
+		rotationFlags = 2;
+		weight = 12000;
+		itemSize[] = {4, 4};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\spare_wheel_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\spare_wheel.rvmat"};
+		itemBehaviour = 2;
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\spare_wheel.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\spare_wheel.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\spare_wheel.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\spare_wheel.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\spare_wheel.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_WaterFilter: Inventory_Base
+	{
+		scope = 2;
+		displayName = "Water Filter";
+		descriptionShort = "Pour dirty river, pond, or sea water through the cartridge to get clean water. The cartridge wears out.";
+		model = "KeybrosKiwiQOL\data\water_filter.p3d";
+		rotationFlags = 2;
+		weight = 450;
+		itemSize[] = {1, 3};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\water_filter_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\water_filter.rvmat"};
+		quantityBar = 1;
+		varQuantityInit = 100;
+		varQuantityMin = 0;
+		varQuantityMax = 100;
+		varQuantityDestroyOnMin = 0;
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\water_filter.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\water_filter.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\water_filter.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\water_filter.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\water_filter.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_Wheelbarrow: Container_Base
+	{
+		scope = 2;
+		displayName = "Wheelbarrow";
+		descriptionShort = "Carryable barrow. Cargo takes building materials only: logs, planks, metal sheets, stones, and nails.";
+		model = "KeybrosKiwiQOL\data\wheelbarrow.p3d";
+		rotationFlags = 2;
+		weight = 9000;
+		itemSize[] = {6, 4};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\wheelbarrow_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\wheelbarrow.rvmat"};
+		itemsCargoSize[] = {8, 6};
+		itemBehaviour = 2;
+		heavyItem = 1;
+		class Cargo
+		{
+			itemsCargoSize[] = {8, 6};
+			openable = 0;
+			allowOwnedCargoManipulation = 1;
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\wheelbarrow.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\wheelbarrow.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\wheelbarrow.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\wheelbarrow.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\wheelbarrow.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_TackleBox: Container_Base
+	{
+		scope = 2;
+		displayName = "Tackle Box";
+		descriptionShort = "Fishing box with slots for hooks, rope line, and worms, plus a small cargo grid.";
+		model = "KeybrosKiwiQOL\data\tackle_box.p3d";
+		rotationFlags = 2;
+		weight = 900;
+		itemSize[] = {3, 3};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\tackle_box_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\tackle_box.rvmat"};
+		itemsCargoSize[] = {4, 3};
+		attachments[] = {"Keybro_TackleHook1","Keybro_TackleHook2","Keybro_TackleHook3","Keybro_TackleHook4","Keybro_TackleLine1","Keybro_TackleLine2","Keybro_TackleBait1","Keybro_TackleBait2"};
+		class GUIInventoryAttachmentsProps
+		{
+			class Tackle
+			{
+				name = "Tackle";
+				description = "Hooks, rope line, and worms.";
+				attachmentSlots[] = {"Keybro_TackleHook1","Keybro_TackleHook2","Keybro_TackleHook3","Keybro_TackleHook4","Keybro_TackleLine1","Keybro_TackleLine2","Keybro_TackleBait1","Keybro_TackleBait2"};
+				icon = "set:dayz_inventory image:hook";
+			};
+		};
+		class Cargo
+		{
+			itemsCargoSize[] = {4, 3};
+			openable = 0;
+			allowOwnedCargoManipulation = 1;
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\tackle_box.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\tackle_box.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\tackle_box.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\tackle_box.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\tackle_box.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_CrayPot: Container_Base
+	{
+		scope = 2;
+		displayName = "Cray Pot";
+		descriptionShort = "Water trap. Bait it with a worm, set it in the sea or a pond, and come back for the catch.";
+		model = "KeybrosKiwiQOL\data\cray_pot.p3d";
+		rotationFlags = 2;
+		weight = 2200;
+		itemSize[] = {4, 4};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\cray_pot_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\cray_pot.rvmat"};
+		itemsCargoSize[] = {4, 3};
+		attachments[] = {"Trap_Bait"};
+		class Cargo
+		{
+			itemsCargoSize[] = {4, 3};
+			openable = 0;
+			allowOwnedCargoManipulation = 1;
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\cray_pot.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\cray_pot.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\cray_pot.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\cray_pot.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\cray_pot.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_GameBag: Container_Base
+	{
+		scope = 2;
+		displayName = "Game Bag";
+		descriptionShort = "Hunting bag. Cargo takes meat, fat, guts, and pelts only. Meat decays slower than in a backpack.";
+		model = "KeybrosKiwiQOL\data\game_bag.p3d";
+		rotationFlags = 2;
+		weight = 700;
+		itemSize[] = {4, 4};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\game_bag_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\game_bag.rvmat"};
+		itemsCargoSize[] = {6, 4};
+		class Cargo
+		{
+			itemsCargoSize[] = {6, 4};
+			openable = 0;
+			allowOwnedCargoManipulation = 1;
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\game_bag.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\game_bag.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\game_bag.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\game_bag.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\game_bag.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_MeatSmoker: Container_Base
+	{
+		scope = 2;
+		displayName = "Meat Smoker";
+		descriptionShort = "Placeable smoker. Load firewood and meat or fish, light it, and the food dries so it keeps longer than a fresh cook.";
+		model = "KeybrosKiwiQOL\data\meat_smoker.p3d";
+		rotationFlags = 2;
+		weight = 14000;
+		itemSize[] = {5, 6};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\meat_smoker_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\meat_smoker.rvmat"};
+		itemsCargoSize[] = {6, 4};
+		itemBehaviour = 2;
+		heavyItem = 1;
+		attachments[] = {"Firewood"};
+		class Cargo
+		{
+			itemsCargoSize[] = {6, 4};
+			openable = 0;
+			allowOwnedCargoManipulation = 1;
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\meat_smoker.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\meat_smoker.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\meat_smoker.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\meat_smoker.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\meat_smoker.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+	class Keybro_GunRodRack: Inventory_Base
+	{
+		scope = 2;
+		displayName = "Wall Gun and Rod Rack";
+		descriptionShort = "Placeable rack with slots for three rifles, one shotgun, and two fishing rods.";
+		model = "KeybrosKiwiQOL\data\gun_rod_rack.p3d";
+		rotationFlags = 2;
+		weight = 6000;
+		itemSize[] = {5, 6};
+		physLayer = "item_small";
+		hiddenSelections[] = {"camoGround"};
+		hiddenSelectionsTextures[] = {"KeybrosKiwiQOL\data\gun_rod_rack_co.paa"};
+		hiddenSelectionsMaterials[] = {"KeybrosKiwiQOL\data\gun_rod_rack.rvmat"};
+		itemBehaviour = 2;
+		heavyItem = 1;
+		attachments[] = {"Keybro_RackRifle1","Keybro_RackRifle2","Keybro_RackRifle3","Keybro_RackShotgun","Keybro_RackRod1","Keybro_RackRod2"};
+		class GUIInventoryAttachmentsProps
+		{
+			class Rack
+			{
+				name = "Rack";
+				description = "Rifles, a shotgun, and fishing rods.";
+				attachmentSlots[] = {"Keybro_RackRifle1","Keybro_RackRifle2","Keybro_RackRifle3","Keybro_RackShotgun","Keybro_RackRod1","Keybro_RackRod2"};
+				icon = "set:dayz_inventory image:shoulderleft";
+			};
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 180;
+					healthLevels[] =
+					{
+						{1.0, {"KeybrosKiwiQOL\data\gun_rod_rack.rvmat"}},
+						{0.7, {"KeybrosKiwiQOL\data\gun_rod_rack.rvmat"}},
+						{0.5, {"KeybrosKiwiQOL\data\gun_rod_rack.rvmat"}},
+						{0.3, {"KeybrosKiwiQOL\data\gun_rod_rack.rvmat"}},
+						{0.0, {"KeybrosKiwiQOL\data\gun_rod_rack.rvmat"}}
+					};
+				};
+			};
+		};
+	};
+
+	class Hook: Inventory_Base
+	{
+		inventorySlot[] += {"Keybro_TackleHook1","Keybro_TackleHook2","Keybro_TackleHook3","Keybro_TackleHook4"};
+	};
+	class Rope: Inventory_Base
+	{
+		inventorySlot[] += {"Keybro_TackleLine1","Keybro_TackleLine2"};
+	};
+	class Worm: Edible_Base
+	{
+		inventorySlot[] += {"Keybro_TackleBait1","Keybro_TackleBait2"};
+	};
+	class FishingRod_Base;
+	class FishingRod_Base_New: FishingRod_Base
+	{
+	};
+	class FishingRod: FishingRod_Base_New
+	{
+		inventorySlot[] += {"Keybro_RackRod1","Keybro_RackRod2"};
+	};
+	class ImprovisedFishingRod: FishingRod_Base_New
+	{
+		inventorySlot[] += {"Keybro_RackRod1","Keybro_RackRod2"};
+	};
+	class ObsoleteFishingRod: FishingRod_Base_New
+	{
+		inventorySlot[] += {"Keybro_RackRod1","Keybro_RackRod2"};
+	};
+};
+
+class CfgWeapons
+{
+	class RifleCore;
+	class Rifle_Base: RifleCore
+	{
+		inventorySlot[] += {"Keybro_RackRifle1","Keybro_RackRifle2","Keybro_RackRifle3","Keybro_RackShotgun"};
 	};
 };
