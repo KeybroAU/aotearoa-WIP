@@ -1,6 +1,6 @@
 # Handover: NZ fruit trees (Keybros Wild Kai)
 
-1 January 2027. Built in the cloud. Not packed, tried in game, placed on the map or published yet.
+1 January 2027. Built in the cloud, packed and tested in DayZ on 2 January 2027. Not placed on the map or published yet.
 
 ## What's there
 
@@ -20,12 +20,22 @@
 - `tools/wild_kai/fruit/check.py`: every model read back, every file that is pointed at exists, collision shapes are closed and face the right way, and script names and overrides match DayZ's own scripts.
 - The packing script was run on Linux with stand-ins for the DayZ tools, on both packs. The .pbo files read back correctly.
 
-## To do on the PC
+## Tested in DayZ, 2 January 2027
 
-1. Run `build.ps1`, load `@KeybrosCore` and `@KeybrosWildKai` on a test server, and check the log for script errors.
-2. Spawn each `Land_KB_` plant. Look at the leaves (cut-outs, both sides), then walk from 5 m to 300 m and watch it change level.
-3. Check the pick prompt shows from standing height on all five, then pick until the plant is empty.
-4. Pick with a full inventory: the fruit should land by your feet.
-5. Eat, bake, boil and dry one of each.
-6. Walk into the trunks and the pergola posts, and under the vine.
-7. Place them: backyards (feijoa, lemon, tamarillo), Te Puke (rows of vines, 5 m apart along their length), roadsides and farm edges (blackberry).
+DayZ 1.30, own server on Chernarus, fruit and fish packed together, unsigned. No script errors from the mod. Pictures are in `docs/media/wild_kai`.
+
+- Plants look right at 2, 5, 30, 100 and 300 m, from both sides and under the vine.
+- The pick prompt shows from standing height on all five. For blackberries, look down and stand within about 2 m.
+- One pick gives the amounts in the README. A feijoa picked clean shows the message, and the fruit grows back.
+- Full bags: the fruit lands by your feet. This needed a fix in `ActionKBPickFruit.c`: the spread was being passed as the distance.
+- All five can be eaten. In the game's own cooking code they bake, boil and dry, then burn if left too long.
+- Trunks and posts stop you, and you can walk under the vine. The blackberry bush lets you push past its side.
+- All ten fish from pull request 99 (with commit d79b012) can be caught, gutted and cooked.
+
+Actions were started by a test script, because BattlEye ignores made-up key presses. Nobody has played it by hand yet. The Aotearoa map wasn't tested.
+
+## Still to do
+
+1. Place them: backyards (feijoa, lemon, tamarillo), Te Puke (rows of vines, 5 m apart along their length), roadsides and farm edges (blackberry).
+2. Catch a fish on the Aotearoa map, where mackerel and carp are taken off the list.
+3. Put the plants in a copy of Kiwide's pack with `tools/wild_kai/fruit/for_kiwide.py`.
