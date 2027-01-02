@@ -1,13 +1,31 @@
-// The constructor, not InitialiseWorldData: the Aotearoa map replaces that one with its own, which would skip
-// this whenever the map loads after this mod. By the time this runs the map's own fish are in place.
+// A server builds its world data twice, the second time when the gameplay settings load, and each build starts
+// a fresh catch list. So the fish go in when the mission starts, and again on a server after the second build.
+// InitialiseWorldData is left alone: the Aotearoa map replaces it with its own, which would skip ours.
 modded class MissionBase
 {
-	void MissionBase()
+	void KB_AddCatchFish()
 	{
+		if (!m_WorldData)
+			return;
+
 		string world;
 		g_Game.GetWorldName(world);
 		world.ToLower();
-		if (m_WorldData)
-			KB_FishCatching.AddTo(m_WorldData.GetCatchYieldBank(), world);
+		KB_FishCatching.AddTo(m_WorldData.GetCatchYieldBank(), world);
+	}
+
+	override void OnInit()
+	{
+		super.OnInit();
+		KB_AddCatchFish();
+	}
+}
+
+modded class MissionServer
+{
+	override void OnGameplayDataHandlerLoad()
+	{
+		super.OnGameplayDataHandlerLoad();
+		KB_AddCatchFish();
 	}
 }

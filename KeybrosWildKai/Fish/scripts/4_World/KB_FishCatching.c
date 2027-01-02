@@ -41,6 +41,11 @@ class KB_FishCatching
 		if (!bank)
 			return;
 
+		// Already in this list. The name needs a variable: Hash() on plain text in quotes doesn't compile.
+		string kahawai = "KB_Kahawai";
+		if (bank.GetYieldsMap() && bank.GetYieldsMap().Contains(kahawai.Hash()))
+			return;
+
 		int sea = AnimalCatchingConstants.MASK_ENVIRO_SEA;
 		int lake = AnimalCatchingConstants.MASK_ENVIRO_POND;
 		int rod = AnimalCatchingConstants.MASK_METHOD_ROD;
