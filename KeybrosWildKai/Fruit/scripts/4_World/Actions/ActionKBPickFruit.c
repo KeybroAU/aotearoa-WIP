@@ -64,7 +64,7 @@ class ActionKBPickFruit: ActionContinuousBase
 		{
 			// Into your pockets or bag if there is room, otherwise by your feet.
 			if (!player.GetInventory().CreateInInventory(type))
-				player.SpawnEntityOnGroundRaycastDispersed(type, UAItemsSpreadRadius.VERY_NARROW);
+				player.SpawnEntityOnGroundRaycastDispersed(type, DEFAULT_SPAWN_DISTANCE, UAItemsSpreadRadius.VERY_NARROW);
 		}
 	}
 }
