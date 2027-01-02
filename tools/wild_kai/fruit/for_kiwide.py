@@ -15,6 +15,20 @@ FRUIT = pathlib.Path(__file__).resolve().parents[3] / "KeybrosWildKai/Fruit"
 PLANTS = {f"Land_KB_{a}_{b}": f"NZ_{a.capitalize()}_{b.capitalize()}" for a, b in
           (("feijoa", "tree"), ("tamarillo", "tree"), ("lemon", "tree"), ("kiwifruit", "vine"), ("blackberry", "bush"))}
 
+NOTE = """Fruit plants for your pack, made by KeybroAU
+
+Plants: {plants}
+They don't need any Keybros mod.
+
+To set up a server: add the entries in nz_fruit_types.xml to the mission's types.xml,
+or load the file through cfgeconomycore.xml. Without them, picked fruit can be cleaned up early.
+
+The planting script doesn't place these yet. Put them on the map by hand, or add their
+names to the lists in NZFloraSpawner.c.
+
+Sign the pack again with your own key after you build it.
+"""
+
 
 def rename(text):
     for old, new in PLANTS.items():
@@ -64,6 +78,13 @@ def main():
     theirs, n = re.subn(r'(requiredAddons\[\]\s*=\s*\{[^}]*?)\s*\}', lambda m: m[0] if "DZ_Gear_Food" in m[0] else m[1] + ', "DZ_Gear_Food"}', theirs, count=1)
     if not n:
         raise SystemExit("config.cpp has no requiredAddons")
+    # admin tools find things through units[]
+    units = [*PLANTS.values(), *dict.fromkeys(re.findall(r"class (NZ_\w+): NZ_(?:Fruit|Berries)_Base", add))]
+    listed = ", ".join(f'"{u}"' for u in units)
+    theirs, n = re.subn(r"(units\[\]\s*=\s*\{)([^}]*?)(\s*\})",
+                        lambda m: m[1] + m[2] + (", " if m[2].strip() else "") + listed + m[3], theirs, count=1)
+    if not n:
+        raise SystemExit("config.cpp has no units[]")
     (out / "config.cpp").write_bytes(theirs.replace("\n", nl).encode())
 
     data = out / "Fruit" / "Data"
@@ -82,6 +103,7 @@ def main():
     for f in (FRUIT / "scripts/4_World").rglob("*.c"):
         (scripts / f.name.replace("KB", "NZ")).write_text(rename(f.read_text()))
     (out / "Fruit" / "nz_fruit_types.xml").write_text(rename((FRUIT / "Server_Files/wild_kai_fruit_types.xml").read_text()))
+    (out / "Fruit" / "README.txt").write_text(NOTE.format(plants=", ".join(PLANTS.values())))
 
     left = [str(p.relative_to(out)) for p in [*out.glob("Fruit/**/*"), *scripts.glob("NZ_Fruit*.c"), *scripts.glob("ActionNZ*.c")]
             if p.is_file() and p.suffix != ".png" and re.search(rb"KeybrosWildKai|\bKB_|\bkb[A-Z_]|KBPick", p.read_bytes())]
